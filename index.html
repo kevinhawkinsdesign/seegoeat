@@ -862,7 +862,7 @@ function goHomeMap(){
 window.addEventListener('load',function(){
   if(typeof L==='undefined') return;
   const hmap=L.map('homeMap',{center:[20,10],zoom:2,minZoom:2,zoomControl:false,attributionControl:false,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:18}).addTo(hmap);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(hmap);
   const cityRegion={};
   for(const [r,cities] of Object.entries(REGIONS)) cities.forEach(c=>cityRegion[c]=r);
   const RC={'Europe':'#f06030','North America':'#4a7fe8','Latin America':'#3dc94a','Asia':'#e8b020','Africa & Islands':'#c040e8','Oceania':'#20c8d4','Middle East':'#e84040'};
