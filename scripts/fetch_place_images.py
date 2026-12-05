@@ -15,6 +15,7 @@ img/places/manifest.json, so runs can stop on a time budget and resume.
 Usage: python3 scripts/fetch_place_images.py <data file> [--max-minutes N] [--limit N]
 """
 import argparse, hashlib, html, io, json, os, re, sys, threading, time, unicodedata
+import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 import urllib.parse, urllib.request
 from PIL import Image
@@ -81,9 +82,16 @@ def http_get(url, timeout=15, min_gap=0.0, binary=False, limit=8_000_000, data=N
             _next_slot[host] = slot + min_gap
         time.sleep(max(0, slot - time.time()))
     req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, 'Accept-Language': 'en'})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        body = r.read(limit)
-        final = r.geturl()
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read(limit)
+                final = r.geturl()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 3:
+                raise
+            time.sleep(int(e.headers.get('Retry-After') or 0) or 10 * 2 ** attempt)
     return (body, final) if binary else (body.decode('utf-8', 'replace'), final)
 
 def get_json(url, **kw):
@@ -113,14 +121,14 @@ def from_wikimedia(name, city):
         'action': 'query', 'format': 'json', 'generator': 'search',
         'gsrsearch': f'{name} {city}', 'gsrlimit': 3, 'prop': 'pageimages',
         'piprop': 'name', 'pilicense': 'free'})
-    pages = get_json('https://en.wikipedia.org/w/api.php?' + q, min_gap=0.1).get('query', {}).get('pages', {})
+    pages = get_json('https://en.wikipedia.org/w/api.php?' + q, min_gap=0.5).get('query', {}).get('pages', {})
     for p in sorted(pages.values(), key=lambda p: p.get('index', 99)):
         if not p.get('pageimage') or not name_matches(name, p['title']):
             continue
         q = urllib.parse.urlencode({
             'action': 'query', 'format': 'json', 'titles': 'File:' + p['pageimage'],
             'prop': 'imageinfo', 'iiprop': 'url|extmetadata', 'iiurlwidth': MAX_W})
-        info = next(iter(get_json('https://commons.wikimedia.org/w/api.php?' + q, min_gap=0.1)
+        info = next(iter(get_json('https://commons.wikimedia.org/w/api.php?' + q, min_gap=0.5)
                          ['query']['pages'].values())).get('imageinfo', [{}])[0]
         url = info.get('thumburl') or info.get('url')
         if not url:
@@ -294,18 +302,29 @@ def main():
 
     def needs_work(city, p):
         rec = manifest.get(f'{city}|{p["n"]}')
-        # A place with no image is retried only to give it a pool image once a pool exists.
-        return rec is None or (rec.get('src') == 'none' and pool_ready and not rec.get('pool_checked'))
+        # Retry a place with no image once a pool exists, and a pool-photo place whose
+        # Wikipedia lookup never completed (e.g. rate-limited), in case it has a real photo.
+        return (rec is None
+                or (rec.get('src') == 'none' and pool_ready and not rec.get('pool_checked'))
+                or (rec.get('src') == 'pool' and not rec.get('wiki_checked')))
 
     def resolve(city, p, by_token):
         key = f'{city}|{p["n"]}'
         pool_only = key in manifest
-        rec = {'src': 'none'}
-        sources = () if pool_only else (('wikimedia', lambda: from_wikimedia(p['n'], city)),
-                                        ('venue', lambda: from_venue_site(p['n'], by_token)))
+        old = manifest.get(key, {})
+        if old.get('src') == 'pool':
+            sources = (('wikimedia', lambda: from_wikimedia(p['n'], city)),)
+        elif pool_only:
+            sources = ()
+        else:
+            sources = (('wikimedia', lambda: from_wikimedia(p['n'], city)),
+                       ('venue', lambda: from_venue_site(p['n'], by_token)))
+        rec, wiki_checked = {'src': 'none'}, False
         for src, fn in sources:
             try:
                 hit = fn()
+                if src == 'wikimedia':
+                    wiki_checked = True
                 if hit:
                     raw, _ = http_get(hit[0], binary=True)
                     rel = f'{slug(city)}/{slug(p["n"])}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.webp'
@@ -314,11 +333,15 @@ def main():
                         break
             except Exception as e:
                 print(f'  {src} error [{city}] {p["n"]}: {e}')
-        if rec['src'] == 'none':
+        if rec['src'] == 'none' and old.get('src') == 'pool':
+            rec = dict(old)
+        elif rec['src'] == 'none':
             pooled = from_pool(manifest, city, p['n'], p.get('c'))
             if pooled:
                 rec = {'src': 'pool', **pooled}
             rec['pool_checked'] = pool_ready
+        if wiki_checked or old.get('wiki_checked'):
+            rec['wiki_checked'] = True
         return key, rec
 
     todo = {c: [p for p in e if needs_work(c, p)] for c, e in places.items()}
