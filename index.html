@@ -116,8 +116,20 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
 .al::after{content:'↗';opacity:.5;}
 footer{border-top:2px solid var(--ink);padding:20px 48px;display:flex;align-items:center;justify-content:space-between;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-muted);}
 footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;text-transform:none;letter-spacing:-0.01em;color:var(--ink);}
-.city-select-wrap{display:flex;align-items:center;}
-.city-select-wrap select{background:transparent;border:1px solid rgba(255,255,255,.14);color:var(--ink-light);font-family:'DM Sans',sans-serif;font-size:13px;padding:6px 14px;border-radius:6px;outline:none;cursor:pointer;min-width:160px;max-width:210px;height:36px;transition:border-color .2s,color .2s;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238c8880' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;}.city-select-wrap select:hover{border-color:rgba(255,255,255,.28);color:var(--ink);}.city-select-wrap select option{background:#1a1815;color:var(--ink-light);}
+.city-select-wrap{display:flex;align-items:center;position:relative;}
+.city-select-wrap .cs-btn{text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.cs-panel{position:absolute;top:calc(100% + 6px);right:0;width:300px;max-height:min(70vh,520px);display:flex;flex-direction:column;background:#1a1815;border:1px solid rgba(255,255,255,.14);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:1000;overflow:hidden;}
+.cs-panel[hidden]{display:none;}
+.cs-search{margin:10px;padding:9px 12px;background:var(--paper);border:1px solid rgba(255,255,255,.14);border-radius:6px;color:var(--ink);font-family:'DM Sans',sans-serif;font-size:16px;outline:none;}
+.cs-search:focus{border-color:var(--accent);}
+.cs-list{overflow-y:auto;padding:0 0 8px;-webkit-overflow-scrolling:touch;}
+.cs-country{position:sticky;top:0;background:#1a1815;padding:10px 14px 4px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);}
+.cs-opt{display:block;width:100%;text-align:left;background:none;border:0;padding:8px 14px 8px 24px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--ink-light);cursor:pointer;}
+.cs-opt:hover,.cs-opt.hl{background:var(--accent-bg);color:var(--ink);}
+.cs-opt.on{color:var(--accent);}
+.cs-empty{padding:14px;font-size:13px;color:var(--ink-muted);}
+@media(max-width:640px){.cs-panel{position:fixed;top:64px;left:12px;right:12px;width:auto;max-height:calc(100dvh - 84px);}}
+.city-select-wrap .cs-btn{background:transparent;border:1px solid rgba(255,255,255,.14);color:var(--ink-light);font-family:'DM Sans',sans-serif;font-size:13px;padding:6px 14px;border-radius:6px;outline:none;cursor:pointer;min-width:160px;max-width:210px;height:36px;transition:border-color .2s,color .2s;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238c8880' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;}.city-select-wrap .cs-btn:hover{border-color:rgba(255,255,255,.28);color:var(--ink);}
 
 @media(max-width:960px){
   .top-nav{padding:0 20px;height:56px;}
@@ -128,7 +140,7 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
   .vprop:last-child{border-bottom:none;}
   .vprop-title{font-size:20px;}
   .vprop{padding:28px 24px;}
-  .city-select-wrap select{min-width:0;max-width:180px;font-size:12px;}
+  .city-select-wrap .cs-btn{min-width:0;max-width:180px;font-size:12px;}
   .city-select-wrap{flex:1;}
   .mast h1{font-size:40px;}
   .mast,.chero,.psec,.about,.shd{padding-left:24px;padding-right:24px;}
@@ -157,7 +169,7 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
   .logo{margin-right:0;}
   .nav-right{gap:8px;}
   .city-select-wrap{flex:1;}
-  .city-select-wrap select{max-width:none;width:100%;min-width:0;border-radius:6px;padding:6px 28px 6px 10px;font-size:12px;height:34px;}
+  .city-select-wrap .cs-btn{max-width:none;width:100%;min-width:0;border-radius:6px;padding:6px 28px 6px 10px;font-size:12px;height:34px;}
   .map-btn{padding:0 12px;height:34px;font-size:10px;letter-spacing:0.04em;}
 
   .vprops{grid-template-columns:1fr;}
@@ -265,9 +277,11 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
   <div class="nav-links" id="navLinks"></div>
   <div class="nav-right">
     <div class="city-select-wrap">
-      <select id="citySelect" size="1" onchange="if(this.value)goCity(this.value)">
-        <option value="">Choose a city...</option>
-      </select>
+      <button type="button" class="cs-btn" id="citySelect" aria-haspopup="listbox" aria-expanded="false" onclick="toggleCityPicker()">Choose a city...</button>
+      <div class="cs-panel" id="cityPanel" hidden>
+        <input type="search" class="cs-search" id="citySearch" placeholder="Search cities or countries" autocomplete="off" oninput="renderCityList(this.value)" onkeydown="cityPickerKey(event)" />
+        <div class="cs-list" id="cityList" role="listbox"></div>
+      </div>
     </div>
     <span class="map-btn" id="mapNavBtn" onclick="goHomeMap()">↗ Map</span>
   </div>
@@ -630,14 +644,65 @@ function goSubmit(){
 function buildNav(c){
   const L=document.getElementById('navLinks');
   L.innerHTML=Object.keys(PLACES).map(k=>`<span class="nl${k===c?' on':''}" onclick="goCity('${k.replace(/'/g,"\\'")}')"> ${META[k]?.emoji||''} ${k}</span>`).join('');
-  buildCitySelect(c,'');
+  buildCitySelect(c);
 }
-function buildCitySelect(active,filter){
-  const sel=document.getElementById('citySelect');
-  if(!sel) return;
-  const cities=Object.keys(PLACES).filter(k=>!filter||k.toLowerCase().includes(filter.toLowerCase()));
-  sel.innerHTML='<option value="">'+(active||'Choose a city...')+'</option>'+cities.map(k=>`<option value="${k}"${k===active?' selected':''}>${META[k]?.emoji||''} ${k}</option>`).join('');
+let cityActive=null;
+function cityEsc(t){return String(t).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function cityNorm(t){return String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+function buildCitySelect(active){
+  cityActive=active||null;
+  const btn=document.getElementById('citySelect');
+  if(!btn) return;
+  btn.textContent=active?((META[active]?.emoji||'')+' '+active).trim():'Choose a city...';
+  closeCityPicker();
 }
+function renderCityList(q){
+  const list=document.getElementById('cityList');
+  const nq=cityNorm(q||'').trim();
+  const groups={};
+  for(const k of Object.keys(PLACES)){
+    const country=META[k]?.country||'Other';
+    if(nq&&!cityNorm(k).includes(nq)&&!cityNorm(country).includes(nq)) continue;
+    (groups[country]=groups[country]||[]).push(k);
+  }
+  const countries=Object.keys(groups).sort((a,b)=>a.localeCompare(b));
+  if(!countries.length){list.innerHTML='<div class="cs-empty">No matching cities</div>';return;}
+  list.innerHTML=countries.map(c=>{
+    const cities=groups[c].sort((a,b)=>a.localeCompare(b));
+    const cc=CCODES[c];const flag=cc?String.fromCodePoint(...[...cc.toUpperCase()].map(ch=>127397+ch.charCodeAt(0))):(META[cities[0]]?.emoji||'');
+    return `<div class="cs-country">${flag} ${cityEsc(c)}</div>`+cities.map(k=>`<button type="button" role="option" class="cs-opt${k===cityActive?' on':''}" data-city="${cityEsc(k)}">${cityEsc(k)}</button>`).join('');
+  }).join('');
+}
+function openCityPicker(){
+  const p=document.getElementById('cityPanel'),s=document.getElementById('citySearch');
+  s.value='';renderCityList('');p.hidden=false;
+  document.getElementById('citySelect').setAttribute('aria-expanded','true');
+  const on=p.querySelector('.cs-opt.on');if(on)on.scrollIntoView({block:'center'});
+  s.focus();
+}
+function closeCityPicker(){
+  const p=document.getElementById('cityPanel');if(!p||p.hidden)return;
+  p.hidden=true;document.getElementById('citySelect').setAttribute('aria-expanded','false');
+}
+function toggleCityPicker(){document.getElementById('cityPanel').hidden?openCityPicker():closeCityPicker();}
+function cityPickerKey(e){
+  const opts=[...document.querySelectorAll('#cityList .cs-opt')];
+  let i=opts.findIndex(o=>o.classList.contains('hl'));
+  if(e.key==='Escape'){closeCityPicker();document.getElementById('citySelect').focus();return;}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();if(!opts.length)return;
+    if(i>=0)opts[i].classList.remove('hl');
+    i=e.key==='ArrowDown'?Math.min(i+1,opts.length-1):Math.max(i-1,0);
+    opts[i].classList.add('hl');opts[i].scrollIntoView({block:'nearest'});
+  }else if(e.key==='Enter'){
+    const o=opts[i>=0?i:0];if(o){e.preventDefault();closeCityPicker();goCity(o.dataset.city);}
+  }
+}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('.cs-opt');
+  if(o){closeCityPicker();goCity(o.dataset.city);return;}
+  if(!e.target.closest('.city-select-wrap'))closeCityPicker();
+});
 
 
 
