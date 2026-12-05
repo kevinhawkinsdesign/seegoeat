@@ -4,7 +4,8 @@
 Sources, in order:
   1. Wikimedia Commons, via Wikipedia page images (free licences only).
   2. The venue's own share image (og:image), using the website OpenStreetMap lists for it.
-  3. A per-category pool of freely licensed Wikimedia Commons photos (food, bars, hotels, sights).
+  3. A per-category pool of photos (food, bars, hotels, sights): from Pixabay when
+     PIXABAY_API_KEY is set, otherwise freely licensed Wikimedia Commons photos.
 
 Images are saved as small WebP files under img/places/. Each place gets
 "img" (relative path) and "ic" (credit line). Progress is kept in
@@ -152,7 +153,47 @@ def from_venue_site(name, city):
         return url, 'Photo: ' + urllib.parse.urlsplit(final).netloc.removeprefix('www.')
     return None
 
+def build_pixabay_pool(manifest, key):
+    if manifest.get('_pool_src') != 'pixabay':
+        manifest['_pool'], manifest['_pool_src'] = {}, 'pixabay'
+    pool = manifest['_pool']
+    for cat, queries in POOL_QUERIES.items():
+        items = pool.get(cat, [])
+        seen = {i['img'] for i in items}
+        for query in queries:
+            if len(items) >= POOL_SIZE:
+                break
+            q = urllib.parse.urlencode({'key': key, 'q': query, 'image_type': 'photo',
+                                        'orientation': 'horizontal', 'safesearch': 'true',
+                                        'min_width': 800, 'per_page': 60})
+            try:
+                hits = get_json('https://pixabay.com/api/?' + q, min_gap=0.7).get('hits', [])
+            except Exception as e:
+                print('  pixabay search error', query, e)
+                continue
+            for h in hits:
+                rel = f'pool/{slug(cat)}/px{h["id"]}.webp'
+                if rel in seen:
+                    continue
+                try:
+                    raw, _ = http_get(h['webformatURL'], binary=True, min_gap=0.2)
+                    if save_image(raw, rel):
+                        items.append({'img': rel, 'ic': f'Photo: {h.get("user") or "Unknown"} on Pixabay'})
+                        seen.add(rel)
+                except Exception as e:
+                    print('  pool skip', h.get('id'), e)
+                if len(items) >= POOL_SIZE:
+                    break
+        pool[cat] = items
+        print(f'pool {cat}: {len(items)} images (Pixabay)')
+
 def build_pool(manifest):
+    key = os.environ.get('PIXABAY_API_KEY')
+    if key:
+        return build_pixabay_pool(manifest, key)
+    if manifest.get('_pool_src', 'commons') != 'commons':
+        manifest['_pool'] = {}
+    manifest['_pool_src'] = 'commons'
     pool = manifest.setdefault('_pool', {})
     for cat, queries in POOL_QUERIES.items():
         items = pool.get(cat, [])
