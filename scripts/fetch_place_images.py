@@ -3,7 +3,8 @@
 
 Sources, in order:
   1. Wikimedia Commons, via Wikipedia page images (free licences only).
-  2. The venue's own share image (og:image), using the website OpenStreetMap lists for it.
+  2. The venue's own share image (og:image), using the website OpenStreetMap lists for it
+     (one Overpass query per city, matched to places by name).
   3. A per-category pool of photos (food, bars, hotels, sights): from Pixabay when
      PIXABAY_API_KEY is set, otherwise freely licensed Wikimedia Commons photos.
 
@@ -13,7 +14,8 @@ img/places/manifest.json, so runs can stop on a time budget and resume.
 
 Usage: python3 scripts/fetch_place_images.py <data file> [--max-minutes N] [--limit N]
 """
-import argparse, hashlib, html, io, json, os, re, sys, time, unicodedata
+import argparse, hashlib, html, io, json, os, re, sys, threading, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor
 import urllib.parse, urllib.request
 from PIL import Image
 
@@ -70,21 +72,19 @@ def name_matches(ours, theirs):
 def slug(t):
     return norm(t).replace(' ', '-')[:60] or 'x'
 
-_last = {}
-def http_get(url, timeout=15, min_gap=0.0, binary=False, limit=8_000_000):
-    host = urllib.parse.urlsplit(url).netloc
+_next_slot, _slot_lock = {}, threading.Lock()
+def http_get(url, timeout=15, min_gap=0.0, binary=False, limit=8_000_000, data=None):
     if min_gap:
-        wait = _last.get(host, 0) + min_gap - time.time()
-        if wait > 0:
-            time.sleep(wait)
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en'})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            data = r.read(limit)
-            final = r.geturl()
-    finally:
-        _last[host] = time.time()
-    return (data, final) if binary else (data.decode('utf-8', 'replace'), final)
+        host = urllib.parse.urlsplit(url).netloc
+        with _slot_lock:
+            slot = max(time.time(), _next_slot.get(host, 0))
+            _next_slot[host] = slot + min_gap
+        time.sleep(max(0, slot - time.time()))
+    req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, 'Accept-Language': 'en'})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        body = r.read(limit)
+        final = r.geturl()
+    return (body, final) if binary else (body.decode('utf-8', 'replace'), final)
 
 def get_json(url, **kw):
     return json.loads(http_get(url, **kw)[0])
@@ -113,14 +113,14 @@ def from_wikimedia(name, city):
         'action': 'query', 'format': 'json', 'generator': 'search',
         'gsrsearch': f'{name} {city}', 'gsrlimit': 3, 'prop': 'pageimages',
         'piprop': 'name', 'pilicense': 'free'})
-    pages = get_json('https://en.wikipedia.org/w/api.php?' + q, min_gap=0.2).get('query', {}).get('pages', {})
+    pages = get_json('https://en.wikipedia.org/w/api.php?' + q, min_gap=0.1).get('query', {}).get('pages', {})
     for p in sorted(pages.values(), key=lambda p: p.get('index', 99)):
         if not p.get('pageimage') or not name_matches(name, p['title']):
             continue
         q = urllib.parse.urlencode({
             'action': 'query', 'format': 'json', 'titles': 'File:' + p['pageimage'],
             'prop': 'imageinfo', 'iiprop': 'url|extmetadata', 'iiurlwidth': MAX_W})
-        info = next(iter(get_json('https://commons.wikimedia.org/w/api.php?' + q, min_gap=0.2)
+        info = next(iter(get_json('https://commons.wikimedia.org/w/api.php?' + q, min_gap=0.1)
                          ['query']['pages'].values())).get('imageinfo', [{}])[0]
         url = info.get('thumburl') or info.get('url')
         if not url:
@@ -132,13 +132,46 @@ def from_wikimedia(name, city):
         return url, credit
     return None
 
-def from_venue_site(name, city):
-    q = urllib.parse.urlencode({'q': f'{name}, {city}', 'format': 'jsonv2',
-                                'extratags': 1, 'limit': 3})
-    for r in get_json('https://nominatim.openstreetmap.org/search?' + q, min_gap=1.1):
-        tags = r.get('extratags') or {}
-        site = tags.get('website') or tags.get('contact:website') or tags.get('url')
-        if not site or not name_matches(name, r.get('name') or r.get('display_name', '')):
+def load_coords(s):
+    start = s.index('const COORDS=')
+    block = s[start:s.index('const REGIONS', start)]
+    return {m.group(1): (float(m.group(2)), float(m.group(3))) for m in
+            re.finditer(r'["\']([^"\']+)["\']\s*:\s*\[\s*(-?[\d.]+)\s*,\s*(-?[\d.]+)\s*\]', block)}
+
+def city_websites(city, coords, radius=25000):
+    """All named OpenStreetMap places with a website near the city, as [(name, url)]."""
+    if city not in coords:
+        return []
+    lat, lon = coords[city]
+    query = (f'[out:json][timeout:180];nwr(around:{radius},{lat},{lon})[name]'
+             f'[~"^(website|contact:website|url)$"~"."];out tags;')
+    for attempt in range(4):
+        try:
+            body, _ = http_get('https://overpass-api.de/api/interpreter', timeout=200, min_gap=1.0,
+                               data=urllib.parse.urlencode({'data': query}).encode(), limit=60_000_000)
+            out = []
+            for el in json.loads(body).get('elements', []):
+                t = el.get('tags', {})
+                site = t.get('website') or t.get('contact:website') or t.get('url')
+                if site:
+                    out.append((t['name'], site))
+            return out
+        except Exception as e:
+            print(f'  overpass retry {attempt + 1} [{city}]: {e}')
+            time.sleep(15 * (attempt + 1))
+    return []
+
+def index_websites(pairs):
+    by_token = {}
+    for name, site in pairs:
+        for t in tokens(name) or {norm(name)}:
+            by_token.setdefault(t, []).append((name, site))
+    return by_token
+
+def from_venue_site(name, by_token):
+    candidates = {c for t in (tokens(name) or {norm(name)}) for c in by_token.get(t, [])}
+    for osm_name, site in sorted(candidates, key=lambda c: norm(c[0]) != norm(name)):
+        if not name_matches(name, osm_name):
             continue
         if not site.startswith('http'):
             site = 'https://' + site
@@ -146,10 +179,10 @@ def from_venue_site(name, city):
         m = (re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image)["\'][^>]*content=["\']([^"\']+)', page, re.I)
              or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']', page, re.I))
         if not m:
-            continue
+            return None
         url = urllib.parse.urljoin(final, html.unescape(m.group(1).strip()))
         if re.search(r'logo|icon|favicon|\.svg', url, re.I):
-            continue
+            return None
         return url, 'Photo: ' + urllib.parse.urlsplit(final).netloc.removeprefix('www.')
     return None
 
@@ -257,45 +290,79 @@ def main():
     pool_ready = any(manifest.get('_pool', {}).values())
 
     s, start, end, places = load_places(args.data_file)
-    done = tried = 0
+    coords = load_coords(s)
+
+    def needs_work(city, p):
+        rec = manifest.get(f'{city}|{p["n"]}')
+        # A place with no image is retried only to give it a pool image once a pool exists.
+        return rec is None or (rec.get('src') == 'none' and pool_ready and not rec.get('pool_checked'))
+
+    def resolve(city, p, by_token):
+        key = f'{city}|{p["n"]}'
+        pool_only = key in manifest
+        rec = {'src': 'none'}
+        sources = () if pool_only else (('wikimedia', lambda: from_wikimedia(p['n'], city)),
+                                        ('venue', lambda: from_venue_site(p['n'], by_token)))
+        for src, fn in sources:
+            try:
+                hit = fn()
+                if hit:
+                    raw, _ = http_get(hit[0], binary=True)
+                    rel = f'{slug(city)}/{slug(p["n"])}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.webp'
+                    if save_image(raw, rel):
+                        rec = {'src': src, 'img': rel, 'ic': hit[1]}
+                        break
+            except Exception as e:
+                print(f'  {src} error [{city}] {p["n"]}: {e}')
+        if rec['src'] == 'none':
+            pooled = from_pool(manifest, city, p['n'], p.get('c'))
+            if pooled:
+                rec = {'src': 'pool', **pooled}
+            rec['pool_checked'] = pool_ready
+        return key, rec
+
+    todo = {c: [p for p in e if needs_work(c, p)] for c, e in places.items()}
+    todo = {c: ps for c, ps in todo.items() if ps}
+    if args.limit:
+        left, trimmed = args.limit, {}
+        for c, ps in todo.items():
+            if left <= 0:
+                break
+            trimmed[c], left = ps[:left], left - len(ps[:left])
+        todo = trimmed
+    print(f'{sum(map(len, todo.values()))} places to try across {len(todo)} cities')
+
+    # Overpass lookups (two at a time) run ahead of the image work.
+    with ThreadPoolExecutor(2) as osm, ThreadPoolExecutor(12) as work:
+        sites = {c: osm.submit(city_websites, c, coords) if any(c + '|' + p['n'] not in manifest for p in ps) else None
+                 for c, ps in todo.items()}
+        for city, ps in todo.items():
+            if time.time() > deadline:
+                print('Time budget reached; the next run continues from here.')
+                break
+            by_token = index_websites(sites[city].result()) if sites[city] else {}
+            counts = {}
+            for key, rec in work.map(lambda p: resolve(city, p, by_token), ps):
+                manifest[key] = rec
+                counts[rec['src']] = counts.get(rec['src'], 0) + 1
+            print(f'{city}: {len(ps)} tried, {counts}')
+            json.dump(manifest, open(MANIFEST, 'w'), ensure_ascii=False, indent=0)
+        for f in sites.values():
+            if f:
+                f.cancel()
+
+    done = 0
     stats = {'wikimedia': 0, 'venue': 0, 'pool': 0, 'none': 0}
     for city, entries in places.items():
         for p in entries:
-            key = f'{city}|{p["n"]}'
-            rec = manifest.get(key)
-            # A place with no image is retried only to give it a pool image once a pool exists.
-            retry_pool_only = rec is not None and rec.get('src') == 'none' and pool_ready and not rec.get('pool_checked')
-            if rec is None or retry_pool_only:
-                if time.time() > deadline or (args.limit and tried >= args.limit):
-                    continue
-                tried += 1
-                rec = {'src': 'none'}
-                sources = () if retry_pool_only else (('wikimedia', from_wikimedia), ('venue', from_venue_site))
-                for src, fn in sources:
-                    try:
-                        hit = fn(p['n'], city)
-                        if hit:
-                            raw, _ = http_get(hit[0], binary=True)
-                            rel = f'{slug(city)}/{slug(p["n"])}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.webp'
-                            if save_image(raw, rel):
-                                rec = {'src': src, 'img': rel, 'ic': hit[1]}
-                                break
-                    except Exception as e:
-                        print(f'  {src} error [{city}] {p["n"]}: {e}')
-                if rec['src'] == 'none':
-                    pooled = from_pool(manifest, city, p['n'], p.get('c'))
-                    if pooled:
-                        rec = {'src': 'pool', **pooled}
-                    rec['pool_checked'] = pool_ready
-                manifest[key] = rec
-                print(f'{rec["src"]:9} [{city}] {p["n"]}')
-                if tried % 50 == 0:
-                    json.dump(manifest, open(MANIFEST, 'w'), ensure_ascii=False, indent=0)
+            rec = manifest.get(f'{city}|{p["n"]}')
+            if not rec:
+                continue
             if rec.get('img'):
                 p['img'] = '/img/places/' + rec['img']
                 p['ic'] = rec['ic']
                 done += 1
-            stats[rec.get('src', 'none')] = stats.get(rec.get('src', 'none'), 0) + 1
+            stats[rec['src']] = stats.get(rec['src'], 0) + 1
 
     json.dump(manifest, open(MANIFEST, 'w'), ensure_ascii=False, indent=0)
     save_places(args.data_file, s, start, end, places)
