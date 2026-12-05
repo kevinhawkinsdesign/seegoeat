@@ -4,7 +4,8 @@
 Sources, in order:
   1. Wikimedia Commons, via Wikipedia page images (free licences only).
   2. The venue's own share image (og:image), using the website OpenStreetMap lists for it.
-  3. A per-category pool of Pexels photos (needs PEXELS_API_KEY; skipped without it).
+  3. A per-category pool of photos (food, bars, hotels, sights): from Pixabay when
+     PIXABAY_API_KEY is set, otherwise freely licensed Wikimedia Commons photos.
 
 Images are saved as small WebP files under img/places/. Each place gets
 "img" (relative path) and "ic" (credit line). Progress is kept in
@@ -22,9 +23,12 @@ IMG_DIR = os.path.join(ROOT, 'img', 'places')
 MANIFEST = os.path.join(IMG_DIR, 'manifest.json')
 MAX_W, QUALITY = 640, 70
 POOL_QUERIES = {
-    'Food': 'restaurant dish', 'Nightlife': 'cocktail bar',
-    'Places to Stay': 'hotel interior', 'Places to See': 'travel landmark',
+    'Food': ['restaurant food plate', 'tapas dish', 'restaurant dining room'],
+    'Nightlife': ['cocktail bar interior', 'wine bar', 'cocktail glass'],
+    'Places to Stay': ['hotel room interior', 'hotel lobby', 'boutique hotel'],
+    'Places to See': ['old town street', 'city skyline', 'historic square'],
 }
+FREE_LICENCES = ('cc0', 'cc by', 'cc-by', 'public domain', 'pd')
 POOL_SIZE = 60
 
 # ---------------------------------------------------------------- data file
@@ -149,31 +153,84 @@ def from_venue_site(name, city):
         return url, 'Photo: ' + urllib.parse.urlsplit(final).netloc.removeprefix('www.')
     return None
 
-def build_pool(manifest, key):
-    pool = manifest.setdefault('_pool', {})
-    for cat, query in POOL_QUERIES.items():
-        if len(pool.get(cat, [])) >= POOL_SIZE:
-            continue
-        items, page = [], 1
-        while len(items) < POOL_SIZE and page <= 3:
-            q = urllib.parse.urlencode({'query': query, 'per_page': 40, 'page': page, 'orientation': 'landscape'})
-            req = urllib.request.Request('https://api.pexels.com/v1/search?' + q,
-                                         headers={'Authorization': key, 'User-Agent': UA})
-            with urllib.request.urlopen(req, timeout=20) as r:
-                photos = json.load(r).get('photos', [])
-            if not photos:
+def build_pixabay_pool(manifest, key):
+    if manifest.get('_pool_src') != 'pixabay':
+        manifest['_pool'], manifest['_pool_src'] = {}, 'pixabay'
+    pool = manifest['_pool']
+    for cat, queries in POOL_QUERIES.items():
+        items = pool.get(cat, [])
+        seen = {i['img'] for i in items}
+        for query in queries:
+            if len(items) >= POOL_SIZE:
                 break
-            for ph in photos:
-                rel = f'pool/{slug(cat)}/{ph["id"]}.webp'
+            q = urllib.parse.urlencode({'key': key, 'q': query, 'image_type': 'photo',
+                                        'orientation': 'horizontal', 'safesearch': 'true',
+                                        'min_width': 800, 'per_page': 60})
+            try:
+                hits = get_json('https://pixabay.com/api/?' + q, min_gap=0.7).get('hits', [])
+            except Exception as e:
+                print('  pixabay search error', query, e)
+                continue
+            for h in hits:
+                rel = f'pool/{slug(cat)}/px{h["id"]}.webp'
+                if rel in seen:
+                    continue
                 try:
-                    raw, _ = http_get(ph['src']['large'], binary=True)
+                    raw, _ = http_get(h['webformatURL'], binary=True, min_gap=0.2)
                     if save_image(raw, rel):
-                        items.append({'img': rel, 'ic': f'Photo: {ph["photographer"]} on Pexels'})
+                        items.append({'img': rel, 'ic': f'Photo: {h.get("user") or "Unknown"} on Pixabay'})
+                        seen.add(rel)
                 except Exception as e:
-                    print('  pool skip', ph.get('id'), e)
+                    print('  pool skip', h.get('id'), e)
                 if len(items) >= POOL_SIZE:
                     break
-            page += 1
+        pool[cat] = items
+        print(f'pool {cat}: {len(items)} images (Pixabay)')
+
+def build_pool(manifest):
+    key = os.environ.get('PIXABAY_API_KEY')
+    if key:
+        return build_pixabay_pool(manifest, key)
+    if manifest.get('_pool_src', 'commons') != 'commons':
+        manifest['_pool'] = {}
+    manifest['_pool_src'] = 'commons'
+    pool = manifest.setdefault('_pool', {})
+    for cat, queries in POOL_QUERIES.items():
+        items = pool.get(cat, [])
+        if len(items) >= POOL_SIZE:
+            continue
+        seen = {i['img'] for i in items}
+        for query in queries:
+            q = urllib.parse.urlencode({
+                'action': 'query', 'format': 'json', 'generator': 'search',
+                'gsrsearch': f'{query} filetype:bitmap', 'gsrnamespace': 6, 'gsrlimit': 50,
+                'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': MAX_W})
+            try:
+                pages = get_json('https://commons.wikimedia.org/w/api.php?' + q, min_gap=0.2).get('query', {}).get('pages', {})
+            except Exception as e:
+                print('  pool search error', query, e)
+                continue
+            for pg in sorted(pages.values(), key=lambda p: p.get('index', 999)):
+                info = (pg.get('imageinfo') or [{}])[0]
+                meta = info.get('extmetadata', {})
+                lic = strip_tags(meta.get('LicenseShortName', {}).get('value')).lower()
+                if not lic.startswith(FREE_LICENCES) or re.search(r'\bn[cd]\b', lic) or info.get('width', 0) < 800:
+                    continue
+                rel = f'pool/{slug(cat)}/{pg["pageid"]}.webp'
+                if rel in seen:
+                    continue
+                try:
+                    raw, _ = http_get(info.get('thumburl') or info['url'], binary=True, min_gap=0.2)
+                    if save_image(raw, rel):
+                        artist = strip_tags(meta.get('Artist', {}).get('value')) or 'Unknown'
+                        items.append({'img': rel, 'ic': f'Photo: {artist}, {meta["LicenseShortName"]["value"]}, via Wikimedia Commons'})
+                        seen.add(rel)
+                except Exception as e:
+                    print('  pool skip', pg.get('title'), e)
+                if len(items) >= POOL_SIZE:
+                    break
+            if len(items) >= POOL_SIZE:
+                break
         pool[cat] = items
         print(f'pool {cat}: {len(items)} images')
 
@@ -196,11 +253,8 @@ def main():
 
     os.makedirs(IMG_DIR, exist_ok=True)
     manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
-    pexels_key = os.environ.get('PEXELS_API_KEY')
-    if pexels_key:
-        build_pool(manifest, pexels_key)
-    else:
-        print('PEXELS_API_KEY not set: places with no other image keep the placeholder.')
+    build_pool(manifest)
+    pool_ready = any(manifest.get('_pool', {}).values())
 
     s, start, end, places = load_places(args.data_file)
     done = tried = 0
@@ -209,8 +263,8 @@ def main():
         for p in entries:
             key = f'{city}|{p["n"]}'
             rec = manifest.get(key)
-            # A place with no image is retried only to give it a pool image once a Pexels key exists.
-            retry_pool_only = rec is not None and rec.get('src') == 'none' and pexels_key and not rec.get('pool_checked')
+            # A place with no image is retried only to give it a pool image once a pool exists.
+            retry_pool_only = rec is not None and rec.get('src') == 'none' and pool_ready and not rec.get('pool_checked')
             if rec is None or retry_pool_only:
                 if time.time() > deadline or (args.limit and tried >= args.limit):
                     continue
@@ -232,7 +286,7 @@ def main():
                     pooled = from_pool(manifest, city, p['n'], p.get('c'))
                     if pooled:
                         rec = {'src': 'pool', **pooled}
-                    rec['pool_checked'] = bool(pexels_key)
+                    rec['pool_checked'] = pool_ready
                 manifest[key] = rec
                 print(f'{rec["src"]:9} [{city}] {p["n"]}')
                 if tried % 50 == 0:

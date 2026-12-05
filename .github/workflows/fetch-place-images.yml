@@ -44,7 +44,7 @@ jobs:
       - name: Fetch images
         id: fetch
         env:
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python3 scripts/fetch_place_images.py "$DATA_FILE" --max-minutes "${{ inputs.max_minutes }}"
 
       - name: Push branch and open PR
@@ -61,7 +61,7 @@ jobs:
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             gh pr create --base main --head "$BRANCH" \
               --title "Add stored images for places" \
-              --body "Images fetched by scripts/fetch_place_images.py (Wikimedia Commons, then the venue's own share image, then a Pexels pool). Places still to try: $PENDING. If that is above 0, run the workflow again before merging; it resumes where it stopped."
+              --body "Images fetched by scripts/fetch_place_images.py (Wikimedia Commons, then the venue's own share image, then a pool of Pixabay or Wikimedia Commons photos). Places still to try: $PENDING. If that is above 0, run the workflow again before merging; it resumes where it stopped."
           else
             gh pr comment "$BRANCH" --body "Updated: $PENDING places still to try."
           fi
