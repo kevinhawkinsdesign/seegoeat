@@ -1,0 +1,67 @@
+name: Fetch Place Images
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: 'Stop fetching after this many minutes (the run resumes next time)'
+        default: '320'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: place-images
+
+env:
+  DATA_FILE: data.js
+  BRANCH: auto/place-images
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      # Start from latest main, but keep images and progress saved by earlier runs.
+      - name: Restore earlier progress
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout "origin/$BRANCH" -- img/places || true
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install pillow
+
+      - name: Fetch images
+        id: fetch
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 scripts/fetch_place_images.py "$DATA_FILE" --max-minutes "${{ inputs.max_minutes }}"
+
+      - name: Push branch and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PENDING: ${{ steps.fetch.outputs.pending }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add img/places "$DATA_FILE"
+          git commit -m "Add stored place images ($PENDING places still to try)" || exit 0
+          git push --force origin "$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$BRANCH" \
+              --title "Add stored images for places" \
+              --body "Images fetched by scripts/fetch_place_images.py (Wikimedia Commons, then the venue's own share image, then a Pexels pool). Places still to try: $PENDING. If that is above 0, run the workflow again before merging; it resumes where it stopped."
+          else
+            gh pr comment "$BRANCH" --body "Updated: $PENDING places still to try."
+          fi
