@@ -398,7 +398,7 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
 .ccard-tag{position:absolute;top:12px;left:12px;z-index:1;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:2px;background:rgba(15,14,12,.8);color:var(--ink);}
 .ccard-tag.dl{background:#4a7fe8;color:#fff;}
 @media(max-width:899px){
-  .crow-h{padding:0 24px;}.crow-list{padding:0 24px 6px;scroll-padding:0 24px;grid-auto-columns:62%;}
+  .crow-h{padding:0 24px;}.crow-t{font-size:22px;white-space:nowrap;}.crow-s{display:none;}.crow-list{padding:0 24px 6px;scroll-padding:0 24px;grid-auto-columns:62%;}
   .mast-sub{font-size:17px;}
   .vprops{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;}
   .vprop{flex:0 0 78%;scroll-snap-align:start;border-right:1px solid var(--rule)!important;border-bottom:none!important;}
@@ -1215,14 +1215,14 @@ ${idx.join('\n')}`;
 
 
 
-function cityCardImg(c){return (META[c]&&META[c].img)||'';}
+function cityCardImg(c){const i=(META[c]&&META[c].img)||'';return i.startsWith('/img/cities/')?i.replace('/img/cities/','/img/cities/card/'):i;}
 function cityCardHTML(c,tag,tagCls){
   const ps=(PLACES[c]||[]).filter(p=>!p.x),m=META[c]||{},fv=ps.filter(p=>p.f).length,img=cityCardImg(c);
   const safe=c.replace(/'/g,"\\'");
   return `<a class="ccard" href="#${encodeURIComponent(slug(c))}" onclick="event.preventDefault();goCity('${safe}')">
     ${img?`<img src="${img}" alt="" loading="lazy">`:`<span class="ccard-flag" aria-hidden="true">${m.emoji||''}</span>`}${tag?`<span class="ccard-tag ${tagCls||''}">${tag}</span>`:''}
     <div class="ccard-b"><div class="ccard-n">${c}</div><div class="ccard-c">${(m.emoji||'')+' '+(m.country||'')}</div>
-    <div class="ccard-m"><span><b>${ps.length}</b> places</span>${fv?`<span><b>${fv}</b> favourites</span>`:''}</div></div></a>`;
+    <div class="ccard-m"><span><b>${ps.length}</b> places</span>${fv?`<span><b>${fv}</b> favourite${fv>1?'s':''}</span>`:''}</div></div></a>`;
 }
 function renderHomeRows(){
   const el=document.getElementById('homeRows');if(!el)return;

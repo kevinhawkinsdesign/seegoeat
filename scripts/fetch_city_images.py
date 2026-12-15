@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Store one photo per city: the lead image of the city's Wikipedia article.
 
-Saves img/cities/<slug>.webp (1600 px wide) and sets META[city].img and .ic (credit) in data.js,
+Saves img/cities/<slug>.webp (1600 px wide) plus a 600 px card version in img/cities/card/ and sets META[city].img and .ic (credit) in data.js,
 so the homepage cards and city heroes load a stored image instead of calling Wikipedia per visit.
 Only cities without a stored image are fetched; free-licensed images only.
 
@@ -83,6 +83,9 @@ def main():
             rel = f'img/cities/{slug(city)}.webp'
             os.makedirs(os.path.join(ROOT, 'img/cities'), exist_ok=True)
             img.save(os.path.join(ROOT, rel), 'WEBP', quality=QUALITY, method=6)
+            card = img.resize((600, round(img.height * 600 / img.width)), Image.LANCZOS)
+            os.makedirs(os.path.join(ROOT, 'img/cities/card'), exist_ok=True)
+            card.save(os.path.join(ROOT, 'img/cities/card', os.path.basename(rel)), 'WEBP', quality=70, method=6)
         except Exception as e:
             print(f'{city}: download failed: {e}', flush=True)
             skipped += 1
