@@ -572,7 +572,7 @@ function cityUrl(c){return location.origin+location.pathname+'#'+encodeURICompon
 function setCityMeta(c,m,pl){
   const d=new Date((m.updated||SITE_UPDATED)+'T12:00:00');
   const t=document.getElementById('cUpdated');t.dateTime=m.updated||SITE_UPDATED;
-  t.textContent=d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Madrid'});
+  t.textContent=d.getDate()+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()]+' '+d.getFullYear();
   const favs=pl.filter(p=>p.f).length;
   document.title=`${c}: ${favs?favs+' favourites and ':''}${pl.length} places · SeeGoEat`;
   const tag=(m.tagline||'').replace(/^\P{L}+/u,'').trim();
