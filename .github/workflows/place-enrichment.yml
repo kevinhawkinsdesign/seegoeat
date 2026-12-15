@@ -1,0 +1,55 @@
+name: Place Enrichment
+
+# Addresses, phones, websites, cuisine, pins and closures from open datasets:
+# Foursquare Open Source Places (Apache 2.0), then Overture Maps Places (CDLA-Permissive-2.0).
+# No Google APIs. The script stops by 25 minutes; the job is killed at 30.
+on:
+  schedule:
+    - cron: '37 8 * * 1'   # Mondays 09:37 Barcelona time (CET); 10:37 in summer (CEST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  DATA_FILE: data.js
+  BRANCH: auto/place-enrichment
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Free disk space for the ~10 GB Foursquare download
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /tmp
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install pillow pyarrow numpy
+
+      - name: Enrich places
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python3 scripts/enrich_places.py "$DATA_FILE" --max-minutes 25 --report enrich-report.md
+
+      - name: Push branch and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add "$DATA_FILE"
+          git commit -m "Place enrichment: addresses, details and closures"
+          git push --force origin "$BRANCH"
+          cat enrich-report.md >> "$GITHUB_STEP_SUMMARY"
+          # This repo may not allow Actions to open PRs; the branch and the run summary still hold the results.
+          gh pr create --base main --head "$BRANCH" --title "Place enrichment: addresses, details and closures" \
+            --body-file enrich-report.md || gh pr edit "$BRANCH" --body-file enrich-report.md \
+            || echo "::notice::Could not open a PR; open one from branch $BRANCH"
