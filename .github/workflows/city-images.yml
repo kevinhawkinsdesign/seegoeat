@@ -3,9 +3,6 @@ name: City Images
 # Stores one Wikipedia lead photo per city (img/cities) and records it in data.js.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/homepage-redesign]
-    paths: [scripts/fetch_city_images.py, .github/workflows/city-images.yml]
 
 permissions:
   contents: write
