@@ -44896,5 +44896,91 @@
 "src": "wikimedia",
 "img": "kangaroo-island/vivonne-bay-d20cad.webp",
 "ic": "Photo: World4srk, CC BY-SA 4.0, via Wikimedia Commons"
+},
+"Paris|Musée d'Orsay": {
+"src": "wikimedia",
+"img": "paris/musee-d-orsay-fdc70c.webp",
+"ic": "Photo: DXR, CC BY-SA 3.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Paris|Musée du Louvre": {
+"src": "wikimedia",
+"img": "paris/musee-du-louvre-9352f1.webp",
+"ic": "Photo: Benh LIEU SONG (Flickr), CC BY-SA 3.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Paris|Chouchou Hotel": {
+"src": "pool",
+"img": "pool/places-to-stay/px301813.webp",
+"ic": "Photo: GloriaAgostina on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Tuileries Christmas Market": {
+"src": "pool",
+"img": "pool/places-to-see/px7950617.webp",
+"ic": "Photo: RAFABRITTO on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Ferona": {
+"src": "pool",
+"img": "pool/food/px2292901.webp",
+"ic": "Photo: LAWJR on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Bustronome": {
+"src": "pool",
+"img": "pool/food/px1414422.webp",
+"ic": "Photo: Fclaria on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Caveau de la Huchette": {
+"src": "wikimedia",
+"img": "paris/caveau-de-la-huchette-d9c740.webp",
+"ic": "Photo: Richardprins, CC0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Paris|Le Fumoir": {
+"src": "pool",
+"img": "pool/nightlife/px824978.webp",
+"ic": "Photo: 733215 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Nose": {
+"src": "wikimedia",
+"img": "paris/nose-be1ba8.webp",
+"ic": "Photo: Warden, CC BY-SA 3.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Paris|AURA Invalides": {
+"src": "pool",
+"img": "pool/places-to-see/px4848202.webp",
+"ic": "Photo: khiller56 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Déjà-Vu": {
+"src": "pool",
+"img": "pool/nightlife/px1748144.webp",
+"ic": "Photo: fradellafra on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Gibus Club": {
+"src": "pool",
+"img": "pool/nightlife/px5130092.webp",
+"ic": "Photo: paolodepascale on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Paris|Café du Commerce": {
+"src": "wikimedia",
+"img": "paris/cafe-du-commerce-fde7cb.webp",
+"ic": "Photo: Ralf.treinen, CC BY-SA 3.0, via Wikimedia Commons",
+"wiki_checked": true
 }
 }
