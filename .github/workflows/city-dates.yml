@@ -1,0 +1,31 @@
+name: Update City Dates
+
+# Sets each city's "Updated" date to the last day a place was added to or removed from it.
+on:
+  push:
+    branches: [main]
+    paths: ['data.js']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Recompute city dates
+        run: python3 scripts/city_dates.py data.js
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update city dates"
+          git push origin HEAD:main
