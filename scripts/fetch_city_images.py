@@ -11,7 +11,7 @@ import io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(__file__))
-from fetch_place_images import get_json, http_get, strip_tags, slug
+from fetch_place_images import get_json, http_get, strip_tags, slug, load_places
 
 W, QUALITY = 1600, 72
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -50,7 +50,7 @@ def lead_image(title):
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else 'data.js'
     s, m, meta = load_meta(path)
-    places = json.loads(re.search(r'^const PLACES=(\{.*\});\s*$', s, re.M).group(1))
+    places = load_places(path)[3]
     done = skipped = 0
     for city in places:
         mt = meta.setdefault(city, {})
