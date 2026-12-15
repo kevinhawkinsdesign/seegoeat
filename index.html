@@ -97,7 +97,7 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
 .pli .ppill{margin-bottom:0;}
 @media(min-width:700px){
   .pllist{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;padding:8px 0 24px;}
-  .pli{flex-direction:column;gap:0;padding:0;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:var(--warm);transition:transform .2s,border-color .2s,background .15s;}
+  .pli{flex-direction:column;align-items:stretch;gap:0;padding:0;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:var(--warm);transition:transform .2s,border-color .2s,background .15s;}
   .pli:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.18);}
   .pli-img{width:100%;height:auto;aspect-ratio:16/10;}
   .pli-img img{transition:transform .4s;}
@@ -107,10 +107,15 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
   .pli-meta{margin-bottom:10px;}
   .pli-name{font-size:19px;}
   .pli-desc{-webkit-line-clamp:3;}
-  .pml{margin-top:auto;padding-top:6px;}
+  .pli-foot{margin-top:auto;padding-top:8px;}
   .pclosed{align-self:flex-start;}
 }
 .pml:hover{color:var(--green);}
+.pli-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.pli-view{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-muted);transition:color .15s;}
+.pli:hover .pli-view{color:var(--orange);}
+.pli-pin{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid rgba(255,255,255,.14);border-radius:50%;color:var(--ink-muted);transition:color .15s,border-color .15s;}
+.pli-pin:hover{color:var(--ink);border-color:rgba(255,255,255,.35);}
 .mover{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:200;display:none;align-items:center;justify-content:center;padding:36px;}
 .mover.on{display:flex;}
 .modal{background:var(--paper);max-width:560px;width:100%;max-height:82vh;overflow-y:auto;position:relative;}
@@ -615,7 +620,7 @@ function renderPlaces(k){
         ${starsHTML(p.r)}
         ${p.x?'<span class="pclosed">Permanently closed</span>':''}
         ${p.d?(p.f?`<div class="pli-desc pli-review"><span class="pli-rlabel">My review</span>“${p.d}”</div>`:`<div class="pli-desc">${p.d}</div>`):''}
-        ${p.u?`<a class="pml" href="${p.u}" target="_blank" rel="noopener" onclick="event.stopPropagation()">↗ Maps</a>`:''}
+        <div class="pli-foot"><span class="pli-view">View place <span aria-hidden="true">→</span></span>${p.u?`<a class="pli-pin" href="${p.u}" target="_blank" rel="noopener" title="Open in Google Maps" aria-label="Open ${p.n.replace(/"/g,'&quot;')} in Google Maps" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></a>`:''}</div>
       </div>
     </div>`;
   }).join('')}</div>`;
