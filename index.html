@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SeeGoEat, Kevin Hawkins</title>
+<meta name="description" id="metaDesc" content="Kevin Hawkins' personal guide to places to eat, drink, stay and see in cities around the world.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -149,6 +150,15 @@ a.minfo-row:hover svg{color:var(--orange);}
 .mactions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
 .mshare{height:44px;padding:0 20px;background:none;border:1px solid rgba(255,255,255,.25);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;}
 .mshare:hover{border-color:var(--ink);}
+.chmeta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:6px;font-size:13px;color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.7);}
+.chmeta a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);}
+.chmeta a:hover{border-color:#fff;}
+.chmeta-dot{opacity:.6;}
+.chshare{display:flex;align-items:center;gap:10px;margin-top:14px;}
+.chsh-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(12,11,10,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;cursor:pointer;transition:border-color .15s,color .15s;}
+.chsh-btn:hover{border-color:var(--orange);color:var(--orange);}
+.chsh-btn[hidden]{display:none;}
+.chsh-note{font-size:12px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7);}
 .pl-tools{position:sticky;top:56px;z-index:50;background:rgba(15,14,12,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:12px 0 10px;margin-bottom:14px;border-bottom:1px solid var(--rule);}
 .pl-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
 .pl-search{flex:1 1 240px;min-width:0;height:38px;padding:0 14px;background:var(--warm);border:1px solid rgba(255,255,255,.14);border-radius:6px;color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;outline:none;}
@@ -443,6 +453,13 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
         <span class="che" id="cEmoji"></span>
         <h2 id="cName"></h2>
         <span class="chc" id="cCountry"></span>
+        <div class="chmeta"><span>By <a href="/about">Kevin Hawkins</a></span><span class="chmeta-dot" aria-hidden="true">·</span><span>Updated <time id="cUpdated"></time></span></div>
+        <div class="chshare" aria-label="Share this city">
+          <a class="chsh-btn" id="shFb" target="_blank" rel="noopener" title="Share on Facebook" aria-label="Share on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.1L14.2 2C11 2 10.3 4.4 10.3 5.9v2.6H8.5V12h1.8v10H14V12h2.7l.4-3.5z"/></svg></a>
+          <button type="button" class="chsh-btn" id="shCopy" onclick="copyCityLink()" title="Copy link" aria-label="Copy link"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg></button>
+          <button type="button" class="chsh-btn" id="shNative" onclick="shareCity()" title="Share" aria-label="Share" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+          <span class="chsh-note" id="shNote" role="status"></span>
+        </div>
               </div>
       <div class="chs">
         <div class="cs"><span class="csn" id="cTotal"></span><span class="csl">Places</span></div>
@@ -549,7 +566,27 @@ function loadCityHero(c,m){
 }
 
 
+const SITE_UPDATED='2026-12-15';
+function cityUrl(c){return location.origin+location.pathname+'#'+encodeURIComponent(slug(c));}
+function setCityMeta(c,m,pl){
+  const d=new Date((m.updated||SITE_UPDATED)+'T12:00:00');
+  const t=document.getElementById('cUpdated');t.dateTime=m.updated||SITE_UPDATED;
+  t.textContent=d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Madrid'});
+  const favs=pl.filter(p=>p.f).length;
+  document.title=`${c}: ${favs?favs+' favourites and ':''}${pl.length} places · SeeGoEat`;
+  const tag=(m.tagline||'').replace(/^\P{L}+/u,'').trim();
+  document.getElementById('metaDesc').content=tag?tag.slice(0,155):`Kevin Hawkins' guide to ${c}, ${m.country}.`;
+  document.getElementById('shFb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(cityUrl(c));
+  document.getElementById('shNative').hidden=!navigator.share;
+  document.getElementById('shNote').textContent='';
+}
+function copyCityLink(){
+  const url=cityUrl(city),note=document.getElementById('shNote');
+  (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>{note.textContent='Link copied';setTimeout(()=>note.textContent='',1800);}).catch(()=>prompt('Copy this link',url));
+}
+function shareCity(){if(navigator.share)navigator.share({title:document.title,url:cityUrl(city)}).catch(()=>{});}
 function goHome(noPush){
+  document.title='SeeGoEat, Kevin Hawkins';
   document.getElementById('pg-home').classList.add('on');
   document.getElementById('pg-city').classList.remove('on');
   document.getElementById('pg-submit').classList.remove('on');
@@ -568,6 +605,7 @@ function goCity(c,noPush,startTab){
   document.getElementById('cEmoji').textContent=m.emoji;
   document.getElementById('cName').textContent=c;
   document.getElementById('cCountry').textContent=m.country;
+  setCityMeta(c,m,pl);
   document.getElementById('cTagline').textContent=m.tagline;
   document.getElementById('cTotal').textContent=pl.length;
   document.getElementById('cCats').textContent=cats.length;
