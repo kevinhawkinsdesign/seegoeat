@@ -1,0 +1,33 @@
+name: City Images
+
+# Stores one Wikipedia lead photo per city (img/cities) and records it in data.js.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/homepage-redesign]
+    paths: [scripts/fetch_city_images.py, .github/workflows/city-images.yml]
+
+permissions:
+  contents: write
+
+concurrency: city-images
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python3 scripts/fetch_city_images.py data.js
+      - name: Commit photos
+        run: |
+          git add data.js img/cities
+          git diff --cached --quiet && exit 0
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Store city photos from Wikipedia"
+          git push origin HEAD:${GITHUB_REF_NAME}

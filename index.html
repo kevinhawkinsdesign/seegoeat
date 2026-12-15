@@ -30,13 +30,13 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
 .nav-home.on{color:var(--ink);}
 .nav-home.on::after{transform:scaleX(1);}
 .pg{display:none;} .pg.on{display:block;}
-.mast{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0;border-bottom:1px solid var(--rule);overflow:hidden;background:#000;}.mast-bg{position:absolute;inset:0;background-image:url(https://kevinhawkinsdesign.com/wp-content/uploads/2022/02/IMG_2202.jpg);background-size:cover;background-position:right center;opacity:.55;}.mast-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.3) 60%,rgba(0,0,0,.1) 100%);}.mast-content{position:relative;z-index:1;padding:52px 48px 64px;}
+.mast{position:relative;min-height:78vh;display:flex;align-items:flex-end;padding:0;border-bottom:1px solid var(--rule);overflow:hidden;background:#000;}.mast-bg{position:absolute;inset:0;background-image:url(https://kevinhawkinsdesign.com/wp-content/uploads/2022/02/IMG_2202.jpg);background-size:cover;background-position:right center;opacity:.55;}.mast-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.3) 60%,rgba(0,0,0,.1) 100%);}.mast-content{position:relative;z-index:1;padding:52px 48px 64px;}
 .kicker{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;display:flex;align-items:center;gap:12px;text-shadow:0 2px 12px rgba(0,0,0,.8);}
 .kicker::after{content:'';display:block;height:1px;width:44px;background:var(--accent);}
 .mast h1{font-family:'Playfair Display',serif;font-size:66px;line-height:1.06;font-weight:700;letter-spacing:-0.03em;margin-bottom:22px;}
 .mast h1 em{font-style:italic;color:var(--accent);}
 .mast-sub{font-size:17px;color:var(--ink-light);max-width:520px;line-height:1.75;}
-.vprops{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule);}.vprop{padding:36px 40px;border-right:1px solid var(--rule);}.vprop:last-child{border-right:none;}.vprop-icon{font-size:32px;margin-bottom:16px;display:block;}.vprop-title{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;font-style:italic;color:var(--ink);}.vprop-desc{font-size:14px;color:var(--ink-light);line-height:1.7;}.stats{display:flex;border-bottom:1px solid var(--rule);}
+.vprops{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule);}.vprop{padding:36px 40px;border-right:1px solid var(--rule);}.vprop:last-child{border-right:none;}.vprop-icon{margin-bottom:16px;display:block;color:var(--orange);}.vprop-title{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;font-style:italic;color:var(--ink);}.vprop-desc{font-size:14px;color:var(--ink-light);line-height:1.7;}.stats{display:flex;border-bottom:1px solid var(--rule);}
 .stat{flex:1;padding:26px 30px;border-right:1px solid var(--rule);}
 .stat:last-child{border-right:none;}
 .sn{font-family:'Playfair Display',serif;font-size:40px;font-weight:700;line-height:1;display:block;margin-bottom:5px;}
@@ -59,6 +59,7 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;f
 .ccta::after{content:'→';transition:transform .18s;}
 .cc:hover .ccta::after{transform:translateX(3px);}
 .chero{padding:44px 48px 36px;border-bottom:1px solid var(--rule);position:relative;overflow:hidden;background:#000;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;}
+.chero-credit{position:absolute;right:12px;bottom:8px;z-index:2;font-size:10px;color:rgba(250,248,244,.55);max-width:60%;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .chero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.9;transition:opacity .4s;}
 .chero-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.28) 45%,rgba(0,0,0,.05) 100%);}
 .chero h2,.che,.chc{text-shadow:0 2px 14px rgba(0,0,0,.65);}
@@ -212,7 +213,7 @@ a.minfo-row:hover svg{color:var(--orange);}
 .about{background:#000;color:var(--ink);padding:60px 48px;display:grid;grid-template-columns:1fr 1px 320px;gap:44px;align-items:center;}
 .adiv{background:rgba(255,255,255,.1);}
 .about h3{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;line-height:1.15;margin-bottom:14px;}
-.about h3 em{font-style:italic;color:var(--green);}
+.about h3 em{font-style:italic;color:var(--orange);}
 .about p{font-size:15px;color:rgba(250,248,244,.7);line-height:1.75;margin-bottom:10px;}
 .alinks{display:flex;flex-direction:column;}
 .al{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;transition:color .15s;}
@@ -370,6 +371,42 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
 .leaflet-popup-content{margin:14px 16px;font-family:'DM Sans',sans-serif;}
 .sge-pin-btn{background:#f06030;color:#0f0e0c;border:none;padding:8px 14px;font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;width:100%;margin-top:8px;}
 .sge-pin-btn:hover{opacity:.85;}
+
+/* homepage: search in hero, city rows */
+.mast-content{width:100%;max-width:980px;}
+.mast-sub{font-size:19px;color:var(--ink);margin-bottom:28px;}
+.mast .ai-search-wrap{padding:0;margin:0;max-width:720px;}
+.mast .ai-search-input{background:rgba(15,14,12,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-color:rgba(255,255,255,.18);font-size:15px;padding:16px 20px;}
+.mast .ai-search-results:not(:empty){background:rgba(15,14,12,.94);border:1px solid var(--rule);border-radius:4px;margin-top:10px;padding:8px 16px;max-height:60vh;overflow:auto;}
+.crow-sec{padding:44px 0 8px;border-bottom:1px solid var(--rule);}
+.crow{margin-bottom:36px;}
+.crow-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:0 48px;margin-bottom:16px;}
+.crow-t{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;letter-spacing:-.01em;}
+.crow-t em{color:var(--orange);font-style:italic;}
+.crow-s{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted);}
+.crow-list{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:14px;overflow-x:auto;padding:0 48px 6px;scroll-snap-type:x mandatory;scroll-padding:0 48px;scrollbar-width:thin;}
+.ccard{scroll-snap-align:start;position:relative;display:block;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:var(--warm);cursor:pointer;color:var(--ink);text-decoration:none;border:1px solid var(--rule);}
+.ccard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.ccard:hover img{transform:scale(1.05);}
+.ccard::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.25) 50%,rgba(0,0,0,0) 75%);}
+.ccard-b{position:absolute;left:0;right:0;bottom:0;padding:16px;z-index:1;}
+.ccard-n{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;line-height:1.15;}
+.ccard-c{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.75);margin-top:4px;}
+.ccard-m{font-size:12px;color:rgba(250,248,244,.85);margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;}
+.ccard-m b{color:var(--orange);font-weight:700;}
+.ccard-flag{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:72px;background:radial-gradient(circle at 50% 35%,#2a2520,#12100e);padding-bottom:30%;}
+.ccard-tag{position:absolute;top:12px;left:12px;z-index:1;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:2px;background:rgba(15,14,12,.8);color:var(--ink);}
+.ccard-tag.dl{background:#4a7fe8;color:#fff;}
+@media(max-width:899px){
+  .crow-h{padding:0 24px;}.crow-list{padding:0 24px 6px;scroll-padding:0 24px;grid-auto-columns:62%;}
+  .mast-sub{font-size:17px;}
+  .vprops{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;}
+  .vprop{flex:0 0 78%;scroll-snap-align:start;border-right:1px solid var(--rule)!important;border-bottom:none!important;}
+  .stats{flex-wrap:wrap;}
+  .stat{flex:0 0 50%!important;border-bottom:1px solid var(--rule);}
+  .stat:nth-child(2n){border-right:none!important;}
+}
+@media(max-width:600px){.mast .ai-search-row{flex-direction:row;}.mast .ai-search-btn{padding:14px 14px;}}
 </style>
 </head>
 <body>
@@ -399,22 +436,30 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
     <div class="mast-content">
       <p class="kicker">Places worth the detour.</p>
       <h1>See. Go. <em>Eat.</em></h1>
-      <p class="mast-sub">Hi, I'm Kevin. I've spent three decades eating and exploring my way across 74 countries, and this is my honest record of what's been worth it. No sponsorships, no algorithms, no filler. Every place here I've visited myself, and everything on this list genuinely earned its spot.</p>
+      <p class="mast-sub">74 countries. Every place visited. Zero sponsored.</p>
+  <div class="ai-search-wrap">
+    <div class="ai-search-row">
+      <input class="ai-search-input" id="aiSearchInput" placeholder="Search places… e.g. &quot;best pasta in Italy&quot; or &quot;rooftop bar&quot;" oninput="localSearch(this.value)" onkeydown="if(event.key==='Enter'){aiSearch();}" autocomplete="off">
+      <button class="ai-search-btn" onclick="aiSearch()">✦ Ask AI</button>
+    </div>
+    <div class="ai-search-results" id="aiSearchResults"></div>
+  </div>
     </div>
   </div>
+  <section class="crow-sec" id="homeRows"></section>
   <div class="vprops">
     <div class="vprop">
-      <span class="vprop-icon">👁</span>
+      <span class="vprop-icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
       <div class="vprop-title">See</div>
       <p class="vprop-desc">Uncover the places that make a city worth visiting, the neighbourhoods, viewpoints, and hidden corners that don't make the brochures.</p>
     </div>
     <div class="vprop">
-      <span class="vprop-icon">🧳</span>
+      <span class="vprop-icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>
       <div class="vprop-title">Go</div>
       <p class="vprop-desc">Stay somewhere that actually adds to the trip. Riads, boutique hotels, beach houses, and city hideaways chosen for character over category.</p>
     </div>
     <div class="vprop">
-      <span class="vprop-icon">🍽</span>
+      <span class="vprop-icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 2 2v8"/><path d="M11 3v8a2 2 0 0 1-2 2"/><path d="M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 5 3.5 5"/></svg></span>
       <div class="vprop-title">Eat</div>
       <p class="vprop-desc">Eat extraordinarily well, whether that's a three-Michelin-star tasting menu or a market stall that changes your understanding of a single ingredient.</p>
     </div>
@@ -430,19 +475,12 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
   </div>
   <div class="shd"><div class="shr"></div><span class="shl">Choose a city</span><div class="shr"></div></div>
 
-  <div class="ai-search-wrap">
-    <div class="ai-search-row">
-      <input class="ai-search-input" id="aiSearchInput" placeholder="Search places… e.g. &quot;best pasta in Italy&quot; or &quot;rooftop bar&quot;" oninput="localSearch(this.value)" onkeydown="if(event.key==='Enter'){aiSearch();}" autocomplete="off">
-      <button class="ai-search-btn" onclick="aiSearch()">✦ Ask AI</button>
-    </div>
-    <div class="ai-search-results" id="aiSearchResults"></div>
-  </div>
-
   <div class="expand-all-bar"><button class="expand-all-btn" id="expandAllBtn" onclick="expandCollapseAll()">Expand all</button></div>
   <div class="cgrid" id="cityGrid"></div>
   <div class="about">
     <div>
       <h3>Why these lists<br><em>actually matter</em></h3>
+      <p>Hi, I'm Kevin. I've spent three decades eating and exploring my way across 74 countries, and this is my honest record of what's been worth it. No sponsorships, no algorithms, no filler. Every place here I've visited myself, and everything on this list genuinely earned its spot.</p>
       <p>I've stayed in hundreds of towns and cities across 70+ countries, eaten at thousands of tables, and built food and wine communities from scratch. These lists aren't content, they're the distillation of that.</p>
       <p>I also run The Common Thread, a food and wine community of 1,500 members in Barcelona, hosting supper clubs, wine tastings, and chef dinners. When I save something, it earned it.</p>
     </div>
@@ -459,6 +497,7 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
 <div class="pg" id="pg-city">
   <div class="chero">
     <div class="chero-bg" id="cheroBg"></div>
+    <span class="chero-credit" id="cheroCredit"></span>
     <div class="chero-ov"></div>
     <div class="chero-top">
       <div>
@@ -561,6 +600,7 @@ function loadCityHero(c,m){
   const bg=document.getElementById('cheroBg');
   if(!bg) return;
   bg.style.backgroundImage='none';
+  const cr=document.getElementById('cheroCredit');if(cr)cr.textContent=m.img&&m.ic?m.ic:'';
   if(m.img){ bg.style.backgroundImage=`url(${m.img})`; return; }
   const title=encodeURIComponent(m.wiki||c);
   if(_imgCache[title]!==undefined){
@@ -1045,6 +1085,7 @@ function expandCollapseAll(){
   document.getElementById('stTotal').textContent=total;
   document.getElementById('stCities').textContent=cityCount;
   document.getElementById('stReviewed').textContent=reviewed;
+  renderHomeRows();
   const initRaw=decodeURIComponent(location.hash.slice(1));
   {
     const initParts=initRaw.split('/');
@@ -1173,6 +1214,28 @@ ${idx.join('\n')}`;
 }
 
 
+
+function cityCardImg(c){return (META[c]&&META[c].img)||'';}
+function cityCardHTML(c,tag,tagCls){
+  const ps=(PLACES[c]||[]).filter(p=>!p.x),m=META[c]||{},fv=ps.filter(p=>p.f).length,img=cityCardImg(c);
+  const safe=c.replace(/'/g,"\\'");
+  return `<a class="ccard" href="#${encodeURIComponent(slug(c))}" onclick="event.preventDefault();goCity('${safe}')">
+    ${img?`<img src="${img}" alt="" loading="lazy">`:`<span class="ccard-flag" aria-hidden="true">${m.emoji||''}</span>`}${tag?`<span class="ccard-tag ${tagCls||''}">${tag}</span>`:''}
+    <div class="ccard-b"><div class="ccard-n">${c}</div><div class="ccard-c">${(m.emoji||'')+' '+(m.country||'')}</div>
+    <div class="ccard-m"><span><b>${ps.length}</b> places</span>${fv?`<span><b>${fv}</b> favourites</span>`:''}</div></div></a>`;
+}
+function renderHomeRows(){
+  const el=document.getElementById('homeRows');if(!el)return;
+  const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const fmt=d=>{const [y,mo,da]=(d||'').split('-');return y?`${+da} ${MON[+mo-1]}`:''};
+  const cities=Object.keys(PLACES);
+  const recent=cities.filter(c=>META[c]&&META[c].updated).sort((a,b)=>META[b].updated.localeCompare(META[a].updated)||(PLACES[b].length-PLACES[a].length)).slice(0,10);
+  const dl=cities.map(c=>[c,PLACES[c].filter(p=>p.dl&&!p.x).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,10);
+  el.innerHTML=`<div class="crow"><div class="crow-h"><h2 class="crow-t">Recently <em>updated</em></h2><span class="crow-s">New places added</span></div>
+    <div class="crow-list">${recent.map(c=>cityCardHTML(c,fmt(META[c].updated))).join('')}</div></div>`+
+    (dl.length?`<div class="crow"><div class="crow-h"><h2 class="crow-t">Dua Lipa's <em>picks</em></h2><span class="crow-s">${dl.length} cities</span></div>
+    <div class="crow-list">${dl.map(([c,n])=>cityCardHTML(c,n+' DL pick'+(n>1?'s':''),'dl')).join('')}</div></div>`:'');
+}
 function goHomeMap(){
   if(document.getElementById('pg-home').classList.contains('on')){
     document.getElementById('homeMapWrap').scrollIntoView({behavior:'smooth'});
