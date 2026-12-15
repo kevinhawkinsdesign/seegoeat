@@ -1,0 +1,44 @@
+name: Hero Photo
+
+# One-off: store the homepage portrait in the repo instead of hotlinking the old WordPress site.
+on:
+  push:
+    branches: [claude/hero-photo]
+    paths: [.github/workflows/hero-photo.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Download portrait
+        run: |
+          for u in https://www.kevinthecreator.com/wp-content/uploads/2022/02/IMG_2202.jpg \
+                   https://kevinthecreator.com/wp-content/uploads/2022/02/IMG_2202.jpg \
+                   https://kevinhawkinsdesign.com/wp-content/uploads/2022/02/IMG_2202.jpg \
+                   https://www.kevinhawkinsdesign.com/wp-content/uploads/2022/02/IMG_2202.jpg; do
+            code=$(curl -sSL -A "Mozilla/5.0" -o /tmp/hero.jpg -w "%{http_code} %{content_type}" --max-time 30 "$u" || true)
+            echo "$u -> $code"
+            if echo "$code" | grep -q "^200 image"; then break; fi
+            rm -f /tmp/hero.jpg
+          done
+          test -s /tmp/hero.jpg
+          python3 -c "
+          from PIL import Image, ImageOps
+          im = ImageOps.exif_transpose(Image.open('/tmp/hero.jpg')).convert('RGB')
+          print('original', im.size)
+          if im.width > 2400: im = im.resize((2400, round(im.height * 2400 / im.width)), Image.LANCZOS)
+          im.save('img/hero-kevin.webp', 'WEBP', quality=78, method=6)
+          print('saved', im.size)"
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add img/hero-kevin.webp
+          git commit -m "Store homepage portrait"
+          git push origin HEAD:claude/hero-photo
