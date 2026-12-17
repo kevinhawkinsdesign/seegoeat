@@ -45118,31 +45118,484 @@
 "wiki_checked": true
 },
 "Amsterdam|Park Zuid": {
-"src": "none",
+"src": "pool",
+"img": "pool/food/px2097978.webp",
+"ic": "Photo: jonathanvalencia5 on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "Washington DC|Canopy by Hilton Washington DC The Wharf": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-stay/px5858069.webp",
+"ic": "Photo: hshotels on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "Washington DC|United States Holocaust Memorial Museum": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-see/px1168302.webp",
+"ic": "Photo: LubosHouska on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "New York City|Institute of Culinary Education": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-see/px5834006.webp",
+"ic": "Photo: Tama66 on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "New York City|Kung Fu Tea": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-see/px6994803.webp",
+"ic": "Photo: alfredhofmeister on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "London|the Design Museum": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-see/px89197.webp",
+"ic": "Photo: PublicDomainPictures on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 },
 "London|Victoria and Albert Museum": {
-"src": "none",
+"src": "pool",
+"img": "pool/places-to-see/px7358064.webp",
+"ic": "Photo: Surprising_Media on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Sydney|Cho Cho San": {
+"src": "pool",
+"img": "pool/food/px939437.webp",
+"ic": "Photo: RestaurantAnticaRoma on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Sydney|Continental Deli Bar Bistro": {
+"src": "pool",
+"img": "pool/food/px1971556.webp",
+"ic": "Photo: Daria-Yakovleva on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Melbourne|National Gallery of Victoria": {
+"src": "wikimedia",
+"img": "melbourne/national-gallery-of-victoria-baf9be.webp",
+"ic": "Photo: Shkuru Afshar, CC BY-SA 4.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Cologne|Club Volta": {
+"src": "pool",
+"img": "pool/places-to-see/px8434099.webp",
+"ic": "Photo: lecreusois on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Cologne|Grissini Restaurant & Terrasse": {
+"src": "pool",
+"img": "pool/food/px1971556.webp",
+"ic": "Photo: Daria-Yakovleva on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Cologne|Sticky Fingers Restaurant & Terrasse": {
+"src": "pool",
+"img": "pool/food/px3545650.webp",
+"ic": "Photo: Huahom on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Cologne|Weinstube Bacchus": {
+"src": "pool",
+"img": "pool/nightlife/px4607835.webp",
+"ic": "Photo: Sunriseforever on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|7-Eleven Tokyo": {
+"src": "pool",
+"img": "pool/places-to-see/px5030692.webp",
+"ic": "Photo: Herrte on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|Age.3 Ginza": {
+"src": "pool",
+"img": "pool/food/px3023040.webp",
+"ic": "Photo: ducken99 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|Grandfather's": {
+"src": "pool",
+"img": "pool/nightlife/px2625097.webp",
+"ic": "Photo: StockSnap on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|Grandfather's bar": {
+"src": "pool",
+"img": "pool/nightlife/px2250007.webp",
+"ic": "Photo: pasevichbogdan on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|Isetan Shinjuku": {
+"src": "pool",
+"img": "pool/places-to-see/px7449282.webp",
+"ic": "Photo: OrnaW on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|SANDO LAB TOKYO Akihabara": {
+"src": "pool",
+"img": "pool/food/px1971556.webp",
+"ic": "Photo: Daria-Yakovleva on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|The SG Club": {
+"src": "pool",
+"img": "pool/nightlife/px6878006.webp",
+"ic": "Photo: tianya1223 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Tokyo|X Coffee Ginza": {
+"src": "pool",
+"img": "pool/food/px656223.webp",
+"ic": "Photo: fudowakira0 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|551 HORAI Takashimaya Kyoto": {
+"src": "pool",
+"img": "pool/food/px601581.webp",
+"ic": "Photo: stokpic on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|Gion Unagi Kawato": {
+"src": "pool",
+"img": "pool/food/px2823942.webp",
+"ic": "Photo: RitaE on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|Katsukura Tonkatsu Sanjo Maison": {
+"src": "pool",
+"img": "pool/food/px1850039.webp",
+"ic": "Photo: Pexels on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|Kyoto Mo:Mo Pasal": {
+"src": "pool",
+"img": "pool/food/px1339061.webp",
+"ic": "Photo: 51581 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|Ramen Mugyu Vol. 2 Karasuma": {
+"src": "pool",
+"img": "pool/food/px3545650.webp",
+"ic": "Photo: Huahom on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Kyoto|SAMURAI NINJA MUSEUM Kyoto": {
+"src": "wikimedia",
+"img": "kyoto/samurai-ninja-museum-kyoto-e7dd88.webp",
+"ic": "Photo: Katsushika Hokusai\nderivative work: AMorozov, Public domain, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Osaka|EAGLE OSAKA": {
+"src": "pool",
+"img": "pool/nightlife/px3285496.webp",
+"ic": "Photo: BarbeeAnne on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Osaka|Osaka Fukushima Wagyu Onishi": {
+"src": "pool",
+"img": "pool/food/px5568608.webp",
+"ic": "Photo: RitaE on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Osaka|Ten'no-den Restaurant": {
+"src": "pool",
+"img": "pool/food/px2580200.webp",
+"ic": "Photo: marcelokato on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Corfu|Glyfada Beach": {
+"src": "pool",
+"img": "pool/places-to-see/px5941345.webp",
+"ic": "Photo: sontung57 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Valencia|Plaça de l'Ajuntament": {
+"src": "pool",
+"img": "pool/places-to-see/px3862664.webp",
+"ic": "Photo: liliy2025 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Los Angeles|Fountain Theatre": {
+"src": "pool",
+"img": "pool/places-to-see/px4848202.webp",
+"ic": "Photo: khiller56 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Los Angeles|LA Times Building Rooftop": {
+"src": "pool",
+"img": "pool/places-to-see/px3864462.webp",
+"ic": "Photo: Lens_and_Light on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Los Angeles|Los Angeles Athletic Club": {
+"src": "wikimedia",
+"img": "los-angeles/los-angeles-athletic-club-e91f18.webp",
+"ic": "Photo: Los Angeles Football Club, Public domain, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Los Angeles|Rodeo Drive": {
+"src": "wikimedia",
+"img": "los-angeles/rodeo-drive-34ea51.webp",
+"ic": "Photo: jjron, GFDL 1.2, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Los Angeles|Silver Lake Meadow": {
+"src": "wikimedia",
+"img": "los-angeles/silver-lake-meadow-4f58d7.webp",
+"ic": "Photo: Matsujima, CC BY-SA 4.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Los Angeles|Silver Lake Reservoir": {
+"src": "wikimedia",
+"img": "los-angeles/silver-lake-reservoir-633724.webp",
+"ic": "Photo: Matsujima, CC BY-SA 4.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Los Angeles|The NoMad Los Angeles": {
+"src": "wikimedia",
+"img": "los-angeles/the-nomad-los-angeles-144e31.webp",
+"ic": "Photo: Los Angeles World Airports, Public domain, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Marbella/Málaga|Marbella Club Hotel": {
+"src": "wikimedia",
+"img": "marbella-malaga/marbella-club-hotel-bab307.webp",
+"ic": "Photo: Milan Trninic (www.wedesignmarbella.com), CC BY-SA 4.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Vancouver|Afternoon Tea At The Fairmont Hotel": {
+"src": "pool",
+"img": "pool/places-to-see/px6300696.webp",
+"ic": "Photo: TomasHa73 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vancouver|The Pint Public House": {
+"src": "pool",
+"img": "pool/nightlife/px6878041.webp",
+"ic": "Photo: tianya1223 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Doha|Museum of Islamic Art": {
+"src": "pool",
+"img": "pool/places-to-see/px1207824.webp",
+"ic": "Photo: MonicaVolpin on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Medellin|Jardín Botánico de Medellín": {
+"src": "pool",
+"img": "pool/places-to-see/px4885833.webp",
+"ic": "Photo: tphananh on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Madeira|Cocktail Bar Funchal": {
+"src": "pool",
+"img": "pool/nightlife/px8967127.webp",
+"ic": "Photo: Michelle-Maria on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Madeira|Espetada & Bolo do Caco Experience": {
+"src": "pool",
+"img": "pool/food/px623420.webp",
+"ic": "Photo: sharonang on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Madeira|Late Night Bar Funchal": {
+"src": "pool",
+"img": "pool/nightlife/px2034650.webp",
+"ic": "Photo: user32212 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Madeira|The Bakery": {
+"src": "pool",
+"img": "pool/food/px1762493.webp",
+"ic": "Photo: takedahrs on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Budapest|Szemlő-hegyi Cave": {
+"src": "pool",
+"img": "pool/places-to-see/px6878021.webp",
+"ic": "Photo: tianya1223 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|25hours Hotel Wien beim MuseumsQuartier": {
+"src": "pool",
+"img": "pool/places-to-stay/px301816.webp",
+"ic": "Photo: GloriaAgostina on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|Atmosphere Rooftop Bar": {
+"src": "pool",
+"img": "pool/nightlife/px7906516.webp",
+"ic": "Photo: OurWhiskyFoundation on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|Dig Design Studio": {
+"src": "pool",
+"img": "pool/places-to-see/px4316208.webp",
+"ic": "Photo: seth0s on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|Karmelitermarkt": {
+"src": "pool",
+"img": "pool/food/px2034433.webp",
+"ic": "Photo: GuillermoVuljevas on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|Kunsthistorisches Museum": {
+"src": "pool",
+"img": "pool/places-to-see/px89197.webp",
+"ic": "Photo: PublicDomainPictures on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|L'Osteria Wien Bräunerstraße": {
+"src": "pool",
+"img": "pool/food/px329523.webp",
+"ic": "Photo: joshuemd on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Vienna|Peet's Coffee": {
+"src": "pool",
+"img": "pool/food/px3023040.webp",
+"ic": "Photo: ducken99 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Catania|Piazza del Duomo": {
+"src": "pool",
+"img": "pool/places-to-see/px3193674.webp",
+"ic": "Photo: edmondlafoto on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Oslo|Vippa Street Food": {
+"src": "pool",
+"img": "pool/food/px3545650.webp",
+"ic": "Photo: Huahom on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Monaco|Le Bar Américain": {
+"src": "pool",
+"img": "pool/nightlife/px2625097.webp",
+"ic": "Photo: StockSnap on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Nice|Le Petit Train Touristique de Nice": {
+"src": "pool",
+"img": "pool/places-to-see/px5680458.webp",
+"ic": "Photo: trilemedia on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Antibes|L'aubergine": {
+"src": "pool",
+"img": "pool/food/px2585791.webp",
+"ic": "Photo: StockSnap on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Cap Ferret|Dune du Pilat": {
+"src": "pool",
+"img": "pool/places-to-see/px6881040.webp",
+"ic": "Photo: Tama66 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Cap Ferret|La Maison du Bassin": {
+"src": "pool",
+"img": "pool/places-to-stay/px3102375.webp",
+"ic": "Photo: webandi on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Reykjavík|Northern Lights": {
+"src": "pool",
+"img": "pool/places-to-see/px4848202.webp",
+"ic": "Photo: khiller56 on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Eindhoven|Witte Dame": {
+"src": "pool",
+"img": "pool/places-to-see/px6874893.webp",
+"ic": "Photo: fietzfotos on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Bilbao|Gran Hotel Domine Bilbao": {
+"src": "pool",
+"img": "pool/places-to-stay/px7921915.webp",
+"ic": "Photo: Đoàn on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Oakland|Bay Bridge Toll Plaza": {
+"src": "pool",
+"img": "pool/places-to-see/px7690119.webp",
+"ic": "Photo: Michael_Pointner on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
+},
+"Oakland|Golden Beach Hotel-Restaurant-Bar": {
+"src": "venue",
+"img": "oakland/golden-beach-hotel-restaurant-bar-e231b3.webp",
+"ic": "Photo: goldenstatepizzaandgrill.com",
+"wiki_checked": true
+},
+"Palma|Castillo Hotel Son Vida": {
+"src": "pool",
+"img": "pool/places-to-stay/px7337709.webp",
+"ic": "Photo: milton2005 on Pixabay",
+"pool_checked": true,
 "wiki_checked": true
 }
 }
