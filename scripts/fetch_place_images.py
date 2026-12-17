@@ -176,10 +176,37 @@ def index_websites(pairs):
             by_token.setdefault(t, []).append((name, site))
     return by_token
 
-def from_venue_site(name, by_token):
+
+# Words too common to tie a place to a website on their own ("Fred's Kitchen" must not match
+# grahamskitchen.amsterdam), and sites whose share image is never a photo of one venue.
+GENERIC = STOP | {'kitchen', 'bar', 'bars', 'cafe', 'coffee', 'restaurant', 'restaurante', 'ristorante',
+                  'hotel', 'hostel', 'club', 'house', 'casa', 'food', 'wine', 'pizza', 'pizzeria', 'bakery',
+                  'brunch', 'grill', 'tapas', 'bistro', 'brasserie', 'pub', 'museum', 'museu', 'museo',
+                  'park', 'parc', 'parque', 'beach', 'platja', 'playa', 'market', 'mercat', 'mercado',
+                  'street', 'carrer', 'calle', 'rue', 'passeig', 'avenue', 'avinguda', 'plaza', 'placa',
+                  'del', 'della', 'des', 'du', 'les', 'los', 'las', 'els', 'van', 'het', 'und', 'y', 'i',
+                  'new', 'old', 'grand', 'little', 'shop', 'store', 'spa', 'rooftop', 'lounge', 'kitchens'}
+NOT_VENUE_SITES = ('barcelona.cat', 'gencat.cat', 'gov', 'gob.', 'gouv.', 'booking.', 'tripadvisor.',
+                   'facebook.', 'instagram.', 'google.', 'yelp.', 'thefork.', 'privateaser.', 'wikipedia.',
+                   'linktr.ee', 'ubereats.', 'deliveroo.', 'just-eat.', 'glovoapp.')
+
+def distinctive(name, city=''):
+    city_words = set(norm(city).split())
+    return {t for t in tokens(name) if len(t) >= 3 and t not in GENERIC and t not in city_words}
+
+def site_fits(name, city, netloc):
+    """True when the website's domain names this place: one of its distinctive words is in it."""
+    host = netloc.lower().removeprefix('www.')
+    if any(bad in host for bad in NOT_VENUE_SITES):
+        return False
+    flat = re.sub(r'[^a-z0-9]', '', norm(host))
+    words = distinctive(name, city)
+    return bool(words) and any(w in flat for w in words)
+
+def from_venue_site(name, by_token, city=''):
     candidates = {c for t in (tokens(name) or {norm(name)}) for c in by_token.get(t, [])}
     for osm_name, site in sorted(candidates, key=lambda c: norm(c[0]) != norm(name)):
-        if not name_matches(name, osm_name):
+        if not name_matches(name, osm_name) or not (distinctive(name, city) & distinctive(osm_name, city)):
             continue
         if not site.startswith('http'):
             site = 'https://' + site
@@ -188,6 +215,8 @@ def from_venue_site(name, by_token):
              or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']', page, re.I))
         if not m:
             return None
+        if not site_fits(name, city, urllib.parse.urlsplit(final).netloc):
+            continue
         url = urllib.parse.urljoin(final, html.unescape(m.group(1).strip()))
         if re.search(r'logo|icon|favicon|\.svg', url, re.I):
             return None
@@ -318,7 +347,7 @@ def main():
             sources = ()
         else:
             sources = (('wikimedia', lambda: from_wikimedia(p['n'], city)),
-                       ('venue', lambda: from_venue_site(p['n'], by_token)))
+                       ('venue', lambda: from_venue_site(p['n'], by_token, city)))
         rec, wiki_checked = {'src': 'none'}, False
         for src, fn in sources:
             try:
