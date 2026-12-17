@@ -8548,15 +8548,11 @@
 "img": "amsterdam/franggo-915f08.webp",
 "ic": "Photo: franggo.nl"
 },
-"Amsterdam|Fred's Bar & Kitchen": {
-"src": "venue",
-"img": "amsterdam/fred-s-bar-and-kitchen-b4e75d.webp",
-"ic": "Photo: grahamskitchen.amsterdam"
-},
 "Amsterdam|Fred's Kitchen": {
-"src": "venue",
-"img": "amsterdam/fred-s-kitchen-7b3ab6.webp",
-"ic": "Photo: grahamskitchen.amsterdam"
+"src": "manual",
+"img": "amsterdam/fred-s-kitchen-own-7b3ab6.webp",
+"ic": "Photo: Fred's Kitchen & Bar",
+"wiki_checked": true
 },
 "Amsterdam|Fyrre": {
 "src": "pool",
@@ -44981,6 +44977,12 @@
 "src": "wikimedia",
 "img": "paris/cafe-du-commerce-fde7cb.webp",
 "ic": "Photo: Ralf.treinen, CC BY-SA 3.0, via Wikimedia Commons",
+"wiki_checked": true
+},
+"Amsterdam|Graham's Kitchen": {
+"src": "venue",
+"img": "amsterdam/graham-s-kitchen-374167.webp",
+"ic": "Photo: grahamskitchen.amsterdam",
 "wiki_checked": true
 }
 }
