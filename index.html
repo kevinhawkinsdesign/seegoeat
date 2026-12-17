@@ -407,6 +407,13 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
   .stat:nth-child(2n){border-right:none!important;}
 }
 @media(max-width:600px){.mast .ai-search-row{flex-direction:row;}.mast .ai-search-btn{padding:14px 14px;}}
+
+.sr-cities{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px;}
+.sr-city{display:inline-flex;align-items:center;gap:8px;background:#1a1815;border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:8px 14px;font:500 14px 'DM Sans',sans-serif;cursor:pointer;}
+.sr-city span{font-size:11px;color:var(--ink-muted);}
+.sr-city:hover{border-color:var(--orange);}
+.sr-n{color:var(--ink-muted);font-weight:400;text-transform:none;letter-spacing:0;}
+button.ai-result-card{text-align:left;font:inherit;color:inherit;width:100%;}
 </style>
 </head>
 <body>
@@ -439,8 +446,8 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
       <p class="mast-sub">74 countries. Every place visited. Zero sponsored.</p>
   <div class="ai-search-wrap">
     <div class="ai-search-row">
-      <input class="ai-search-input" id="aiSearchInput" placeholder="Search places… e.g. &quot;best pasta in Italy&quot; or &quot;rooftop bar&quot;" oninput="localSearch(this.value)" onkeydown="if(event.key==='Enter'){aiSearch();}" autocomplete="off">
-      <button class="ai-search-btn" onclick="aiSearch()">✦ Ask AI</button>
+      <input class="ai-search-input" id="aiSearchInput" type="search" enterkeyhint="search" placeholder="Search a country, city or place" aria-label="Search countries, cities and places" oninput="localSearch(this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();runSearch(true);}" autocomplete="off">
+      <button class="ai-search-btn" type="button" onclick="runSearch(true)" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M10.5 3.5a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20.5 20.5l-5-5"/></svg>Search</button>
     </div>
     <div class="ai-search-results" id="aiSearchResults"></div>
   </div>
@@ -1136,90 +1143,77 @@ document.getElementById('submitForm').addEventListener('submit',async function(e
   }
 });
 
+/* Search: countries, cities and place names (no AI, runs in the browser) */
+const fold=t=>(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'`]/g,"'");
+const escH=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let _searchIdx=null,_searchHits=null;
+function searchIndex(){
+  if(_searchIdx)return _searchIdx;
+  const cities=Object.keys(PLACES).map(c=>({c,f:fold(c),country:META[c]?.country||'',fc:fold(META[c]?.country||'')}));
+  const places=[];
+  for(const [c,ps] of Object.entries(PLACES))for(const p of ps)places.push({p,c,f:fold(p.n)});
+  return _searchIdx={cities,places};
+}
+function matchScore(text,q){
+  if(!text)return 0;
+  if(text===q)return 100;
+  if(text.startsWith(q))return 80;
+  if(new RegExp('(^|[^a-z0-9])'+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(text))return 60;
+  if(text.includes(q))return 30;
+  const words=q.split(/\s+/).filter(w=>w.length>1);
+  if(words.length>1&&words.every(w=>text.includes(w)))return 25;
+  return 0;
+}
 function localSearch(val){
-  const q=(val||'').toLowerCase().trim();
   const out=document.getElementById('aiSearchResults');
+  const q=fold(val).trim();
+  _searchHits=null;
   if(!q){out.innerHTML='';return;}
-  const results=[];
-  for(const [city,places] of Object.entries(PLACES)){
-    for(const p of places){
-      let score=0;
-      const name=(p.n||'').toLowerCase();
-      const desc=(p.d||'').toLowerCase();
-      const cat=(p.c||'').toLowerCase();
-      const ct=city.toLowerCase();
-      if(name.includes(q)) score+=10;
-      if(ct.includes(q)) score+=8;
-      if(cat.includes(q)) score+=6;
-      if(desc.includes(q)) score+=3;
-      // keyword matching
-      const words=q.split(/\s+/);
-      for(const w of words){
-        if(w.length<3) continue;
-        if(name.includes(w)) score+=3;
-        if(desc.includes(w)) score+=1;
-        if(cat.includes(w)) score+=2;
-        if(ct.includes(w)) score+=2;
-      }
-      if(score>0) results.push({p,city,score});
-    }
+  const {cities,places}=searchIndex();
+  const cityHits=[],countryHits={};
+  for(const x of cities){
+    const sc=matchScore(x.f,q),scC=matchScore(x.fc,q);
+    if(sc)cityHits.push({c:x.c,score:sc+5});
+    else if(scC){(countryHits[x.country]=countryHits[x.country]||[]).push(x.c);}
   }
-  results.sort((a,b)=>b.score-a.score);
-  showSearchResults(results.slice(0,12), `${results.length} places found for "${val}"`);
+  cityHits.sort((a,b)=>b.score-a.score||a.c.localeCompare(b.c));
+  const countries=Object.entries(countryHits).map(([country,cs])=>({country,cs:cs.sort((a,b)=>(PLACES[b].length-PLACES[a].length))}));
+  const placeHits=[];
+  for(const x of places){const sc=matchScore(x.f,q);if(sc)placeHits.push({...x,score:sc+(x.p.f?3:0)+(x.p.x?-20:0)});}
+  placeHits.sort((a,b)=>b.score-a.score||(b.p.r||0)-(a.p.r||0));
+  _searchHits={cities:cityHits.map(h=>h.c).concat(countries.flatMap(k=>k.cs)),places:placeHits.slice(0,24)};
+  showSearchResults(cityHits,countries,placeHits,val);
 }
-
-function showSearchResults(results, headerText){
+function cityChip(c){const m=META[c]||{};return `<button type="button" class="sr-city" data-city="${escH(c)}">${escH((m.emoji||'')+' '+c)}<span>${PLACES[c].length} places</span></button>`;}
+function showSearchResults(cityHits,countries,placeHits,val){
   const out=document.getElementById('aiSearchResults');
-  if(!results.length){out.innerHTML='<p class="ai-result-header">No matches found.</p>';return;}
-  out.innerHTML=`<div class="ai-result-header">${headerText}</div><div class="ai-results-grid">`+
-    results.map(({p,city})=>`<div class="ai-result-card" onclick='openM(${JSON.stringify(p).replace(/'/g,"&#39;")},"${city.replace(/"/g,'&quot;')}")'>
-      <div class="ai-result-name">${p.n}</div>
-      <div class="ai-result-meta">${p.c} · ${city}${p.r?' · '+p.r+'★':''}</div>
-    </div>`).join('')+
-    '</div>';
-}
-
-const SGEKEY=['sk-ant-api03-iNQ_Zng','OszHyJ-quiYOtAOEU1r','OgWkcDE_4q1D-RfebLM','VWJTbQOnUkyS_zkDH7D','459y_Zbv4HR7edn9vVQ','x-w-ypkwIQAA'].join('');
-async function aiSearch(){
-  const q=(document.getElementById('aiSearchInput').value||'').trim();
-  if(!q) return;
-  const out=document.getElementById('aiSearchResults');
-  const btn=document.querySelector('.ai-search-btn');
-  btn.disabled=true;btn.textContent='Thinking...';
-  out.innerHTML='<div class="ai-result-header">AI is searching your places...</div>';
-  try{
-    const idx=[];
-    for(const [city,places] of Object.entries(PLACES)){
-      for(const p of places) idx.push(`${p.n}|||${city}|||${p.c}|||${(p.d||'').slice(0,60)}`);
-    }
-    const prompt=`You are a travel recommendation assistant. Given this query: "${q}"
-
-Search through these places and return the top 12 most relevant ones. Reply ONLY with a JSON array of objects with keys "n" (name) and "city" (city name), nothing else.
-
-Places (format: name|||city|||category|||description_snippet):
-${idx.join('\n')}`;
-    const res=await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',
-      headers:{'x-api-key':SGEKEY,'anthropic-version':'2023-06-01','content-type':'application/json','anthropic-dangerous-direct-browser-access':'true'},
-      body:JSON.stringify({model:'claude-haiku-4-5-20251001',max_tokens:1024,messages:[{role:'user',content:prompt}]})
-    });
-    if(!res.ok){
-      const err=await res.json();
-      throw new Error(err.error?.message||res.statusText);
-    }
-    const data=await res.json();
-    const text=data.content[0].text.trim();
-    const matches=JSON.parse(text.match(/\[.*\]/s)[0]);
-    const results=matches.map(({n,city})=>{
-      const place=(PLACES[city]||[]).find(p=>p.n===n);
-      return place?{p:place,city}:null;
-    }).filter(Boolean);
-    showSearchResults(results, `AI found ${results.length} places for "${q}"`);
-  }catch(e){
-    out.innerHTML=`<div class="ai-result-header" style="color:red">Error: ${e.message}</div>`;
+  if(!cityHits.length&&!countries.length&&!placeHits.length){out.innerHTML=`<p class="ai-result-header">Nothing matches "${escH(val)}". Try a country, city or place name.</p>`;return;}
+  let h='';
+  if(cityHits.length)h+=`<div class="ai-result-header">Cities</div><div class="sr-cities">${cityHits.slice(0,12).map(x=>cityChip(x.c)).join('')}</div>`;
+  for(const k of countries.slice(0,3))h+=`<div class="ai-result-header">${escH(k.country)}</div><div class="sr-cities">${k.cs.map(cityChip).join('')}</div>`;
+  if(placeHits.length){
+    h+=`<div class="ai-result-header">Places <span class="sr-n">${placeHits.length>24?'top 24 of '+placeHits.length:placeHits.length}</span></div><div class="ai-results-grid">`+
+      placeHits.slice(0,24).map((x,i)=>`<button type="button" class="ai-result-card" data-i="${i}">
+        <div class="ai-result-name">${escH(x.p.n)}${x.p.f?' <span class="fave-badge-inline">♥</span>':''}</div>
+        <div class="ai-result-meta">${escH(x.p.c)} · ${escH(x.c)}${x.p.r?' · '+x.p.r+'★':''}${x.p.x?' · Closed':''}</div>
+      </button>`).join('')+'</div>';
   }
-  btn.disabled=false;btn.textContent='✦ Ask AI';
+  out.innerHTML=h;
 }
+function runSearch(open){
+  const inp=document.getElementById('aiSearchInput');localSearch(inp.value);
+  if(open&&_searchHits){
+    if(_searchHits.cities.length)goCity(_searchHits.cities[0]);
+    else if(_searchHits.places.length){const x=_searchHits.places[0];openM(x.p,x.c);}
+  }
+}
+document.addEventListener('click',e=>{
+  const city=e.target.closest('#aiSearchResults .sr-city');
+  if(city){goCity(city.dataset.city);return;}
+  const card=e.target.closest('#aiSearchResults .ai-result-card');
+  if(card&&_searchHits){const x=_searchHits.places[+card.dataset.i];if(x)openM(x.p,x.c);}
+});
+
 
 
 
@@ -1232,17 +1226,35 @@ function cityCardHTML(c,tag,tagCls){
     <div class="ccard-b"><div class="ccard-n">${c}</div><div class="ccard-c">${(m.emoji||'')+' '+(m.country||'')}</div>
     <div class="ccard-m"><span><b>${ps.length}</b> places</span>${fv?`<span><b>${fv}</b> favourite${fv>1?'s':''}</span>`:''}</div></div></a>`;
 }
+/* Homepage: my favourites from around the world, up to 2 per region, rotating daily */
+function worldFavesHTML(){
+  const day=Math.floor(Date.now()/864e5),picks=[];
+  const ownImg=p=>p.img&&!p.img.includes('/pool/');
+  for(const [region,rc] of Object.entries(REGIONS)){
+    const cand=[];
+    for(const c of rc)(PLACES[c]||[]).forEach((p,i)=>{if(p.f&&!p.x&&p.d&&p.img)cand.push({c,i,p,region});});
+    cand.sort((a,b)=>(ownImg(b.p)-ownImg(a.p))||((b.p.r||0)-(a.p.r||0))||a.p.n.localeCompare(b.p.n));
+    const top=cand.slice(0,8);if(!top.length)continue;
+    const want=region==='Europe'||region==='North America'?2:1,used=new Set();
+    for(let k=0;k<top.length&&used.size<want;k++){const x=top[(day+k*3)%top.length];if(!used.has(x.c)){used.add(x.c);picks.push(x);}}
+  }
+  if(!picks.length)return '';
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  return `<div class="crow"><div class="crow-h"><h2 class="crow-t">My favourites <em>around the world</em></h2><span class="crow-s">${picks.length} picks, new every day</span></div>
+    <div class="crow-list">${picks.map(x=>{const m=META[x.c]||{};return `<a class="ccard" href="#${encodeURIComponent(slug(x.c))}" data-fave="${esc(x.c)}|${x.i}">
+      <img src="${x.p.img}" alt="" loading="lazy"><span class="ccard-tag">${esc(x.region)}</span>
+      <div class="ccard-b"><div class="ccard-n" style="font-size:19px">${esc(x.p.n)}</div><div class="ccard-c">${esc((m.emoji||'')+' '+x.c)}</div>
+      <div class="ccard-m">${x.p.r?`<span><b>★ ${x.p.r}</b></span>`:''}<span>${esc(x.p.c)}</span></div></div></a>`;}).join('')}</div></div>`;
+}
 function renderHomeRows(){
   const el=document.getElementById('homeRows');if(!el)return;
   const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const fmt=d=>{const [y,mo,da]=(d||'').split('-');return y?`${+da} ${MON[+mo-1]}`:''};
   const cities=Object.keys(PLACES);
   const recent=cities.filter(c=>META[c]&&META[c].updated).sort((a,b)=>META[b].updated.localeCompare(META[a].updated)||(PLACES[b].length-PLACES[a].length)).slice(0,10);
-  const dl=cities.map(c=>[c,PLACES[c].filter(p=>p.dl&&!p.x).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,10);
   el.innerHTML=`<div class="crow"><div class="crow-h"><h2 class="crow-t">Recently <em>updated</em></h2><span class="crow-s">New places added</span></div>
-    <div class="crow-list">${recent.map(c=>cityCardHTML(c,fmt(META[c].updated))).join('')}</div></div>`+
-    (dl.length?`<div class="crow"><div class="crow-h"><h2 class="crow-t">Dua Lipa's <em>picks</em></h2><span class="crow-s">${dl.length} cities</span></div>
-    <div class="crow-list">${dl.map(([c,n])=>cityCardHTML(c,n+' DL pick'+(n>1?'s':''),'dl')).join('')}</div></div>`:'');
+    <div class="crow-list">${recent.map(c=>cityCardHTML(c,fmt(META[c].updated))).join('')}</div></div>`+worldFavesHTML();
+  el.querySelectorAll('.ccard[data-fave]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const [c,i]=a.dataset.fave.split('|');openM(PLACES[c][+i],c);}));
 }
 function goHomeMap(){
   if(document.getElementById('pg-home').classList.contains('on')){
