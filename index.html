@@ -1226,17 +1226,35 @@ function cityCardHTML(c,tag,tagCls){
     <div class="ccard-b"><div class="ccard-n">${c}</div><div class="ccard-c">${(m.emoji||'')+' '+(m.country||'')}</div>
     <div class="ccard-m"><span><b>${ps.length}</b> places</span>${fv?`<span><b>${fv}</b> favourite${fv>1?'s':''}</span>`:''}</div></div></a>`;
 }
+/* Homepage: my favourites from around the world, up to 2 per region, rotating daily */
+function worldFavesHTML(){
+  const day=Math.floor(Date.now()/864e5),picks=[];
+  const ownImg=p=>p.img&&!p.img.includes('/pool/');
+  for(const [region,rc] of Object.entries(REGIONS)){
+    const cand=[];
+    for(const c of rc)(PLACES[c]||[]).forEach((p,i)=>{if(p.f&&!p.x&&p.d&&p.img)cand.push({c,i,p,region});});
+    cand.sort((a,b)=>(ownImg(b.p)-ownImg(a.p))||((b.p.r||0)-(a.p.r||0))||a.p.n.localeCompare(b.p.n));
+    const top=cand.slice(0,8);if(!top.length)continue;
+    const want=region==='Europe'||region==='North America'?2:1,used=new Set();
+    for(let k=0;k<top.length&&used.size<want;k++){const x=top[(day+k*3)%top.length];if(!used.has(x.c)){used.add(x.c);picks.push(x);}}
+  }
+  if(!picks.length)return '';
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  return `<div class="crow"><div class="crow-h"><h2 class="crow-t">My favourites <em>around the world</em></h2><span class="crow-s">${picks.length} picks, new every day</span></div>
+    <div class="crow-list">${picks.map(x=>{const m=META[x.c]||{};return `<a class="ccard" href="#${encodeURIComponent(slug(x.c))}" data-fave="${esc(x.c)}|${x.i}">
+      <img src="${x.p.img}" alt="" loading="lazy"><span class="ccard-tag">${esc(x.region)}</span>
+      <div class="ccard-b"><div class="ccard-n" style="font-size:19px">${esc(x.p.n)}</div><div class="ccard-c">${esc((m.emoji||'')+' '+x.c)}</div>
+      <div class="ccard-m">${x.p.r?`<span><b>★ ${x.p.r}</b></span>`:''}<span>${esc(x.p.c)}</span></div></div></a>`;}).join('')}</div></div>`;
+}
 function renderHomeRows(){
   const el=document.getElementById('homeRows');if(!el)return;
   const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const fmt=d=>{const [y,mo,da]=(d||'').split('-');return y?`${+da} ${MON[+mo-1]}`:''};
   const cities=Object.keys(PLACES);
   const recent=cities.filter(c=>META[c]&&META[c].updated).sort((a,b)=>META[b].updated.localeCompare(META[a].updated)||(PLACES[b].length-PLACES[a].length)).slice(0,10);
-  const dl=cities.map(c=>[c,PLACES[c].filter(p=>p.dl&&!p.x).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,10);
   el.innerHTML=`<div class="crow"><div class="crow-h"><h2 class="crow-t">Recently <em>updated</em></h2><span class="crow-s">New places added</span></div>
-    <div class="crow-list">${recent.map(c=>cityCardHTML(c,fmt(META[c].updated))).join('')}</div></div>`+
-    (dl.length?`<div class="crow"><div class="crow-h"><h2 class="crow-t">Dua Lipa's <em>picks</em></h2><span class="crow-s">${dl.length} cities</span></div>
-    <div class="crow-list">${dl.map(([c,n])=>cityCardHTML(c,n+' DL pick'+(n>1?'s':''),'dl')).join('')}</div></div>`:'');
+    <div class="crow-list">${recent.map(c=>cityCardHTML(c,fmt(META[c].updated))).join('')}</div></div>`+worldFavesHTML();
+  el.querySelectorAll('.ccard[data-fave]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const [c,i]=a.dataset.fave.split('|');openM(PLACES[c][+i],c);}));
 }
 function goHomeMap(){
   if(document.getElementById('pg-home').classList.contains('on')){
