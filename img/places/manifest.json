@@ -43953,13 +43953,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|'t Aepjen": {
-"src": "pool",
-"img": "pool/nightlife/px3545200.webp",
-"ic": "Photo: KernJulian on Pixabay",
-"pool_checked": true,
-"wiki_checked": true
-},
 "Amsterdam|Benji's | EAST": {
 "src": "pool",
 "img": "pool/food/px1414422.webp",
@@ -44013,12 +44006,6 @@
 "src": "wikimedia",
 "img": "amsterdam/micropia-75e3aa.webp",
 "ic": "Photo: Eric de Redelijkheid, CC BY-SA 2.0, via Wikimedia Commons",
-"wiki_checked": true
-},
-"Amsterdam|Park Zuid": {
-"src": "wikimedia",
-"img": "amsterdam/park-zuid-3ec984.webp",
-"ic": "Photo: Donarreiskoffer, CC BY 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
 "Amsterdam|Pont Neuf Ice Cream": {
@@ -44309,12 +44296,6 @@
 "ic": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|Canopy by Hilton Washington DC The Wharf": {
-"src": "wikimedia",
-"img": "washington-dc/canopy-by-hilton-washington-dc-the-wharf-9e1339.webp",
-"ic": "Photo: Hilton Worldwide, Public domain, via Wikimedia Commons",
-"wiki_checked": true
-},
 "Washington DC|Cedar": {
 "src": "pool",
 "img": "pool/food/px1807532.webp",
@@ -44600,12 +44581,6 @@
 "src": "wikimedia",
 "img": "washington-dc/u-street-music-hall-271b7d.webp",
 "ic": "Photo: Dhousch, CC0, via Wikimedia Commons",
-"wiki_checked": true
-},
-"Washington DC|United States Holocaust Memorial Museum": {
-"src": "wikimedia",
-"img": "washington-dc/united-states-holocaust-memorial-museum-b80e70.webp",
-"ic": "Photo: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
 "Washington DC|United States Institute of Peace": {
@@ -44964,22 +44939,10 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"New York City|Institute of Culinary Education": {
-"src": "wikimedia",
-"img": "new-york-city/institute-of-culinary-education-3d5eb1.webp",
-"ic": "Photo: Institute of Culinary Education, Public domain, via Wikimedia Commons",
-"wiki_checked": true
-},
 "New York City|Julius'": {
 "src": "wikimedia",
 "img": "new-york-city/julius-109f05.webp",
 "ic": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
-"wiki_checked": true
-},
-"New York City|Kung Fu Tea": {
-"src": "wikimedia",
-"img": "new-york-city/kung-fu-tea-7645cd.webp",
-"ic": "Photo: Kungfuteausa, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
 "New York City|Mansion Restaurant": {
@@ -45048,12 +45011,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"London|the Design Museum": {
-"src": "wikimedia",
-"img": "london/the-design-museum-874397.webp",
-"ic": "Photo: Design Museum, Public domain, via Wikimedia Commons",
-"wiki_checked": true
-},
 "London|The Rose & Crown": {
 "src": "wikimedia",
 "img": "london/the-rose-and-crown-e19481.webp",
@@ -45065,12 +45022,6 @@
 "img": "pool/nightlife/px2685155.webp",
 "ic": "Photo: Girasol_Monge on Pixabay",
 "pool_checked": true,
-"wiki_checked": true
-},
-"London|Victoria and Albert Museum": {
-"src": "wikimedia",
-"img": "london/victoria-and-albert-museum-da9b36.webp",
-"ic": "Photo: Alan Fletcher, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
 "London|Viktor Wynd Museum of Curiosities": {
@@ -45158,6 +45109,40 @@
 "img": "pool/food/px4055825.webp",
 "ic": "Photo: rickbella on Pixabay",
 "pool_checked": true,
+"wiki_checked": true
+},
+"Amsterdam|In 't Aepjen": {
+"src": "manual",
+"img": "amsterdam/in-t-aepjen-own-73bb8d.webp",
+"ic": "",
+"wiki_checked": true
+},
+"Amsterdam|Park Zuid": {
+"src": "none",
+"wiki_checked": true
+},
+"Washington DC|Canopy by Hilton Washington DC The Wharf": {
+"src": "none",
+"wiki_checked": true
+},
+"Washington DC|United States Holocaust Memorial Museum": {
+"src": "none",
+"wiki_checked": true
+},
+"New York City|Institute of Culinary Education": {
+"src": "none",
+"wiki_checked": true
+},
+"New York City|Kung Fu Tea": {
+"src": "none",
+"wiki_checked": true
+},
+"London|the Design Museum": {
+"src": "none",
+"wiki_checked": true
+},
+"London|Victoria and Albert Museum": {
+"src": "none",
 "wiki_checked": true
 }
 }
