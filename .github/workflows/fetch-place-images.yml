@@ -28,9 +28,12 @@ jobs:
           fetch-depth: 0
 
       # Start from latest main, but keep images and progress saved by earlier runs.
+      # Only while its PR is still open: a merged branch would bring back photos removed since.
       - name: Restore earlier progress
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             git fetch origin "$BRANCH"
             git checkout "origin/$BRANCH" -- img/places || true
           fi
