@@ -975,11 +975,6 @@
 "img": "lake-tahoe/northstar-california-resort-beadf9.webp",
 "ic": "Photo: Leijurv, CC BY-SA 4.0, via Wikimedia Commons"
 },
-"Lake Tahoe|The Lodge at Big Springs": {
-"src": "venue",
-"img": "lake-tahoe/the-lodge-at-big-springs-59f7f5.webp",
-"ic": "Photo: northstarcalifornia.com"
-},
 "Lake Tahoe|The Ritz-Carlton, Lake Tahoe": {
 "src": "venue",
 "img": "lake-tahoe/the-ritz-carlton-lake-tahoe-4c14da.webp",
@@ -1004,11 +999,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|365 Santa Caterina": {
-"src": "venue",
-"img": "barcelona/365-santa-caterina-85564d.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|365.cafè": {
 "src": "venue",
 "img": "barcelona/365-cafe-e855fc.webp",
@@ -1018,11 +1008,6 @@
 "src": "venue",
 "img": "barcelona/365-cafe-37db9d.webp",
 "ic": "Photo: 365.empresascerca.es"
-},
-"Barcelona|4 Latas": {
-"src": "venue",
-"img": "barcelona/4-latas-28ecb7.webp",
-"ic": "Photo: galeragroup.com"
 },
 "Barcelona|9 Nine": {
 "src": "pool",
@@ -1070,11 +1055,6 @@
 "ic": "Photo: Mayorga-Photo on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|AC Hotel Barcelona Forum": {
-"src": "venue",
-"img": "barcelona/ac-hotel-barcelona-forum-ff650d.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Addicted": {
 "src": "pool",
@@ -1205,11 +1185,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Apple Passeig de Gràcia": {
-"src": "venue",
-"img": "barcelona/apple-passeig-de-gracia-2f766d.webp",
-"ic": "Photo: safestay.com"
-},
 "Barcelona|ApriBocca": {
 "src": "pool",
 "img": "pool/food/px4003652.webp",
@@ -1249,11 +1224,6 @@
 "ic": "Photo: liliy2025 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Arenas de Barcelona Multicines": {
-"src": "venue",
-"img": "barcelona/arenas-de-barcelona-multicines-741831.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Aribau Multicines": {
 "src": "pool",
@@ -1539,22 +1509,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Barcelona Sailing Day": {
-"src": "venue",
-"img": "barcelona/barcelona-sailing-day-671afc.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Barceloneta Beach (Platja de la Barceloneta)": {
 "src": "pool",
 "img": "pool/places-to-see/px6402074.webp",
 "ic": "Photo: Tama66 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Barceloneta Park (Parc de la Barceloneta)": {
-"src": "venue",
-"img": "barcelona/barceloneta-park-parc-de-la-barceloneta-76e898.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Barete BCN": {
 "src": "pool",
@@ -1651,11 +1611,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Bitácora Poblenou": {
-"src": "venue",
-"img": "barcelona/bitacora-poblenou-5d4799.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Blond Ambition": {
 "src": "pool",
 "img": "pool/nightlife/px264227.webp",
@@ -1750,11 +1705,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|BON": {
-"src": "venue",
-"img": "barcelona/bon-395656.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Bon Area": {
 "src": "pool",
 "img": "pool/places-to-see/px4970689.webp",
@@ -1837,21 +1787,6 @@
 "ic": "Photo: fudowakira0 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Brava Fabrics, Sant Antoni": {
-"src": "venue",
-"img": "barcelona/brava-fabrics-sant-antoni-9ff683.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
-"Barcelona|Brew Coffee": {
-"src": "venue",
-"img": "barcelona/brew-coffee-58a71b.webp",
-"ic": "Photo: thecoffee.jp"
-},
-"Barcelona|BrewDog Barcelona": {
-"src": "venue",
-"img": "barcelona/brewdog-barcelona-2f7f58.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Bronco Moreno": {
 "src": "pool",
@@ -2032,11 +1967,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Café del Born Nou": {
-"src": "venue",
-"img": "barcelona/cafe-del-born-nou-2de814.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Café Salambó": {
 "src": "pool",
 "img": "pool/food/px775746.webp",
@@ -2181,16 +2111,6 @@
 "ic": "Photo: Leonhard_Niederwimmer on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Carrer de Vilamari": {
-"src": "venue",
-"img": "barcelona/carrer-de-vilamari-5fd129.webp",
-"ic": "Photo: estivalgroup.com"
-},
-"Barcelona|Carrer del Mar - Barceloneta": {
-"src": "venue",
-"img": "barcelona/carrer-del-mar-barceloneta-358467.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Carrer Portal Nou": {
 "src": "pool",
@@ -2358,11 +2278,6 @@
 "img": "barcelona/cem-can-ricart-14ba66.webp",
 "ic": "Photo: canricart.com"
 },
-"Barcelona|Centre de Convencions Internacional de Barcelona (CCIB)": {
-"src": "venue",
-"img": "barcelona/centre-de-convencions-internacional-de-barcelona-ccib-1ba6c8.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Centre LGTBI Barcelona": {
 "src": "pool",
 "img": "pool/places-to-see/px4011921.webp",
@@ -2508,11 +2423,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Classic Sailing Barcelona": {
-"src": "venue",
-"img": "barcelona/classic-sailing-barcelona-b76318.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Club Metropolitan": {
 "src": "venue",
 "img": "barcelona/club-metropolitan-c00815.webp",
@@ -2524,11 +2434,6 @@
 "ic": "Photo: ducken99 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Club Sauvage": {
-"src": "venue",
-"img": "barcelona/club-sauvage-6047a5.webp",
-"ic": "Photo: privateaser.es"
 },
 "Barcelona|Clínica Veterinaria del Mar": {
 "src": "pool",
@@ -2564,11 +2469,6 @@
 "ic": "Photo: joshuemd on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Coffee Casa": {
-"src": "venue",
-"img": "barcelona/coffee-casa-bfa8a6.webp",
-"ic": "Photo: thecoffee.jp"
 },
 "Barcelona|Colmado": {
 "src": "venue",
@@ -2623,11 +2523,6 @@
 "ic": "Photo: tienthinhphoto on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Contracorrent Gracia": {
-"src": "venue",
-"img": "barcelona/contracorrent-gracia-02bb2c.webp",
-"ic": "Photo: fgc.cat"
 },
 "Barcelona|Copisteria Copyshow": {
 "src": "pool",
@@ -2724,16 +2619,6 @@
 "ic": "Photo: Michelle-Maria on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|DER Bar - Drink, Eat, Repeat | Barcelona": {
-"src": "venue",
-"img": "barcelona/der-bar-drink-eat-repeat-barcelona-1b91cb.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|Design Museum of Barcelona (Museu del Disseny de Barcelona)": {
-"src": "venue",
-"img": "barcelona/design-museum-of-barcelona-museu-del-disseny-de-barcelona-f3c0d3.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Desigual": {
 "src": "wikimedia",
@@ -2847,11 +2732,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|EatMyTrip - Brunch & Bakery Barcelona": {
-"src": "venue",
-"img": "barcelona/eatmytrip-brunch-and-bakery-barcelona-a32dca.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|el 9 negoci": {
 "src": "pool",
 "img": "pool/food/px2292901.webp",
@@ -2901,16 +2781,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|El Cap de Barcelona": {
-"src": "venue",
-"img": "barcelona/el-cap-de-barcelona-30b09c.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|El Chiringuito": {
-"src": "venue",
-"img": "barcelona/el-chiringuito-a89834.webp",
-"ic": "Photo: grupotragaluz.com"
-},
 "Barcelona|El Corte Inglés": {
 "src": "wikimedia",
 "img": "barcelona/el-corte-ingles-4499ce.webp",
@@ -2922,11 +2792,6 @@
 "img": "barcelona/el-corte-ingles-placa-de-catalunya-839ae8.webp",
 "ic": "Photo: Tango7174, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|El Cullerot De Sants": {
-"src": "venue",
-"img": "barcelona/el-cullerot-de-sants-486e6a.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|EL FORAT | UN BAR POR PUHREZ": {
 "src": "pool",
@@ -3003,11 +2868,6 @@
 "ic": "Photo: Foodart on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|El Palace Hotel Barcelona": {
-"src": "venue",
-"img": "barcelona/el-palace-hotel-barcelona-ff2ccc.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|El Petit Bangkok": {
 "src": "pool",
@@ -3113,11 +2973,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Encants Barcelona": {
-"src": "venue",
-"img": "barcelona/encants-barcelona-3fb7c8.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Enrique Tomás": {
 "src": "pool",
 "img": "pool/food/px10576081.webp",
@@ -3139,11 +2994,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Espai de descans de l'Arts Santa Mònica": {
-"src": "venue",
-"img": "barcelona/espai-de-descans-de-l-arts-santa-monica-c98f45.webp",
-"ic": "Photo: ritzcarlton.com"
-},
 "Barcelona|Espai Granada": {
 "src": "pool",
 "img": "pool/places-to-see/px5680458.webp",
@@ -3157,11 +3007,6 @@
 "ic": "Photo: yellowband on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|ESPECIARIUM BAR | Barcelona": {
-"src": "venue",
-"img": "barcelona/especiarium-bar-barcelona-fa439d.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|estanco avenida catedral": {
 "src": "pool",
@@ -3460,22 +3305,12 @@
 "img": "barcelona/gilda-by-belgious-6dd5a0.webp",
 "ic": "Photo: gildabybelgious.com"
 },
-"Barcelona|Gin Palau Barcelona": {
-"src": "venue",
-"img": "barcelona/gin-palau-barcelona-64c389.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Glaciar": {
 "src": "pool",
 "img": "pool/nightlife/px923632.webp",
 "ic": "Photo: StockSnap on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Gloria Barcelona": {
-"src": "venue",
-"img": "barcelona/gloria-barcelona-959f08.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Gloria Osteria Barcelona": {
 "src": "venue",
@@ -3505,11 +3340,6 @@
 "src": "venue",
 "img": "barcelona/gourmet-tapas-by-sensi-d382e4.webp",
 "ic": "Photo: sensi.es"
-},
-"Barcelona|Gran Sarrià Multicines": {
-"src": "venue",
-"img": "barcelona/gran-sarria-multicines-d0e070.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|GrandesZapatos": {
 "src": "pool",
@@ -3603,11 +3433,6 @@
 "ic": "Photo: alfredhofmeister on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Hidden Coffee Roasters": {
-"src": "venue",
-"img": "barcelona/hidden-coffee-roasters-482859.webp",
-"ic": "Photo: thecoffee.jp"
 },
 "Barcelona|Hofmann": {
 "src": "venue",
@@ -3717,11 +3542,6 @@
 "img": "barcelona/hotel-pulitzer-bar-and-lounge-e92e91.webp",
 "ic": "Photo: hotelpulitzer.es"
 },
-"Barcelona|Hotel Villa Olimpic@ Suites": {
-"src": "venue",
-"img": "barcelona/hotel-villa-olimpic-suites-1a0e31.webp",
-"ic": "Photo: limehome.com"
-},
 "Barcelona|Hotel Vincci Gala": {
 "src": "pool",
 "img": "pool/places-to-stay/px1330847.webp",
@@ -3817,16 +3637,6 @@
 "ic": "Photo: jianda279 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Jardins de les Tres Xemeneies": {
-"src": "venue",
-"img": "barcelona/jardins-de-les-tres-xemeneies-7df060.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|Jardins del Teatre Grec": {
-"src": "venue",
-"img": "barcelona/jardins-del-teatre-grec-261a73.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Jardí d'Aclimatació": {
 "src": "pool",
@@ -3935,16 +3745,6 @@
 "ic": "Photo: Fclaria on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|La Bodegueta de Provença": {
-"src": "venue",
-"img": "barcelona/la-bodegueta-de-provenca-554bea.webp",
-"ic": "Photo: fgc.cat"
-},
-"Barcelona|La Botànica Barcelona": {
-"src": "venue",
-"img": "barcelona/la-botanica-barcelona-0ef05a.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|La Caixa": {
 "src": "wikimedia",
@@ -4081,11 +3881,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|La Gastronomica": {
-"src": "venue",
-"img": "barcelona/la-gastronomica-fee45d.webp",
-"ic": "Photo: eltiettaverteca.com"
-},
 "Barcelona|La Gran Familia": {
 "src": "pool",
 "img": "pool/food/px2623071.webp",
@@ -4221,11 +4016,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|La Peninsular": {
-"src": "venue",
-"img": "barcelona/la-peninsular-cfcbfb.webp",
-"ic": "Photo: tabernaycafetin.es"
-},
 "Barcelona|La Pepita": {
 "src": "wikimedia",
 "img": "barcelona/la-pepita-3e3148.webp",
@@ -4257,11 +4047,6 @@
 "img": "barcelona/la-principal-8cc49b.webp",
 "ic": "Photo: Josep Renalias, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|La Rambla": {
-"src": "venue",
-"img": "barcelona/la-rambla-296ef5.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|La Raposa": {
 "src": "pool",
@@ -4300,11 +4085,6 @@
 "ic": "Photo: DesignDrawArtes on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|La Terraza del Claris": {
-"src": "venue",
-"img": "barcelona/la-terraza-del-claris-cef05b.webp",
-"ic": "Photo: grandhotelcentral.com"
 },
 "Barcelona|La Terrrazza": {
 "src": "pool",
@@ -4348,11 +4128,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Labtwentytwo Barcelona, A Tribute Portfolio Hotel": {
-"src": "venue",
-"img": "barcelona/labtwentytwo-barcelona-a-tribute-portfolio-hotel-28a1a1.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Lady Dumpling Barrio Gótico": {
 "src": "venue",
 "img": "barcelona/lady-dumpling-barrio-gotico-4ec8cd.webp",
@@ -4385,11 +4160,6 @@
 "ic": "Photo: Pexels on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|LCI Barcelona - FD Moda": {
-"src": "venue",
-"img": "barcelona/lci-barcelona-fd-moda-8e411a.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Le Grand Café Rouge": {
 "src": "pool",
@@ -4425,11 +4195,6 @@
 "ic": "Photo: jonathanvalencia5 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Letamendi": {
-"src": "venue",
-"img": "barcelona/letamendi-50b8e7.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Libertine": {
 "src": "pool",
@@ -4506,11 +4271,6 @@
 "ic": "Photo: takedahrs on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Loft del Born": {
-"src": "venue",
-"img": "barcelona/loft-del-born-020b95.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Lombo": {
 "src": "pool",
@@ -4789,11 +4549,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|MIAM POBLENOU": {
-"src": "venue",
-"img": "barcelona/miam-poblenou-5564eb.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Milk": {
 "src": "venue",
 "img": "barcelona/milk-6b5558.webp",
@@ -4803,11 +4558,6 @@
 "src": "venue",
 "img": "barcelona/milk-bar-and-bistro-465dfa.webp",
 "ic": "Photo: milkbarcelona.com"
-},
-"Barcelona|Mirador del Semàfor": {
-"src": "venue",
-"img": "barcelona/mirador-del-semafor-f0a460.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Miró Mosaic on the Rambla": {
 "src": "pool",
@@ -4851,11 +4601,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Monk Barcelona": {
-"src": "venue",
-"img": "barcelona/monk-barcelona-e7c852.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Monster Sushi": {
 "src": "venue",
 "img": "barcelona/monster-sushi-74ce9e.webp",
@@ -4874,11 +4619,6 @@
 "ic": "Photo: dnovac on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Monument a Colom": {
-"src": "venue",
-"img": "barcelona/monument-a-colom-dd935d.webp",
-"ic": "Photo: thisisbarcelona.com"
 },
 "Barcelona|Monument a Francesc Macià": {
 "src": "pool",
@@ -5051,11 +4791,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Nine Barcelona": {
-"src": "venue",
-"img": "barcelona/nine-barcelona-43a288.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Nobu Rooftop Pool": {
 "src": "pool",
 "img": "pool/places-to-stay/px1835310.webp",
@@ -5076,11 +4811,6 @@
 "ic": "Photo: StockSnap on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Notaría Barcelona - Jesús Benavides": {
-"src": "venue",
-"img": "barcelona/notaria-barcelona-jesus-benavides-654a92.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Nou Pipa Club": {
 "src": "pool",
@@ -5103,11 +4833,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Nova Mar Bella Beach (Platja de la Nova Mar Bella)": {
-"src": "venue",
-"img": "barcelona/nova-mar-bella-beach-platja-de-la-nova-mar-bella-d4f04b.webp",
-"ic": "Photo: thisisbarcelona.com"
-},
 "Barcelona|Ntt Data Sea Towers": {
 "src": "venue",
 "img": "barcelona/ntt-data-sea-towers-f7cf8d.webp",
@@ -5126,11 +4851,6 @@
 "ic": "Photo: fudowakira0 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Nømad Coffee Lab & Shop": {
-"src": "venue",
-"img": "barcelona/n-mad-coffee-lab-and-shop-ece2ad.webp",
-"ic": "Photo: thecoffee.jp"
 },
 "Barcelona|Nømad Frutas Selectas": {
 "src": "pool",
@@ -5151,11 +4871,6 @@
 "img": "barcelona/ocana-16ec2e.webp",
 "ic": "Photo: GALoPaX, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|Ocean Barcelona": {
-"src": "venue",
-"img": "barcelona/ocean-barcelona-17df09.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Ohla Eixample Rooftop Pool": {
 "src": "venue",
@@ -5274,11 +4989,6 @@
 "ic": "Photo: Artur Rabell, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Palece of Montjuic - Barcelona": {
-"src": "venue",
-"img": "barcelona/palece-of-montjuic-barcelona-fb9880.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Palo Verde": {
 "src": "pool",
 "img": "pool/food/px1414422.webp",
@@ -5328,21 +5038,11 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Parc de Carles I": {
-"src": "venue",
-"img": "barcelona/parc-de-carles-i-66de22.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Parc de Diagonal Mar": {
 "src": "wikimedia",
 "img": "barcelona/parc-de-diagonal-mar-6892c5.webp",
 "ic": "Photo: Amadalvarez, CC BY 3.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|Parc de la Ciutadella": {
-"src": "venue",
-"img": "barcelona/parc-de-la-ciutadella-60d3f2.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Parc de les Cascades": {
 "src": "pool",
@@ -5350,21 +5050,6 @@
 "ic": "Photo: lecreusois on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Parc del Guinardó": {
-"src": "venue",
-"img": "barcelona/parc-del-guinardo-f7c85a.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|Parc del Migdia": {
-"src": "venue",
-"img": "barcelona/parc-del-migdia-c1b692.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|Parc del Mirador del Poble Sec": {
-"src": "venue",
-"img": "barcelona/parc-del-mirador-del-poble-sec-ac8ef1.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Parc del Poblenou": {
 "src": "wikimedia",
@@ -5405,11 +5090,6 @@
 "ic": "Photo: StockSnap on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Passeig de Sant Gervasi": {
-"src": "venue",
-"img": "barcelona/passeig-de-sant-gervasi-5c0ca5.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Pastisseria Hofmann": {
 "src": "venue",
@@ -5464,22 +5144,12 @@
 "ic": "Photo: Georges Biard, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Pez Vela": {
-"src": "venue",
-"img": "barcelona/pez-vela-830f56.webp",
-"ic": "Photo: grupotragaluz.com"
-},
 "Barcelona|Picnic": {
 "src": "pool",
 "img": "pool/places-to-see/px7702757.webp",
 "ic": "Photo: Kranich17 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Picnic Barcelona": {
-"src": "venue",
-"img": "barcelona/picnic-barcelona-7d8620.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Pink Corner": {
 "src": "pool",
@@ -5514,11 +5184,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Plaza Cafe": {
-"src": "venue",
-"img": "barcelona/plaza-cafe-f24cfb.webp",
-"ic": "Photo: oliviaplazahotel.com"
-},
 "Barcelona|Plaza de Toros Monumental (Plaça de Bous Monumental)": {
 "src": "pool",
 "img": "pool/places-to-see/px6881040.webp",
@@ -5547,11 +5212,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Plaça d'Espanya (Plaça d’Espanya)": {
-"src": "venue",
-"img": "barcelona/placa-d-espanya-placa-d-espanya-43b9a0.webp",
-"ic": "Photo: fgc.cat"
-},
 "Barcelona|Plaça de George Orwell": {
 "src": "pool",
 "img": "pool/places-to-see/px5931413.webp",
@@ -5571,11 +5231,6 @@
 "img": "barcelona/placa-de-l-angel-d5f2b0.webp",
 "ic": "Photo: Puigalder, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|Plaça de la Barceloneta": {
-"src": "venue",
-"img": "barcelona/placa-de-la-barceloneta-2925fb.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Plaça de la Bonanova": {
 "src": "pool",
@@ -5610,11 +5265,6 @@
 "ic": "Photo: Canaan, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Plaça de Sant Agustí Vell": {
-"src": "venue",
-"img": "barcelona/placa-de-sant-agusti-vell-61271e.webp",
-"ic": "Photo: barlaplazaa.com"
-},
 "Barcelona|Plaça de Sant Jaume": {
 "src": "wikimedia",
 "img": "barcelona/placa-de-sant-jaume-5ba72d.webp",
@@ -5627,11 +5277,6 @@
 "ic": "Photo: edmondlafoto on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Plaça De Santa Caterina": {
-"src": "venue",
-"img": "barcelona/placa-de-santa-caterina-a3bcd3.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Plaça de Santa Madrona": {
 "src": "pool",
@@ -5667,16 +5312,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Plaça Josep Maria Folch i Torres": {
-"src": "venue",
-"img": "barcelona/placa-josep-maria-folch-i-torres-d13b83.webp",
-"ic": "Photo: barlaplazaa.com"
-},
-"Barcelona|Plaça Rovira i Trias": {
-"src": "venue",
-"img": "barcelona/placa-rovira-i-trias-935039.webp",
-"ic": "Photo: barlaplazaa.com"
-},
 "Barcelona|Plaça Sant Pere": {
 "src": "wikimedia",
 "img": "barcelona/placa-sant-pere-120d4d.webp",
@@ -5688,11 +5323,6 @@
 "img": "barcelona/poble-espanyol-1b7567.webp",
 "ic": "Photo: Poble Espanyol de Barcelona, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|Poblenou Roasting Company": {
-"src": "venue",
-"img": "barcelona/poblenou-roasting-company-8c4ed9.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Pocha Asian Dining & Bar": {
 "src": "pool",
@@ -5749,11 +5379,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Pérez Poblenou": {
-"src": "venue",
-"img": "barcelona/perez-poblenou-84c362.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Quatre Vents": {
 "src": "pool",
 "img": "pool/food/px775746.webp",
@@ -5801,11 +5426,6 @@
 "img": "barcelona/rambla-del-poblenou-edc530.webp",
 "ic": "Photo: Manuellebron, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Barcelona|Rambla del Raval": {
-"src": "venue",
-"img": "barcelona/rambla-del-raval-793bc3.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Razzmatazz": {
 "src": "venue",
@@ -5913,11 +5533,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Right Side Coffee Bar": {
-"src": "venue",
-"img": "barcelona/right-side-coffee-bar-6ee60c.webp",
-"ic": "Photo: thecoffee.jp"
-},
 "Barcelona|Ristorante Eden Pizzería": {
 "src": "pool",
 "img": "pool/food/px601581.webp",
@@ -5945,16 +5560,6 @@
 "ic": "Photo: Tamorlan, CC BY 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Ronda de Sant Antoni": {
-"src": "venue",
-"img": "barcelona/ronda-de-sant-antoni-e24506.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
-"Barcelona|Rooftop Bar At The Barcelona Edition": {
-"src": "venue",
-"img": "barcelona/rooftop-bar-at-the-barcelona-edition-ad471b.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Rooftop Garden": {
 "src": "pool",
 "img": "pool/food/px3888828.webp",
@@ -5968,11 +5573,6 @@
 "ic": "Photo: milton2005 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Rooftop Y Piscina Del Hotel Catalonia Barcelona Plaza": {
-"src": "venue",
-"img": "barcelona/rooftop-y-piscina-del-hotel-catalonia-barcelona-plaza-0c4c76.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Rooster & Bubbles": {
 "src": "pool",
@@ -6059,16 +5659,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Sala Upload Barcelona": {
-"src": "venue",
-"img": "barcelona/sala-upload-barcelona-48f66f.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|Salut Wine Studio": {
-"src": "venue",
-"img": "barcelona/salut-wine-studio-15430d.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Samantha’s": {
 "src": "pool",
 "img": "pool/food/px2098037.webp",
@@ -6106,16 +5696,6 @@
 "ic": "Photo: nemoelguedes on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Sants Beer": {
-"src": "venue",
-"img": "barcelona/sants-beer-534cb8.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
-"Barcelona|Sants Vermuts": {
-"src": "venue",
-"img": "barcelona/sants-vermuts-8c663d.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Sato i Tanaka": {
 "src": "pool",
@@ -6236,11 +5816,6 @@
 "ic": "Photo: AgTigress, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Spa & Welness @villa olimpic suites": {
-"src": "venue",
-"img": "barcelona/spa-and-welness-villa-olimpic-suites-eca95c.webp",
-"ic": "Photo: limehome.com"
-},
 "Barcelona|Spa by L'Occitane": {
 "src": "pool",
 "img": "pool/places-to-see/px5016297.webp",
@@ -6305,11 +5880,6 @@
 "img": "barcelona/suculent-af2644.webp",
 "ic": "Photo: suculent.com"
 },
-"Barcelona|Suites Avenue": {
-"src": "venue",
-"img": "barcelona/suites-avenue-6c21e4.webp",
-"ic": "Photo: limehome.com"
-},
 "Barcelona|Sumo": {
 "src": "pool",
 "img": "pool/food/px2623071.webp",
@@ -6373,22 +5943,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Swinger Club Oops Barcelona - Local de intercambio de pareja - Swingers Club - Local liberal": {
-"src": "venue",
-"img": "barcelona/swinger-club-oops-barcelona-local-de-intercambio-de-pareja-s-452da6.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Syra Coffee": {
 "src": "pool",
 "img": "pool/food/px1353598.webp",
 "ic": "Photo: Standpoint on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Syra Coffee Passeig de Sant Joan": {
-"src": "venue",
-"img": "barcelona/syra-coffee-passeig-de-sant-joan-58dbb5.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
 },
 "Barcelona|Tacos El Veneno": {
 "src": "pool",
@@ -6438,11 +5998,6 @@
 "ic": "Photo: sasint on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|Tapeo Gràcia | Barcelona": {
-"src": "venue",
-"img": "barcelona/tapeo-gracia-barcelona-56d92d.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Tapería Princesa": {
 "src": "pool",
@@ -6534,11 +6089,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Terraza del Pulitzer": {
-"src": "venue",
-"img": "barcelona/terraza-del-pulitzer-c451b0.webp",
-"ic": "Photo: grandhotelcentral.com"
-},
 "Barcelona|Terraza Hotel Miramar": {
 "src": "pool",
 "img": "pool/places-to-see/px5003132.webp",
@@ -6559,26 +6109,6 @@
 "ic": "Photo: trilemedia on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|The Axe Club - Club de tiro de hacha en Barcelona": {
-"src": "venue",
-"img": "barcelona/the-axe-club-club-de-tiro-de-hacha-en-barcelona-ff06c1.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|The Barcelona EDITION": {
-"src": "venue",
-"img": "barcelona/the-barcelona-edition-d35b45.webp",
-"ic": "Photo: barcelona.cat"
-},
-"Barcelona|The Basilica of the Sagrada Familia (Temple Expiatori de la Sagrada Família)": {
-"src": "venue",
-"img": "barcelona/the-basilica-of-the-sagrada-familia-temple-expiatori-de-la-s-ae7b8d.webp",
-"ic": "Photo: clubmetropolitan.com"
-},
-"Barcelona|The Board Barcelona": {
-"src": "venue",
-"img": "barcelona/the-board-barcelona-329831.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|The Box": {
 "src": "pool",
@@ -6608,11 +6138,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|the coffee.": {
-"src": "venue",
-"img": "barcelona/the-coffee-fad2d5.webp",
-"ic": "Photo: thecoffee.jp"
-},
 "Barcelona|The Comedy Clubhouse: Canvis Nous": {
 "src": "pool",
 "img": "pool/nightlife/px5130092.webp",
@@ -6633,11 +6158,6 @@
 "ic": "Photo: zael on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|The Garden Brunch Cafe": {
-"src": "venue",
-"img": "barcelona/the-garden-brunch-cafe-e52ad3.webp",
-"ic": "Photo: billybrunch.com"
 },
 "Barcelona|The Hoxton": {
 "src": "venue",
@@ -6801,11 +6321,6 @@
 "ic": "Photo: Canaan, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Barcelona|Turó Park": {
-"src": "venue",
-"img": "barcelona/turo-park-21383e.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|TWO SCHMUCKS": {
 "src": "pool",
 "img": "pool/places-to-see/px7690119.webp",
@@ -6916,16 +6431,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Viva Gym Sagrada Familia": {
-"src": "venue",
-"img": "barcelona/viva-gym-sagrada-familia-11d01a.webp",
-"ic": "Photo: clubmetropolitan.com"
-},
-"Barcelona|Vivari Santa Caterina": {
-"src": "venue",
-"img": "barcelona/vivari-santa-caterina-a50f0d.webp",
-"ic": "Photo: ajuntament.barcelona.cat"
-},
 "Barcelona|Volta Restaurant": {
 "src": "pool",
 "img": "pool/food/px2412779.webp",
@@ -6966,11 +6471,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Waffle Barcelona": {
-"src": "venue",
-"img": "barcelona/waffle-barcelona-090670.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Wapa": {
 "src": "pool",
 "img": "pool/food/px5107039.webp",
@@ -6999,11 +6499,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|White Rabbit · The Off-Museum of Barcelona": {
-"src": "venue",
-"img": "barcelona/white-rabbit-the-off-museum-of-barcelona-d1d460.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Wild Beef": {
 "src": "pool",
 "img": "pool/food/px1140824.webp",
@@ -7017,11 +6512,6 @@
 "ic": "Photo: unitea on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Barcelona|World Trade Center Barcelona": {
-"src": "venue",
-"img": "barcelona/world-trade-center-barcelona-027214.webp",
-"ic": "Photo: wtcbarcelona.com"
 },
 "Barcelona|Wynwood Café Mar": {
 "src": "pool",
@@ -7146,20 +6636,10 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Barcelona|Zenit Borrell Hotel Barcelona": {
-"src": "venue",
-"img": "barcelona/zenit-borrell-hotel-barcelona-3cc163.webp",
-"ic": "Photo: barcelona.cat"
-},
 "Barcelona|Zenith": {
 "src": "venue",
 "img": "barcelona/zenith-fcbfb7.webp",
 "ic": "Photo: zenithcaffe.pt"
-},
-"Barcelona|Zenith Brunch & Cocktails - Barcelona": {
-"src": "venue",
-"img": "barcelona/zenith-brunch-and-cocktails-barcelona-1d2599.webp",
-"ic": "Photo: barcelona.cat"
 },
 "Barcelona|Ziryab Shisha & Cocktail Lounge": {
 "src": "pool",
@@ -7240,11 +6720,6 @@
 "ic": "Photo: Standpoint on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Amsterdam|'t Aepjen": {
-"src": "venue",
-"img": "amsterdam/t-aepjen-212081.webp",
-"ic": "Photo: thotel.nl"
 },
 "Amsterdam|4850": {
 "src": "venue",
@@ -7492,11 +6967,6 @@
 "src": "venue",
 "img": "amsterdam/benji-s-3522c3.webp",
 "ic": "Photo: benjis.amsterdam"
-},
-"Amsterdam|Benji's | EAST": {
-"src": "venue",
-"img": "amsterdam/benji-s-east-7b85d8.webp",
-"ic": "Photo: hotelcasa.nl"
 },
 "Amsterdam|Bennies": {
 "src": "pool",
@@ -8609,11 +8079,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Gerda's Bloemen": {
-"src": "venue",
-"img": "amsterdam/gerda-s-bloemen-dc90f1.webp",
-"ic": "Photo: de9straatjes.nl"
-},
 "Amsterdam|Geuzenkade": {
 "src": "pool",
 "img": "pool/places-to-see/px3216809.webp",
@@ -8646,11 +8111,6 @@
 "ic": "Photo: Michelle-Maria on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Amsterdam|Greatest Fashion Fair": {
-"src": "venue",
-"img": "amsterdam/greatest-fashion-fair-932c7c.webp",
-"ic": "Photo: westcordhotels.de"
 },
 "Amsterdam|Green Canteen - veggie food with attitude": {
 "src": "pool",
@@ -8750,22 +8210,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Hotel Casa Amsterdam": {
-"src": "venue",
-"img": "amsterdam/hotel-casa-amsterdam-4ced66.webp",
-"ic": "Photo: hotelcasa.nl"
-},
 "Amsterdam|Hotel De Goudfazant": {
 "src": "pool",
 "img": "pool/food/px2580200.webp",
 "ic": "Photo: marcelokato on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Amsterdam|Hotel King's Court": {
-"src": "venue",
-"img": "amsterdam/hotel-king-s-court-b735eb.webp",
-"ic": "Photo: rosewoodhotels.com"
 },
 "Amsterdam|Hotel Library": {
 "src": "pool",
@@ -9043,11 +8493,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Ku Kitchen & Bar": {
-"src": "venue",
-"img": "amsterdam/ku-kitchen-and-bar-8090eb.webp",
-"ic": "Photo: kukitchen.nl"
-},
 "Amsterdam|L'Entrecôte et les Dames": {
 "src": "pool",
 "img": "pool/food/px2823942.webp",
@@ -9168,11 +8613,6 @@
 "img": "amsterdam/live-amsterdam-90ccaf.webp",
 "ic": "Photo: Andrés Barrios, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Amsterdam|Lloyd Café - Restaurant": {
-"src": "venue",
-"img": "amsterdam/lloyd-cafe-restaurant-74203f.webp",
-"ic": "Photo: thehoxton.com"
 },
 "Amsterdam|Lobby Bar": {
 "src": "pool",
@@ -9474,11 +8914,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Micropia": {
-"src": "venue",
-"img": "amsterdam/micropia-75e3aa.webp",
-"ic": "Photo: artis.nl"
-},
 "Amsterdam|Moco Museum": {
 "src": "venue",
 "img": "amsterdam/moco-museum-e15d95.webp",
@@ -9676,11 +9111,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Park Zuid": {
-"src": "venue",
-"img": "amsterdam/park-zuid-3ec984.webp",
-"ic": "Photo: parkamsterdam.nl"
-},
 "Amsterdam|Parkje Bij Cannenburg": {
 "src": "pool",
 "img": "pool/places-to-see/px6471576.webp",
@@ -9827,11 +9257,6 @@
 "ic": "Photo: Huahom on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Amsterdam|Pont Neuf Ice Cream": {
-"src": "venue",
-"img": "amsterdam/pont-neuf-ice-cream-39f881.webp",
-"ic": "Photo: dutchhomemade-macarons.nl"
 },
 "Amsterdam|Poppy’s Amsterdam": {
 "src": "wikimedia",
@@ -10127,11 +9552,6 @@
 "ic": "Photo: garten-gg on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Amsterdam|Sarphatipark": {
-"src": "venue",
-"img": "amsterdam/sarphatipark-63a9ee.webp",
-"ic": "Photo: huisartsindepijp.nl"
 },
 "Amsterdam|Saskia Van Uijlenburgkade": {
 "src": "pool",
@@ -10512,11 +9932,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|The Avocado Show To Go": {
-"src": "venue",
-"img": "amsterdam/the-avocado-show-to-go-9265ad.webp",
-"ic": "Photo: woktogo.nl"
-},
 "Amsterdam|The Black Archives": {
 "src": "pool",
 "img": "pool/places-to-see/px6994803.webp",
@@ -10871,11 +10286,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Amsterdam|Venus & Adonis": {
-"src": "venue",
-"img": "amsterdam/venus-and-adonis-54aa9e.webp",
-"ic": "Photo: vabarbistro.nl"
-},
 "Amsterdam|Vice Versa": {
 "src": "pool",
 "img": "pool/nightlife/px6712786.webp",
@@ -11170,11 +10580,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Miami|Big Pink": {
-"src": "venue",
-"img": "miami/big-pink-a3e13f.webp",
-"ic": "Photo: mylesrestaurantgroup.com"
-},
 "Miami|Black Point Ocean Grill": {
 "src": "wikimedia",
 "img": "miami/black-point-ocean-grill-57ee8f.webp",
@@ -11405,11 +10810,6 @@
 "img": "miami/wynwood-walls-656e53.webp",
 "ic": "Photo: Marc Averette, Public domain, via Wikimedia Commons"
 },
-"Miami|Wynwood Warehouse Bar": {
-"src": "venue",
-"img": "miami/wynwood-warehouse-bar-fd0361.webp",
-"ic": "Photo: miamiandbeaches.com"
-},
 "Miami|Zaytinya": {
 "src": "pool",
 "img": "pool/food/px3023040.webp",
@@ -11491,11 +10891,6 @@
 "ic": "Photo: 733215 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|525 Market Urban Garden": {
-"src": "venue",
-"img": "san-francisco/525-market-urban-garden-d8cda2.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|620 Jones": {
 "src": "pool",
@@ -11606,11 +11001,6 @@
 "ic": "Photo: nemoelguedes on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Angélicas Taco Truck": {
-"src": "venue",
-"img": "san-francisco/angelicas-taco-truck-bef942.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|Anina": {
 "src": "wikimedia",
@@ -11971,11 +11361,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Charmaine's": {
-"src": "venue",
-"img": "san-francisco/charmaine-s-7c098c.webp",
-"ic": "Photo: properhotel.com"
-},
 "San Francisco|Chez Poulet": {
 "src": "pool",
 "img": "pool/places-to-see/px393455.webp",
@@ -12036,11 +11421,6 @@
 "img": "san-francisco/cliff-s-variety-9416ee.webp",
 "ic": "Photo: cliffsvariety.com"
 },
-"San Francisco|Club Deluxe": {
-"src": "venue",
-"img": "san-francisco/club-deluxe-e4a412.webp",
-"ic": "Photo: dlxsf.com"
-},
 "San Francisco|Clusterfest 2018": {
 "src": "pool",
 "img": "pool/places-to-see/px5834006.webp",
@@ -12059,11 +11439,6 @@
 "ic": "Photo: Ryan Schwark, CC0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"San Francisco|Cold Drinks Bar": {
-"src": "venue",
-"img": "san-francisco/cold-drinks-bar-31cec3.webp",
-"ic": "Photo: chinalivesf.com"
-},
 "San Francisco|Coleridge Mini Park": {
 "src": "pool",
 "img": "pool/places-to-see/px7991234.webp",
@@ -12076,11 +11451,6 @@
 "img": "san-francisco/color-factory-38be19.webp",
 "ic": "Photo: Color Factory, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"San Francisco|Contemporary Jewish Museum": {
-"src": "venue",
-"img": "san-francisco/contemporary-jewish-museum-cbe7d8.webp",
-"ic": "Photo: thecjm.org"
 },
 "San Francisco|Coqueta": {
 "src": "pool",
@@ -12307,11 +11677,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Eureka Valley/Harvey Milk Memorial Branch Library": {
-"src": "venue",
-"img": "san-francisco/eureka-valley-harvey-milk-memorial-branch-library-3377fe.webp",
-"ic": "Photo: sfpl.org"
-},
 "San Francisco|Evil Eye": {
 "src": "venue",
 "img": "san-francisco/evil-eye-9b60bf.webp",
@@ -12389,11 +11754,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Firehouse No.1": {
-"src": "venue",
-"img": "san-francisco/firehouse-no-1-af6658.webp",
-"ic": "Photo: berkeleyca.gov"
-},
 "San Francisco|Fisherman's Wharf": {
 "src": "venue",
 "img": "san-francisco/fisherman-s-wharf-2c4b05.webp",
@@ -12430,11 +11790,6 @@
 "ic": "Photo: RitaE on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Flywheel Sports - Market Street": {
-"src": "venue",
-"img": "san-francisco/flywheel-sports-market-street-c73b2f.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|Folsom & Dore": {
 "src": "pool",
@@ -12501,11 +11856,6 @@
 "ic": "Photo: sharonang on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|G Food Lounge": {
-"src": "venue",
-"img": "san-francisco/g-food-lounge-5c261e.webp",
-"ic": "Photo: rnglounge.com"
 },
 "San Francisco|GAP": {
 "src": "wikimedia",
@@ -12582,11 +11932,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Golden Gate Bridge Welcome Center": {
-"src": "venue",
-"img": "san-francisco/golden-gate-bridge-welcome-center-acfcc7.webp",
-"ic": "Photo: parksconservancy.org"
-},
 "San Francisco|Golden Gate Fortune Cookie Factory 金門餅食公司": {
 "src": "pool",
 "img": "pool/food/px5994612.webp",
@@ -12599,11 +11944,6 @@
 "img": "san-francisco/golden-gate-park-d28686.webp",
 "ic": "Photo: Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"San Francisco|Golden Gate Promenade": {
-"src": "venue",
-"img": "san-francisco/golden-gate-promenade-559033.webp",
-"ic": "Photo: facebook.com"
 },
 "San Francisco|Good Hotel": {
 "src": "pool",
@@ -12869,11 +12209,6 @@
 "ic": "Photo: Asamudra (talk), CC BY 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"San Francisco|Japantown Peace Plaza": {
-"src": "venue",
-"img": "san-francisco/japantown-peace-plaza-90c243.webp",
-"ic": "Photo: njahs.org"
-},
 "San Francisco|jetBlue Flight B6 016": {
 "src": "pool",
 "img": "pool/places-to-see/px393455.webp",
@@ -13029,11 +12364,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Levi's Store": {
-"src": "venue",
-"img": "san-francisco/levi-s-store-8bb522.webp",
-"ic": "Photo: marvanssf.com"
-},
 "San Francisco|Lincoln Park Steps": {
 "src": "venue",
 "img": "san-francisco/lincoln-park-steps-9187c5.webp",
@@ -13089,11 +12419,6 @@
 "src": "venue",
 "img": "san-francisco/lookout-d531a4.webp",
 "ic": "Photo: lookoutsf.com"
-},
-"San Francisco|Los Compadres Taco Truck": {
-"src": "venue",
-"img": "san-francisco/los-compadres-taco-truck-5b10eb.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|Love Dungeon": {
 "src": "pool",
@@ -13155,11 +12480,6 @@
 "ic": "Photo: KVNSBL on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Martin Luther King, Jr Park": {
-"src": "venue",
-"img": "san-francisco/martin-luther-king-jr-park-71010b.webp",
-"ic": "Photo: berkeleyca.gov"
 },
 "San Francisco|Martuni's": {
 "src": "pool",
@@ -13344,11 +12664,6 @@
 "ic": "Photo: Illustrator unknown; work-for-hire on behalf of Columbia Pictures., Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
-"San Francisco|Muir Beach": {
-"src": "venue",
-"img": "san-francisco/muir-beach-191ad8.webp",
-"ic": "Photo: nps.gov"
-},
 "San Francisco|Municipal Rose Garden": {
 "src": "pool",
 "img": "pool/places-to-see/px5278796.webp",
@@ -13395,11 +12710,6 @@
 "ic": "Photo: Surprising_Media on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Noe Hill Market": {
-"src": "venue",
-"img": "san-francisco/noe-hill-market-d755b8.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|Noe Valley Town Square": {
 "src": "pool",
@@ -13827,11 +13137,6 @@
 "img": "san-francisco/royal-exchange-ee10c7.webp",
 "ic": "Photo: royalexchange.com"
 },
-"San Francisco|Sacred Taco": {
-"src": "venue",
-"img": "san-francisco/sacred-taco-73564f.webp",
-"ic": "Photo: visitthemarket.com"
-},
 "San Francisco|Safeway": {
 "src": "wikimedia",
 "img": "san-francisco/safeway-5ba3f7.webp",
@@ -13858,11 +13163,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|San Francisco Botanical Garden": {
-"src": "venue",
-"img": "san-francisco/san-francisco-botanical-garden-d6dfa4.webp",
-"ic": "Photo: gggp.org"
-},
 "San Francisco|San Francisco Centre": {
 "src": "wikimedia",
 "img": "san-francisco/san-francisco-centre-f211ba.webp",
@@ -13886,11 +13186,6 @@
 "img": "san-francisco/san-francisco-marriott-marquis-fffe3b.webp",
 "ic": "Photo: Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"San Francisco|San Francisco Museum of Modern Art": {
-"src": "venue",
-"img": "san-francisco/san-francisco-museum-of-modern-art-8e11e9.webp",
-"ic": "Photo: sfmoma.org"
 },
 "San Francisco|San Francisco Pride": {
 "src": "wikimedia",
@@ -14189,11 +13484,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"San Francisco|Tempest Bar & Box Kitchen": {
-"src": "venue",
-"img": "san-francisco/tempest-bar-and-box-kitchen-981a4d.webp",
-"ic": "Photo: pourguys.com"
-},
 "San Francisco|Terminal 2 Pickup Area": {
 "src": "pool",
 "img": "pool/places-to-see/px4316208.webp",
@@ -14278,11 +13568,6 @@
 "ic": "Photo: Daniel Lu (User:dllu), CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"San Francisco|The Fly Trap": {
-"src": "venue",
-"img": "san-francisco/the-fly-trap-64211e.webp",
-"ic": "Photo: 7dewa01.com"
-},
 "San Francisco|The Front Porch": {
 "src": "pool",
 "img": "pool/food/px4406130.webp",
@@ -14346,11 +13631,6 @@
 "img": "san-francisco/the-marker-union-square-san-francisco-5f2b4b.webp",
 "ic": "Photo: themarkersf.com"
 },
-"San Francisco|The Market": {
-"src": "venue",
-"img": "san-francisco/the-market-41cf23.webp",
-"ic": "Photo: visitthemarket.com"
-},
 "San Francisco|The Mix": {
 "src": "pool",
 "img": "pool/nightlife/px2595695.webp",
@@ -14401,11 +13681,6 @@
 "ic": "Photo: zael on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|The Ramp Restaurant": {
-"src": "venue",
-"img": "san-francisco/the-ramp-restaurant-4067a7.webp",
-"ic": "Photo: alamedaca.gov"
 },
 "San Francisco|The Social Study": {
 "src": "venue",
@@ -14502,11 +13777,6 @@
 "ic": "Photo: StockSnap on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Tony Gemignani’s Slice House": {
-"src": "venue",
-"img": "san-francisco/tony-gemignani-s-slice-house-a8c602.webp",
-"ic": "Photo: visitthemarket.com"
 },
 "San Francisco|Topdrawer": {
 "src": "pool",
@@ -14650,16 +13920,6 @@
 "ic": "Photo: garten-gg on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"San Francisco|Welcome Super Market": {
-"src": "venue",
-"img": "san-francisco/welcome-super-market-2b07a6.webp",
-"ic": "Photo: visitthemarket.com"
-},
-"San Francisco|West Beach Crissy Field": {
-"src": "venue",
-"img": "san-francisco/west-beach-crissy-field-ccb2c3.webp",
-"ic": "Photo: parksconservancy.org"
 },
 "San Francisco|White Horse Tavern & Restaurant": {
 "src": "pool",
@@ -15283,11 +14543,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|&pizza": {
-"src": "venue",
-"img": "washington-dc/and-pizza-83264e.webp",
-"ic": "Photo: andpizza.com"
-},
 "Washington DC|1101 K Street, NW": {
 "src": "pool",
 "img": "pool/places-to-see/px393455.webp",
@@ -15301,11 +14556,6 @@
 "ic": "Photo: TracyGem on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|14th & U": {
-"src": "venue",
-"img": "washington-dc/14th-and-u-620df0.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|14th Street Bridge": {
 "src": "wikimedia",
@@ -15333,22 +14583,12 @@
 "ic": "Photo: Rock & roll is not dead, CC0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|A Baked Joint": {
-"src": "venue",
-"img": "washington-dc/a-baked-joint-9c6601.webp",
-"ic": "Photo: la-betty.com"
-},
 "Washington DC|A Capitol Fourth": {
 "src": "pool",
 "img": "pool/places-to-see/px2773030.webp",
 "ic": "Photo: KaiPilger on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|ABC News": {
-"src": "venue",
-"img": "washington-dc/abc-news-9cf52a.webp",
-"ic": "Photo: abc.virginia.gov"
 },
 "Washington DC|Absolute Noodle and Sushi Bar": {
 "src": "venue",
@@ -15430,11 +14670,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Anacostia Park": {
-"src": "venue",
-"img": "washington-dc/anacostia-park-68e2e3.webp",
-"ic": "Photo: capitalbikeshare.com"
-},
 "Washington DC|Annie's Paramount Steak House": {
 "src": "pool",
 "img": "pool/places-to-see/px6924142.webp",
@@ -15467,16 +14702,6 @@
 "img": "washington-dc/armed-forces-retirement-home-4ffd39.webp",
 "ic": "Photo: U.S. Government, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Arthur Capper Community Center": {
-"src": "venue",
-"img": "washington-dc/arthur-capper-community-center-c5cec3.webp",
-"ic": "Photo: capitalbikeshare.com"
-},
-"Washington DC|Article One - American Grill": {
-"src": "venue",
-"img": "washington-dc/article-one-american-grill-4486f5.webp",
-"ic": "Photo: thegrilldc.com"
 },
 "Washington DC|Assateague Lighthouse": {
 "src": "pool",
@@ -15577,22 +14802,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Beacon Bar and Grill": {
-"src": "venue",
-"img": "washington-dc/beacon-bar-and-grill-8cadb3.webp",
-"ic": "Photo: thegrilldc.com"
-},
 "Washington DC|Beau Thai": {
 "src": "pool",
 "img": "pool/food/px2580200.webp",
 "ic": "Photo: marcelokato on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Beau Thai Mount Pleasant": {
-"src": "venue",
-"img": "washington-dc/beau-thai-mount-pleasant-ce6df5.webp",
-"ic": "Photo: dclibrary.org"
 },
 "Washington DC|Beefsteak": {
 "src": "wikimedia",
@@ -15604,11 +14819,6 @@
 "src": "venue",
 "img": "washington-dc/ben-s-chili-bowl-1c19bc.webp",
 "ic": "Photo: benschilibowl.com"
-},
-"Washington DC|Benjamin Banneker Park": {
-"src": "venue",
-"img": "washington-dc/benjamin-banneker-park-561d40.webp",
-"ic": "Photo: arlingtonva.us"
 },
 "Washington DC|Bertucci's": {
 "src": "wikimedia",
@@ -15735,11 +14945,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Canopy by Hilton Washington DC The Wharf": {
-"src": "venue",
-"img": "washington-dc/canopy-by-hilton-washington-dc-the-wharf-9e1339.webp",
-"ic": "Photo: pendry.com"
-},
 "Washington DC|Cantina Marina": {
 "src": "pool",
 "img": "pool/food/px2412779.webp",
@@ -15804,11 +15009,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Cedar": {
-"src": "venue",
-"img": "washington-dc/cedar-527c36.webp",
-"ic": "Photo: nps.gov"
-},
 "Washington DC|Central Michel Richard": {
 "src": "pool",
 "img": "pool/food/px3039746.webp",
@@ -15820,11 +15020,6 @@
 "src": "venue",
 "img": "washington-dc/chaia-cebbbc.webp",
 "ic": "Photo: chaiatacos.com"
-},
-"Washington DC|Chain Bridge": {
-"src": "venue",
-"img": "washington-dc/chain-bridge-e5ed0e.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|Charles R. Fenwick Bridge": {
 "src": "pool",
@@ -15904,11 +15099,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|City Market at O Street Rooftop": {
-"src": "venue",
-"img": "washington-dc/city-market-at-o-street-rooftop-540a31.webp",
-"ic": "Photo: lecafemarket.com"
-},
 "Washington DC|CityCenterDC": {
 "src": "pool",
 "img": "pool/places-to-see/px3864462.webp",
@@ -15965,11 +15155,6 @@
 "ic": "Photo: hjrivas on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Columbus Circle": {
-"src": "venue",
-"img": "washington-dc/columbus-circle-b2c36d.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|Comet Ping Pong": {
 "src": "wikimedia",
@@ -16050,11 +15235,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Custom Fuel Pizza": {
-"src": "venue",
-"img": "washington-dc/custom-fuel-pizza-79e98f.webp",
-"ic": "Photo: andpizza.com"
-},
 "Washington DC|Dacha Beer Garden": {
 "src": "pool",
 "img": "pool/places-to-see/px2773030.webp",
@@ -16075,11 +15255,6 @@
 "ic": "Photo: Daria-Yakovleva on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Daily Grill": {
-"src": "venue",
-"img": "washington-dc/daily-grill-a423ef.webp",
-"ic": "Photo: thegrilldc.com"
 },
 "Washington DC|Dangerously Delicious Pies": {
 "src": "pool",
@@ -16164,11 +15339,6 @@
 "img": "washington-dc/delia-s-b6a32b.webp",
 "ic": "Photo: deliaspizzeria.com"
 },
-"Washington DC|Democratic National Committee": {
-"src": "venue",
-"img": "washington-dc/democratic-national-committee-acb3db.webp",
-"ic": "Photo: democrats.org"
-},
 "Washington DC|Denson Liquor Bar": {
 "src": "pool",
 "img": "pool/nightlife/px7906516.webp",
@@ -16231,20 +15401,10 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Dolcezza Gelato and Coffee": {
-"src": "venue",
-"img": "washington-dc/dolcezza-gelato-and-coffee-10cd1f.webp",
-"ic": "Photo: oldtowndolci.com"
-},
 "Washington DC|Doubles": {
 "src": "venue",
 "img": "washington-dc/doubles-b4cc12.webp",
 "ic": "Photo: doublesdc.com"
-},
-"Washington DC|Dr Martin Luther King Jr Memorial Library": {
-"src": "venue",
-"img": "washington-dc/dr-martin-luther-king-jr-memorial-library-d97100.webp",
-"ic": "Photo: montgomeryparks.org"
 },
 "Washington DC|Due South": {
 "src": "pool",
@@ -16276,11 +15436,6 @@
 "img": "washington-dc/dupont-italian-kitchen-9aa0ea.webp",
 "ic": "Photo: dupontitaliankitchen.com"
 },
-"Washington DC|Dupont Market": {
-"src": "venue",
-"img": "washington-dc/dupont-market-4004af.webp",
-"ic": "Photo: lecafemarket.com"
-},
 "Washington DC|Dupont Underground": {
 "src": "pool",
 "img": "pool/places-to-see/px5941345.webp",
@@ -16304,11 +15459,6 @@
 "img": "washington-dc/echostage-c9c2ef.webp",
 "ic": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Edgar Bar & Kitchen": {
-"src": "venue",
-"img": "washington-dc/edgar-bar-and-kitchen-daff00.webp",
-"ic": "Photo: mountvernon.org"
 },
 "Washington DC|El Centro D.F.": {
 "src": "pool",
@@ -16485,11 +15635,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Fort Totten Park": {
-"src": "venue",
-"img": "washington-dc/fort-totten-park-df05ac.webp",
-"ic": "Photo: capitalbikeshare.com"
-},
 "Washington DC|Founding Farmers Fishers & Bakers": {
 "src": "venue",
 "img": "washington-dc/founding-farmers-fishers-and-bakers-c7b4de.webp",
@@ -16512,27 +15657,12 @@
 "img": "washington-dc/franklin-square-park-348f26.webp",
 "ic": "Photo: dcthesquare.com"
 },
-"Washington DC|French Street Park": {
-"src": "venue",
-"img": "washington-dc/french-street-park-175c14.webp",
-"ic": "Photo: rockvillemd.gov"
-},
-"Washington DC|Fuel Pizza": {
-"src": "venue",
-"img": "washington-dc/fuel-pizza-65f795.webp",
-"ic": "Photo: andpizza.com"
-},
 "Washington DC|GAP": {
 "src": "pool",
 "img": "pool/places-to-see/px4885833.webp",
 "ic": "Photo: tphananh on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Garden District": {
-"src": "venue",
-"img": "washington-dc/garden-district-1e7b8a.webp",
-"ic": "Photo: stateplaza.com"
 },
 "Washington DC|GBD (Golden Brown Delicious)": {
 "src": "pool",
@@ -16558,16 +15688,6 @@
 "src": "venue",
 "img": "washington-dc/georgetown-cupcake-1af0ef.webp",
 "ic": "Photo: georgetowncupcake.com"
-},
-"Washington DC|Georgetown Waterfront Park": {
-"src": "venue",
-"img": "washington-dc/georgetown-waterfront-park-1f6dac.webp",
-"ic": "Photo: capitalbikeshare.com"
-},
-"Washington DC|Georgia Ave NW meets New Hampshire Ave NW": {
-"src": "venue",
-"img": "washington-dc/georgia-ave-nw-meets-new-hampshire-ave-nw-d83276.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|Giant Food": {
 "src": "pool",
@@ -16609,11 +15729,6 @@
 "ic": "Photo: TracyGem on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Gravelly Point": {
-"src": "venue",
-"img": "washington-dc/gravelly-point-32271f.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|Green Lantern": {
 "src": "pool",
@@ -16689,21 +15804,11 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Hill Country Barbecue Market": {
-"src": "venue",
-"img": "washington-dc/hill-country-barbecue-market-32e243.webp",
-"ic": "Photo: lecafemarket.com"
-},
 "Washington DC|Hirshhorn Museum": {
 "src": "wikimedia",
 "img": "washington-dc/hirshhorn-museum-77d6e6.webp",
 "ic": "Photo: Gryffindor, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Hirshhorn Museum and Sculpture Garden": {
-"src": "venue",
-"img": "washington-dc/hirshhorn-museum-and-sculpture-garden-5e8f88.webp",
-"ic": "Photo: stateplaza.com"
 },
 "Washington DC|Homestead": {
 "src": "wikimedia",
@@ -16967,11 +16072,6 @@
 "ic": "Photo: Carol M. Highsmith, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|Lincoln": {
-"src": "venue",
-"img": "washington-dc/lincoln-6e16cf.webp",
-"ic": "Photo: teddyandthebullybar.com"
-},
 "Washington DC|Lincoln Market & Deli": {
 "src": "venue",
 "img": "washington-dc/lincoln-market-and-deli-44ab81.webp",
@@ -17094,11 +16194,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Maine Avenue Fish Market": {
-"src": "venue",
-"img": "washington-dc/maine-avenue-fish-market-d9e6d6.webp",
-"ic": "Photo: lecafemarket.com"
-},
 "Washington DC|Major General John A. Logan Statue": {
 "src": "wikimedia",
 "img": "washington-dc/major-general-john-a-logan-statue-8ac81e.webp",
@@ -17135,11 +16230,6 @@
 "img": "washington-dc/marriott-marquis-washington-dc-e7b46a.webp",
 "ic": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Martin Luther King, Jr. Memorial": {
-"src": "venue",
-"img": "washington-dc/martin-luther-king-jr-memorial-80088d.webp",
-"ic": "Photo: montgomeryparks.org"
 },
 "Washington DC|Marvin": {
 "src": "wikimedia",
@@ -17263,11 +16353,6 @@
 "ic": "Photo: David Samuel, User:Hellodavey1902, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|National Building Museum": {
-"src": "venue",
-"img": "washington-dc/national-building-museum-eb49a5.webp",
-"ic": "Photo: nbm.org"
-},
 "Washington DC|National Gallery of Art": {
 "src": "wikimedia",
 "img": "washington-dc/national-gallery-of-art-c17ee8.webp",
@@ -17361,11 +16446,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|NoPa Kitchen + Bar": {
-"src": "venue",
-"img": "washington-dc/nopa-kitchen-bar-a807fe.webp",
-"ic": "Photo: mountvernon.org"
-},
 "Washington DC|North Lawn": {
 "src": "wikimedia",
 "img": "washington-dc/north-lawn-de29b1.webp",
@@ -17378,11 +16458,6 @@
 "ic": "Photo: suju-foto on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Northside Social Coffee & Wine": {
-"src": "venue",
-"img": "washington-dc/northside-social-coffee-and-wine-4d8c04.webp",
-"ic": "Photo: stamp.umd.edu"
 },
 "Washington DC|Number Nine": {
 "src": "pool",
@@ -17614,11 +16689,6 @@
 "ic": "Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|Pizza No. 17": {
-"src": "venue",
-"img": "washington-dc/pizza-no-17-af811c.webp",
-"ic": "Photo: andpizza.com"
-},
 "Washington DC|Pizzoli's Pizzeria": {
 "src": "pool",
 "img": "pool/food/px1762493.webp",
@@ -17638,11 +16708,6 @@
 "ic": "Photo: Huahom on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Post Pub": {
-"src": "venue",
-"img": "washington-dc/post-pub-e85cc7.webp",
-"ic": "Photo: experiencethepub.com"
 },
 "Washington DC|Potbelly": {
 "src": "pool",
@@ -17682,11 +16747,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Qualia Coffee": {
-"src": "venue",
-"img": "washington-dc/qualia-coffee-d71582.webp",
-"ic": "Photo: stamp.umd.edu"
-},
 "Washington DC|Queens Cafe": {
 "src": "venue",
 "img": "washington-dc/queens-cafe-54d4cd.webp",
@@ -17725,11 +16785,6 @@
 "ic": "Photo: Piotrarssale on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Raymond Recreation Center": {
-"src": "venue",
-"img": "washington-dc/raymond-recreation-center-5f056c.webp",
-"ic": "Photo: montgomerycountymd.gov"
 },
 "Washington DC|Red Derby": {
 "src": "pool",
@@ -17794,11 +16849,6 @@
 "ic": "Photo: TrailVoice, CC BY-SA 2.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|Rock Creek Park (P St & 23rd St)": {
-"src": "venue",
-"img": "washington-dc/rock-creek-park-p-st-and-23rd-st-8f85ee.webp",
-"ic": "Photo: rockvillemd.gov"
-},
 "Washington DC|Rock Creek Park - Adams Mill Area": {
 "src": "pool",
 "img": "pool/places-to-see/px6402074.webp",
@@ -17838,16 +16888,6 @@
 "img": "washington-dc/rooster-and-owl-060693.webp",
 "ic": "Photo: Dclemens1971, CC BY 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Rose Garden": {
-"src": "venue",
-"img": "washington-dc/rose-garden-30923d.webp",
-"ic": "Photo: stateplaza.com"
-},
-"Washington DC|Rose Park": {
-"src": "venue",
-"img": "washington-dc/rose-park-121522.webp",
-"ic": "Photo: rockvillemd.gov"
 },
 "Washington DC|Rose's Luxury": {
 "src": "wikimedia",
@@ -17927,11 +16967,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Secrète Fine Jewelry": {
-"src": "venue",
-"img": "washington-dc/secrete-fine-jewelry-815a47.webp",
-"ic": "Photo: ingatberkah100.com"
-},
 "Washington DC|Sei": {
 "src": "pool",
 "img": "pool/food/px2210461.webp",
@@ -17984,16 +17019,6 @@
 "ic": "Photo: Bru-nO on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|ShopHouse Kitchen": {
-"src": "venue",
-"img": "washington-dc/shophouse-kitchen-c5d848.webp",
-"ic": "Photo: mountvernon.org"
-},
-"Washington DC|Signal Financial Federal Credit Union": {
-"src": "venue",
-"img": "washington-dc/signal-financial-federal-credit-union-b50084.webp",
-"ic": "Photo: esfcu.org"
 },
 "Washington DC|Signature Cuts & Shaves": {
 "src": "pool",
@@ -18369,11 +17394,6 @@
 "ic": "Photo: Carol M. Highsmith, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|The Embassy Row Hotel": {
-"src": "venue",
-"img": "washington-dc/the-embassy-row-hotel-df4c8a.webp",
-"ic": "Photo: thechurchillhotel.com"
-},
 "Washington DC|The Fireplace": {
 "src": "venue",
 "img": "washington-dc/the-fireplace-413eba.webp",
@@ -18385,11 +17405,6 @@
 "ic": "Photo: stokpic on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|The Grill Room": {
-"src": "venue",
-"img": "washington-dc/the-grill-room-c60571.webp",
-"ic": "Photo: thegrilldc.com"
 },
 "Washington DC|The Gym at Highland Park": {
 "src": "pool",
@@ -18558,11 +17573,6 @@
 "ic": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|The Wharf DC": {
-"src": "venue",
-"img": "washington-dc/the-wharf-dc-f8635f.webp",
-"ic": "Photo: pendry.com"
-},
 "Washington DC|The White House": {
 "src": "wikimedia",
 "img": "washington-dc/the-white-house-466719.webp",
@@ -18598,11 +17608,6 @@
 "img": "washington-dc/theodore-roosevelt-memorial-bridge-ee8a12.webp",
 "ic": "Photo: Something Original, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|Thomas Circle": {
-"src": "venue",
-"img": "washington-dc/thomas-circle-03470d.webp",
-"ic": "Photo: capitalbikeshare.com"
 },
 "Washington DC|Thos. Moser": {
 "src": "venue",
@@ -18667,11 +17672,6 @@
 "img": "washington-dc/trader-joe-s-99e54a.webp",
 "ic": "Photo: locations.traderjoes.com"
 },
-"Washington DC|Trio Pizza": {
-"src": "venue",
-"img": "washington-dc/trio-pizza-feb717.webp",
-"ic": "Photo: andpizza.com"
-},
 "Washington DC|Tropicalia": {
 "src": "pool",
 "img": "pool/nightlife/px3489366.webp",
@@ -18685,16 +17685,6 @@
 "ic": "Photo: Sammy-Sander on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Tynan Coffee & Tea": {
-"src": "venue",
-"img": "washington-dc/tynan-coffee-and-tea-14ebd7.webp",
-"ic": "Photo: stamp.umd.edu"
-},
-"Washington DC|U Street Music Hall": {
-"src": "venue",
-"img": "washington-dc/u-street-music-hall-271b7d.webp",
-"ic": "Photo: ustreetcleaning.com"
 },
 "Washington DC|U.S. National Arboretum": {
 "src": "pool",
@@ -18748,16 +17738,6 @@
 "ic": "Photo: Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Washington DC|United States Holocaust Memorial Museum": {
-"src": "venue",
-"img": "washington-dc/united-states-holocaust-memorial-museum-b80e70.webp",
-"ic": "Photo: ushmm.org"
-},
-"Washington DC|United States Institute of Peace": {
-"src": "venue",
-"img": "washington-dc/united-states-institute-of-peace-92bc70.webp",
-"ic": "Photo: usip.org"
-},
 "Washington DC|United States Navy Memorial": {
 "src": "wikimedia",
 "img": "washington-dc/united-states-navy-memorial-b4c4f8.webp",
@@ -18784,11 +17764,6 @@
 "ic": "Photo: trilemedia on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|USDA Farmers' Market": {
-"src": "venue",
-"img": "washington-dc/usda-farmers-market-43f135.webp",
-"ic": "Photo: fairfaxsaturdaymarket.com"
 },
 "Washington DC|Vapiano": {
 "src": "pool",
@@ -18845,11 +17820,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Washington DC|Visitor Center National Museum Of African American History & Culture": {
-"src": "venue",
-"img": "washington-dc/visitor-center-national-museum-of-african-american-history-a-844ada.webp",
-"ic": "Photo: stan.store"
-},
 "Washington DC|W Washington DC Lobby": {
 "src": "pool",
 "img": "pool/nightlife/px2625097.webp",
@@ -18863,11 +17833,6 @@
 "ic": "Photo: dnovac on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Washington DC|Walter E. Washington Convention Center": {
-"src": "venue",
-"img": "washington-dc/walter-e-washington-convention-center-5ac4ee.webp",
-"ic": "Photo: eventsdc.com"
 },
 "Washington DC|Wangari Gardens": {
 "src": "pool",
@@ -18970,11 +17935,6 @@
 "img": "washington-dc/west-potomac-park-9102e4.webp",
 "ic": "Photo: Carol M. Highsmith, Public domain, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Washington DC|White House FALL Garden Tour": {
-"src": "venue",
-"img": "washington-dc/white-house-fall-garden-tour-8342ce.webp",
-"ic": "Photo: stateplaza.com"
 },
 "Washington DC|Wicked Bloom": {
 "src": "pool",
@@ -19089,11 +18049,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Warsaw|Bottegas - Pizza Neapolitańska": {
-"src": "venue",
-"img": "warsaw/bottegas-pizza-neapolitanska-18f796.webp",
-"ic": "Photo: thepizza.pl"
-},
 "Warsaw|Delikatesy Opera": {
 "src": "pool",
 "img": "pool/places-to-see/px6402074.webp",
@@ -19119,11 +18074,6 @@
 "src": "venue",
 "img": "warsaw/el-patron-48e4b5.webp",
 "ic": "Photo: patron.waw.pl"
-},
-"Warsaw|Empark MARS": {
-"src": "venue",
-"img": "warsaw/empark-mars-7c040e.webp",
-"ic": "Photo: lazienki-krolewskie.pl"
 },
 "Warsaw|Food Hall Browary": {
 "src": "pool",
@@ -19164,11 +18114,6 @@
 "ic": "Photo: joshuemd on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Warsaw|K-Bar Piękna": {
-"src": "venue",
-"img": "warsaw/k-bar-piekna-260af8.webp",
-"ic": "Photo: kbar.pl"
 },
 "Warsaw|LOLEK Grill & Bar": {
 "src": "pool",
@@ -19294,11 +18239,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Warsaw|PURO Hotel Warszawa Centrum": {
-"src": "venue",
-"img": "warsaw/puro-hotel-warszawa-centrum-605301.webp",
-"ic": "Photo: all.accor.com"
-},
 "Warsaw|Regina": {
 "src": "wikimedia",
 "img": "warsaw/regina-a4acaf.webp",
@@ -19324,11 +18264,6 @@
 "ic": "Photo: allybally4b on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Warsaw|Rope Park Warsaw": {
-"src": "venue",
-"img": "warsaw/rope-park-warsaw-db0ffa.webp",
-"ic": "Photo: 7rsa.pl"
 },
 "Warsaw|Soul Kitchen": {
 "src": "venue",
@@ -20110,11 +19045,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Copenhagen|Carmen Copenhagen": {
-"src": "venue",
-"img": "copenhagen/carmen-copenhagen-78b7b7.webp",
-"ic": "Photo: hotelcopenhagen.dk"
-},
 "Copenhagen|Central Hotel og Café": {
 "src": "pool",
 "img": "pool/food/px939435.webp",
@@ -20175,21 +19105,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Copenhagen|Copenhagen Float": {
-"src": "venue",
-"img": "copenhagen/copenhagen-float-ea8bb0.webp",
-"ic": "Photo: hotelcopenhagen.dk"
-},
-"Copenhagen|Copenhagen Street Food *": {
-"src": "venue",
-"img": "copenhagen/copenhagen-street-food-e3b6be.webp",
-"ic": "Photo: thesunstreet.com"
-},
-"Copenhagen|Corsa Pizza": {
-"src": "venue",
-"img": "copenhagen/corsa-pizza-8521fd.webp",
-"ic": "Photo: cofoco.dk"
-},
 "Copenhagen|Cosy Bar": {
 "src": "pool",
 "img": "pool/nightlife/px5501254.webp",
@@ -20214,11 +19129,6 @@
 "img": "copenhagen/dahl-and-dahl-3dd69b.webp",
 "ic": "Photo: Vyacheslav Evdokimov, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Copenhagen|Delphine": {
-"src": "venue",
-"img": "copenhagen/delphine-5f358f.webp",
-"ic": "Photo: cofoco.dk"
 },
 "Copenhagen|Democratic Coffee": {
 "src": "venue",
@@ -20264,11 +19174,6 @@
 "ic": "Photo: OurWhiskyFoundation on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Copenhagen|døp": {
-"src": "venue",
-"img": "copenhagen/d-p-01a4f7.webp",
-"ic": "Photo: alleroedprivatskole.dk"
 },
 "Copenhagen|Eiffel Bar": {
 "src": "pool",
@@ -20358,11 +19263,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Copenhagen|Gaarden & Gaden": {
-"src": "venue",
-"img": "copenhagen/gaarden-and-gaden-a17f89.webp",
-"ic": "Photo: gaaga.dk"
-},
 "Copenhagen|Gilt Cocktail Bar": {
 "src": "pool",
 "img": "pool/nightlife/px498420.webp",
@@ -20395,11 +19295,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Copenhagen|Hanzō": {
-"src": "venue",
-"img": "copenhagen/hanzo-a3d942.webp",
-"ic": "Photo: madklubben.dk"
-},
 "Copenhagen|Harrys Place": {
 "src": "pool",
 "img": "pool/food/px1807532.webp",
@@ -20413,11 +19308,6 @@
 "ic": "Photo: Tama66 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Copenhagen|HENRIK VIBSKOV BOUTIQUE COPENHAGEN": {
-"src": "venue",
-"img": "copenhagen/henrik-vibskov-boutique-copenhagen-9df5d7.webp",
-"ic": "Photo: hotelcopenhagen.dk"
 },
 "Copenhagen|Herrernes Magasin by David K": {
 "src": "pool",
@@ -20532,11 +19422,6 @@
 "img": "copenhagen/juno-the-bakery-8b9c29.webp",
 "ic": "Photo: junothebakery.com"
 },
-"Copenhagen|Kaffeslabberasen": {
-"src": "venue",
-"img": "copenhagen/kaffeslabberasen-f81110.webp",
-"ic": "Photo: da-dk.facebook.com"
-},
 "Copenhagen|Kaktus København": {
 "src": "pool",
 "img": "pool/places-to-see/px4011921.webp",
@@ -20631,11 +19516,6 @@
 "src": "venue",
 "img": "copenhagen/leckerbaer-d98244.webp",
 "ic": "Photo: leckerbaer.dk"
-},
-"Copenhagen|Les Trois Cochons": {
-"src": "venue",
-"img": "copenhagen/les-trois-cochons-f988e7.webp",
-"ic": "Photo: cofoco.dk"
 },
 "Copenhagen|Lidkoeb": {
 "src": "pool",
@@ -20877,11 +19757,6 @@
 "img": "copenhagen/pal-bar-a5b2c2.webp",
 "ic": "Photo: palaeet.dk"
 },
-"Copenhagen|Papirøen": {
-"src": "venue",
-"img": "copenhagen/papir-en-4384a2.webp",
-"ic": "Photo: wogk.dk"
-},
 "Copenhagen|Park Bio": {
 "src": "pool",
 "img": "pool/places-to-see/px3864462.webp",
@@ -20925,11 +19800,6 @@
 "img": "copenhagen/pony-7ef1f4.webp",
 "ic": "Photo: DMahendra, CC BY 2.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Copenhagen|Poulette": {
-"src": "venue",
-"img": "copenhagen/poulette-85d2ef.webp",
-"ic": "Photo: etteetteette.dk"
 },
 "Copenhagen|Project 4 / Wardrobe 19": {
 "src": "pool",
@@ -21108,11 +19978,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Copenhagen|Royal Copenhagen Flagship Store": {
-"src": "venue",
-"img": "copenhagen/royal-copenhagen-flagship-store-2e7923.webp",
-"ic": "Photo: leica-camera.com"
-},
 "Copenhagen|Ruben And Bobby": {
 "src": "pool",
 "img": "pool/places-to-see/px4970689.webp",
@@ -21140,11 +20005,6 @@
 "ic": "Photo: nemoelguedes on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Copenhagen|Salotto42 Copenhagen": {
-"src": "venue",
-"img": "copenhagen/salotto42-copenhagen-cf17a6.webp",
-"ic": "Photo: hotelcopenhagen.dk"
 },
 "Copenhagen|Sanchez": {
 "src": "venue",
@@ -21367,11 +20227,6 @@
 "src": "venue",
 "img": "copenhagen/tommi-s-burger-joint-ae2047.webp",
 "ic": "Photo: burgerjoint.dk"
-},
-"Copenhagen|Tony's": {
-"src": "venue",
-"img": "copenhagen/tony-s-081b9c.webp",
-"ic": "Photo: madklubben.dk"
 },
 "Copenhagen|Torvehallerne *": {
 "src": "venue",
@@ -21733,22 +20588,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Dublin|The Little Museum of Dublin": {
-"src": "venue",
-"img": "dublin/the-little-museum-of-dublin-cf839d.webp",
-"ic": "Photo: littlemuseum.ie"
-},
 "Dublin|The Long Hall": {
 "src": "pool",
 "img": "pool/nightlife/px8950560.webp",
 "ic": "Photo: Michelle-Maria on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Dublin|The Market Bar": {
-"src": "venue",
-"img": "dublin/the-market-bar-c31a1f.webp",
-"ic": "Photo: marketbar.ie"
 },
 "Dublin|The Merrion Hotel": {
 "src": "wikimedia",
@@ -21862,11 +20707,6 @@
 "img": "berlin/brandenburg-gate-eeeaa7.webp",
 "ic": "Photo: Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, via Wikimedia Commons"
 },
-"Berlin|Café Cinema": {
-"src": "venue",
-"img": "berlin/cafe-cinema-aa8627.webp",
-"ic": "Photo: yorck.de"
-},
 "Berlin|Café Mugrabi": {
 "src": "pool",
 "img": "pool/food/px939435.webp",
@@ -21940,11 +20780,6 @@
 "ic": "Photo: LAWJR on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Berlin|DB Lounge Premium": {
-"src": "venue",
-"img": "berlin/db-lounge-premium-89d933.webp",
-"ic": "Photo: bahn.de"
 },
 "Berlin|Die letzte Wiese": {
 "src": "pool",
@@ -22059,11 +20894,6 @@
 "img": "berlin/kreiskulturhaus-peter-edel-116065.webp",
 "ic": "Photo: peteredel.de"
 },
-"Berlin|Krematorium Wedding": {
-"src": "venue",
-"img": "berlin/krematorium-wedding-01c61c.webp",
-"ic": "Photo: bvg.de"
-},
 "Berlin|Lode & Stijn": {
 "src": "pool",
 "img": "pool/food/px2412779.webp",
@@ -22112,11 +20942,6 @@
 "src": "venue",
 "img": "berlin/monkey-bar-e213a8.webp",
 "ic": "Photo: monkeybarberlin.de"
-},
-"Berlin|Moritzplatz": {
-"src": "venue",
-"img": "berlin/moritzplatz-890d81.webp",
-"ic": "Photo: bvg.de"
 },
 "Berlin|MOXY Berlin Humboldthain Park": {
 "src": "pool",
@@ -22223,11 +21048,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Berlin|S Oranienburger Straße": {
-"src": "venue",
-"img": "berlin/s-oranienburger-stra-e-3528fe.webp",
-"ic": "Photo: bvg.de"
-},
 "Berlin|Schwarzwaldstuben": {
 "src": "pool",
 "img": "pool/food/px1155130.webp",
@@ -22260,11 +21080,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Berlin|Tempelhofer Feld": {
-"src": "venue",
-"img": "berlin/tempelhofer-feld-dd06cd.webp",
-"ic": "Photo: gruen-berlin.de"
-},
 "Berlin|TheCoven Bar": {
 "src": "pool",
 "img": "pool/nightlife/px427953.webp",
@@ -22284,11 +21099,6 @@
 "img": "berlin/tiergarten-87522f.webp",
 "ic": "Photo: A.Savin, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Berlin|Tigertörtchen": {
-"src": "venue",
-"img": "berlin/tigertortchen-5272b9.webp",
-"ic": "Photo: tigertoertchen.de"
 },
 "Berlin|Tim Raue": {
 "src": "wikimedia",
@@ -22602,11 +21412,6 @@
 "ic": "Photo: Hilton Teper, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Cape Town|Mzansi Restaurant": {
-"src": "venue",
-"img": "cape-town/mzansi-restaurant-a9d480.webp",
-"ic": "Photo: mhwherbal.co.za"
-},
 "Cape Town|Norval Foundation": {
 "src": "venue",
 "img": "cape-town/norval-foundation-878b05.webp",
@@ -22753,11 +21558,6 @@
 "ic": "Photo: Tama66 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Cape Town|The Nines": {
-"src": "venue",
-"img": "cape-town/the-nines-d72ced.webp",
-"ic": "Photo: kovecollection.co.za"
 },
 "Cape Town|Tuk Tuk Microbrewery": {
 "src": "pool",
@@ -23295,11 +22095,6 @@
 "img": "madrid/plaza-de-oriente-ac9d1b.webp",
 "ic": "Photo: Sammy pompon, CC0, via Wikimedia Commons"
 },
-"Madrid|Plaza General Rafael Del Riego - Plaza de la Cebada": {
-"src": "venue",
-"img": "madrid/plaza-general-rafael-del-riego-plaza-de-la-cebada-65c9b4.webp",
-"ic": "Photo: lacasadecampo.es"
-},
 "Madrid|Plaza Mayor": {
 "src": "wikimedia",
 "img": "madrid/plaza-mayor-fada21.webp",
@@ -23331,11 +22126,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Madrid|Restaurante Bel Mondo": {
-"src": "venue",
-"img": "madrid/restaurante-bel-mondo-5f969e.webp",
-"ic": "Photo: bigmammagroup.com"
-},
 "Madrid|Restaurante El Picaporte": {
 "src": "pool",
 "img": "pool/food/px939434.webp",
@@ -23349,11 +22139,6 @@
 "ic": "Photo: Hansuan_Fabregas on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Madrid|Retiro Park & Green Space - Parque del Retiro": {
-"src": "venue",
-"img": "madrid/retiro-park-and-green-space-parque-del-retiro-89c302.webp",
-"ic": "Photo: arbolessingularesdelacomunidad.jimdofree.com"
 },
 "Madrid|Royal Palace of Madrid": {
 "src": "wikimedia",
@@ -23514,11 +22299,6 @@
 "img": "toronto/hto-park-554204.webp",
 "ic": "Photo: Raysonho @ Open Grid Scheduler / Scalable Grid Engine, CC0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Toronto|Kensington Market": {
-"src": "venue",
-"img": "toronto/kensington-market-144fb5.webp",
-"ic": "Photo: theburgernator.com"
 },
 "Toronto|Meridian Hall": {
 "src": "wikimedia",
@@ -24207,11 +22987,6 @@
 "img": "lisbon/national-tile-museum-b46a2e.webp",
 "ic": "Photo: Vitor Oliveira from Torres Vedras, PORTUGAL, CC BY-SA 2.0, via Wikimedia Commons"
 },
-"Lisbon|Oliveira Martins Statue": {
-"src": "venue",
-"img": "lisbon/oliveira-martins-statue-64a828.webp",
-"ic": "Photo: carrismetropolitana.pt"
-},
 "Lisbon|Origami Factory": {
 "src": "pool",
 "img": "pool/places-to-see/px6878021.webp",
@@ -24414,11 +23189,6 @@
 "ic": "Photo: Grand Canyon National Park, Public domain, via Wikimedia Commons",
 "wiki_checked": true
 },
-"Grand Canyon|El Tovar Hotel": {
-"src": "venue",
-"img": "grand-canyon/el-tovar-hotel-87cf17.webp",
-"ic": "Photo: grandcanyonlodges.com"
-},
 "Grand Canyon|Havasupai Falls": {
 "src": "wikimedia",
 "img": "grand-canyon/havasupai-falls-1ef750.webp",
@@ -24431,16 +23201,6 @@
 "ic": "Photo: wobbuffet13 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Grand Canyon|Phantom Ranch": {
-"src": "venue",
-"img": "grand-canyon/phantom-ranch-6c9543.webp",
-"ic": "Photo: grandcanyonlodges.com"
-},
-"Grand Canyon|South Rim Viewpoints": {
-"src": "venue",
-"img": "grand-canyon/south-rim-viewpoints-498048.webp",
-"ic": "Photo: nps.gov"
 },
 "Grand Canyon|Under Canvas Grand Canyon": {
 "src": "pool",
@@ -24729,11 +23489,6 @@
 "ic": "Photo: dimitrisvetsikas1969 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Tbilisi|Chveni": {
-"src": "venue",
-"img": "tbilisi/chveni-799f5e.webp",
-"ic": "Photo: rezto.ge"
 },
 "Tbilisi|Coffee Lars": {
 "src": "pool",
@@ -25190,11 +23945,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Tbilisi|Sakhli #11": {
-"src": "venue",
-"img": "tbilisi/sakhli-11-d6b4ff.webp",
-"ic": "Photo: facebook.com"
-},
 "Tbilisi|Salobie Bia": {
 "src": "pool",
 "img": "pool/food/px1807532.webp",
@@ -25257,11 +24007,6 @@
 "ic": "Photo: jonathanvalencia5 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Tbilisi|St. George Cathedral of Tbilisi": {
-"src": "venue",
-"img": "tbilisi/st-george-cathedral-of-tbilisi-e8142f.webp",
-"ic": "Photo: georgiantravelguide.com"
 },
 "Tbilisi|STAPILO": {
 "src": "pool",
@@ -25351,11 +24096,6 @@
 "ic": "Photo: KernJulian on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Tbilisi|Wine Point Tbilisi": {
-"src": "venue",
-"img": "tbilisi/wine-point-tbilisi-27323f.webp",
-"ic": "Photo: t.me"
 },
 "Tbilisi|Wine Tower Tbilisi": {
 "src": "pool",
@@ -25634,11 +24374,6 @@
 "ic": "Photo: tianya1223 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Rhodes|Palace of the Grand Master of the Knights of Rhodes": {
-"src": "venue",
-"img": "rhodes/palace-of-the-grand-master-of-the-knights-of-rhodes-2f495c.webp",
-"ic": "Photo: electrahotels.gr"
 },
 "Rhodes|Prestige Yacht Rhodes": {
 "src": "wikimedia",
@@ -25975,11 +24710,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"New York City|Chelsea Waterside Park": {
-"src": "venue",
-"img": "new-york-city/chelsea-waterside-park-9a7bd0.webp",
-"ic": "Photo: hudsonriverpark.org"
-},
 "New York City|Cherry Lane Theatre": {
 "src": "venue",
 "img": "new-york-city/cherry-lane-theatre-9d7962.webp",
@@ -25997,11 +24727,6 @@
 "img": "new-york-city/columbus-circle-04710c.webp",
 "ic": "Photo: TarHeel4793, CC BY-SA 4.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"New York City|Conservatory Water": {
-"src": "venue",
-"img": "new-york-city/conservatory-water-c1a4d8.webp",
-"ic": "Photo: centralparknyc.org"
 },
 "New York City|Cooper Triangle": {
 "src": "pool",
@@ -26021,11 +24746,6 @@
 "ic": "Photo: Sunriseforever on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"New York City|Don Pepi Pizza": {
-"src": "venue",
-"img": "new-york-city/don-pepi-pizza-3552db.webp",
-"ic": "Photo: andpizza.com"
 },
 "New York City|Doughnut Plant": {
 "src": "pool",
@@ -26196,11 +24916,6 @@
 "ic": "Photo: Armadillopteryx, CC0, via Wikimedia Commons",
 "wiki_checked": true
 },
-"New York City|Institute of Culinary Education": {
-"src": "venue",
-"img": "new-york-city/institute-of-culinary-education-3d5eb1.webp",
-"ic": "Photo: iie.org"
-},
 "New York City|Isle of Cats": {
 "src": "pool",
 "img": "pool/places-to-see/px3864462.webp",
@@ -26234,22 +24949,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"New York City|Julius'": {
-"src": "venue",
-"img": "new-york-city/julius-109f05.webp",
-"ic": "Photo: timeout.com"
-},
 "New York City|Kaoru": {
 "src": "pool",
 "img": "pool/nightlife/px6878006.webp",
 "ic": "Photo: tianya1223 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"New York City|Kung Fu Tea": {
-"src": "venue",
-"img": "new-york-city/kung-fu-tea-7645cd.webp",
-"ic": "Photo: fortleeboba.com"
 },
 "New York City|La Trattoria Pizza": {
 "src": "pool",
@@ -26299,11 +25004,6 @@
 "src": "venue",
 "img": "new-york-city/manjul-coffee-and-clothing-2136e3.webp",
 "ic": "Photo: manjul.co"
-},
-"New York City|Mansion Restaurant": {
-"src": "venue",
-"img": "new-york-city/mansion-restaurant-266f77.webp",
-"ic": "Photo: marymountnyc.org"
 },
 "New York City|MEET on Chrystie": {
 "src": "pool",
@@ -26562,11 +25262,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"New York City|The DL": {
-"src": "venue",
-"img": "new-york-city/the-dl-9364d1.webp",
-"ic": "Photo: thedl-nyc.com"
-},
 "New York City|The Four Horsemen": {
 "src": "wikimedia",
 "img": "new-york-city/the-four-horsemen-1943f1.webp",
@@ -26636,22 +25331,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"New York City|Under the Brooklyn Bridge": {
-"src": "venue",
-"img": "new-york-city/under-the-brooklyn-bridge-c37b7e.webp",
-"ic": "Photo: unlimitedbiking.com"
-},
 "New York City|Urban Outfitters": {
 "src": "pool",
 "img": "pool/places-to-see/px4970689.webp",
 "ic": "Photo: jackmac34 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"New York City|Vessel": {
-"src": "venue",
-"img": "new-york-city/vessel-fa2535.webp",
-"ic": "Photo: hudsonyardsnewyork.com"
 },
 "New York City|Wollman Rink": {
 "src": "venue",
@@ -26832,11 +25517,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Gran Canaria|Viewpoint Puerto Rico": {
-"src": "venue",
-"img": "gran-canaria/viewpoint-puerto-rico-30ac42.webp",
-"ic": "Photo: prdiving.com"
-},
 "London|40 Maltby Street": {
 "src": "pool",
 "img": "pool/nightlife/px2600879.webp",
@@ -26887,11 +25567,6 @@
 "src": "wikimedia",
 "img": "london/beigel-bake-0cbdb3.webp",
 "ic": "Photo: Alan Stanton, CC BY-SA 2.0, via Wikimedia Commons"
-},
-"London|Berenjak Soho": {
-"src": "venue",
-"img": "london/berenjak-soho-6158aa.webp",
-"ic": "Photo: firmdalehotels.com"
 },
 "London|Berners Tavern": {
 "src": "pool",
@@ -27176,11 +25851,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"London|Jurassic Afternoon Tea at Apero": {
-"src": "venue",
-"img": "london/jurassic-afternoon-tea-at-apero-255195.webp",
-"ic": "Photo: montaguehotel.com"
-},
 "London|Kensington Gardens": {
 "src": "wikimedia",
 "img": "london/kensington-gardens-989775.webp",
@@ -27302,11 +25972,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"London|Piccadilly Circus": {
-"src": "venue",
-"img": "london/piccadilly-circus-5b0b8d.webp",
-"ic": "Photo: zedwellhotels.com"
-},
 "London|Portobello Road Market": {
 "src": "wikimedia",
 "img": "london/portobello-road-market-1f957f.webp",
@@ -27385,11 +26050,6 @@
 "img": "london/shakespeare-s-globe-072efa.webp",
 "ic": "Photo: shakespearesglobe.com"
 },
-"London|She Soho": {
-"src": "venue",
-"img": "london/she-soho-19c54d.webp",
-"ic": "Photo: ku-bar.co.uk"
-},
 "London|Shoreditch House": {
 "src": "wikimedia",
 "img": "london/shoreditch-house-4fdfda.webp",
@@ -27409,11 +26069,6 @@
 "ic": "Photo: garten-gg on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"London|Soho House (Roof Deck)": {
-"src": "venue",
-"img": "london/soho-house-roof-deck-75fff5.webp",
-"ic": "Photo: firmdalehotels.com"
 },
 "London|Sticks'n'Sushi": {
 "src": "pool",
@@ -27458,11 +26113,6 @@
 "ic": "Photo: Elektro-Plan on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"London|the Design Museum": {
-"src": "venue",
-"img": "london/the-design-museum-874397.webp",
-"ic": "Photo: iwm.org.uk"
 },
 "London|The Dreamery": {
 "src": "pool",
@@ -27523,16 +26173,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"London|The Rose & Crown": {
-"src": "venue",
-"img": "london/the-rose-and-crown-e19481.webp",
-"ic": "Photo: thecricketerskew.com"
-},
-"London|The Yard Bar Soho": {
-"src": "venue",
-"img": "london/the-yard-bar-soho-ca656a.webp",
-"ic": "Photo: firmdalehotels.com"
-},
 "London|Tower Bridge": {
 "src": "wikimedia",
 "img": "london/tower-bridge-c7b559.webp",
@@ -27556,16 +26196,6 @@
 "ic": "Photo: tianya1223 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"London|Victoria and Albert Museum": {
-"src": "venue",
-"img": "london/victoria-and-albert-museum-da9b36.webp",
-"ic": "Photo: vam.ac.uk"
-},
-"London|Viktor Wynd Museum of Curiosities": {
-"src": "venue",
-"img": "london/viktor-wynd-museum-of-curiosities-f1da27.webp",
-"ic": "Photo: iwm.org.uk"
 },
 "London|Westerns Laundry": {
 "src": "pool",
@@ -28011,11 +26641,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Pensacola|Fort Pickens": {
-"src": "venue",
-"img": "pensacola/fort-pickens-2954f2.webp",
-"ic": "Photo: nps.gov"
-},
 "Pensacola|Global Grill": {
 "src": "pool",
 "img": "pool/food/px329522.webp",
@@ -28133,11 +26758,6 @@
 "ic": "Photo: KernJulian on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Pensacola|Shaggy's Pensacola Beach": {
-"src": "venue",
-"img": "pensacola/shaggy-s-pensacola-beach-020d7f.webp",
-"ic": "Photo: ufospensacolabeach.com"
 },
 "Pensacola|The Drowsy Poet Coffee": {
 "src": "pool",
@@ -28337,11 +26957,6 @@
 "img": "paris/combat-b51ede.webp",
 "ic": "Photo: Coyau, CC BY-SA 3.0, via Wikimedia Commons"
 },
-"Paris|Danico": {
-"src": "venue",
-"img": "paris/danico-39ead2.webp",
-"ic": "Photo: daroco.com"
-},
 "Paris|Datil": {
 "src": "wikimedia",
 "img": "paris/datil-aa4c1f.webp",
@@ -28400,11 +27015,6 @@
 "src": "venue",
 "img": "paris/granite-681bc2.webp",
 "ic": "Photo: granite.paris"
-},
-"Paris|Hammam Les Cent Ciels Paris": {
-"src": "venue",
-"img": "paris/hammam-les-cent-ciels-paris-8a1b43.webp",
-"ic": "Photo: lesberthom.com"
 },
 "Paris|Hank": {
 "src": "wikimedia",
@@ -28482,11 +27092,6 @@
 "img": "paris/laperouse-314d1a.webp",
 "ic": "Photo: Geneviève Brossard de Beaulieu, Public domain, via Wikimedia Commons"
 },
-"Paris|Le Baratin": {
-"src": "venue",
-"img": "paris/le-baratin-d255c2.webp",
-"ic": "Photo: wiicmenu-qrcode.com"
-},
 "Paris|Le Bon Marché": {
 "src": "wikimedia",
 "img": "paris/le-bon-marche-553436.webp",
@@ -28512,21 +27117,6 @@
 "img": "paris/le-grand-vefour-a55ab7.webp",
 "ic": "Photo: legrandvefour.com"
 },
-"Paris|Le Jules Verne": {
-"src": "venue",
-"img": "paris/le-jules-verne-4ac7ee.webp",
-"ic": "Photo: restaurants-toureiffel.com"
-},
-"Paris|Le Marais": {
-"src": "venue",
-"img": "paris/le-marais-ed9fff.webp",
-"ic": "Photo: breakfast-in-america.com"
-},
-"Paris|Le marché couvert Beauvau": {
-"src": "venue",
-"img": "paris/le-marche-couvert-beauvau-c3947c.webp",
-"ic": "Photo: paris.fr"
-},
 "Paris|Le Mary Celeste": {
 "src": "pool",
 "img": "pool/nightlife/px601303.webp",
@@ -28540,11 +27130,6 @@
 "ic": "Photo: stokpic on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Paris|Le Relais du Louvre": {
-"src": "venue",
-"img": "paris/le-relais-du-louvre-7d2c70.webp",
-"ic": "Photo: vieuxparis.com"
 },
 "Paris|Le Rouge": {
 "src": "wikimedia",
@@ -28602,11 +27187,6 @@
 "img": "paris/les-pavillons-de-bercy-musee-des-arts-forains-a42300.webp",
 "ic": "Photo: Plindenbaum, CC BY-SA 3.0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Paris|Little Red Door": {
-"src": "venue",
-"img": "paris/little-red-door-a13e8a.webp",
-"ic": "Photo: lrdparis.com"
 },
 "Paris|Loulou": {
 "src": "venue",
@@ -29196,11 +27776,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Athens|Kallidromiou Farmers' Market": {
-"src": "venue",
-"img": "athens/kallidromiou-farmers-market-2a0c27.webp",
-"ic": "Photo: agnomarket-meat.gr"
-},
 "Athens|Karamanlidika tou Fani": {
 "src": "pool",
 "img": "pool/food/px1140824.webp",
@@ -29282,11 +27857,6 @@
 "ic": "Photo: Eagle_ on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Athens|Moorings": {
-"src": "venue",
-"img": "athens/moorings-ba82b7.webp",
-"ic": "Photo: deiblue.gr"
 },
 "Athens|National Archaeological Museum": {
 "src": "wikimedia",
@@ -30083,16 +28653,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Sydney|Cho Cho San": {
-"src": "venue",
-"img": "sydney/cho-cho-san-856f28.webp",
-"ic": "Photo: orkhestra.com.au"
-},
-"Sydney|Continental Deli Bar Bistro": {
-"src": "venue",
-"img": "sydney/continental-deli-bar-bistro-42f3a4.webp",
-"ic": "Photo: paisanoanddaughters.com.au"
-},
 "Sydney|David Jones": {
 "src": "pool",
 "img": "pool/places-to-see/px7971714.webp",
@@ -30569,11 +29129,6 @@
 "ic": "Photo: sharonang on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Melbourne|National Gallery of Victoria": {
-"src": "venue",
-"img": "melbourne/national-gallery-of-victoria-baf9be.webp",
-"ic": "Photo: ngv.vic.gov.au"
 },
 "Melbourne|Pellegrini's Espresso Bar": {
 "src": "wikimedia",
@@ -31108,11 +29663,6 @@
 "img": "cologne/carlswerk-victoria-c6d1ac.webp",
 "ic": "Photo: carlswerk-victoria.com"
 },
-"Cologne|Club Volta": {
-"src": "venue",
-"img": "cologne/club-volta-aecd89.webp",
-"ic": "Photo: carlswerk-victoria.com"
-},
 "Cologne|Früh am Dom": {
 "src": "pool",
 "img": "pool/nightlife/px6878013.webp",
@@ -31126,11 +29676,6 @@
 "ic": "Photo: ducken99 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Cologne|Grissini Restaurant & Terrasse": {
-"src": "venue",
-"img": "cologne/grissini-restaurant-and-terrasse-370291.webp",
-"ic": "Photo: hyattrestaurants.com"
 },
 "Cologne|Haus Töller": {
 "src": "venue",
@@ -31215,11 +29760,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Cologne|Sticky Fingers Restaurant & Terrasse": {
-"src": "venue",
-"img": "cologne/sticky-fingers-restaurant-and-terrasse-4a96c5.webp",
-"ic": "Photo: hyattrestaurants.com"
-},
 "Cologne|Tacos Los Carnales": {
 "src": "pool",
 "img": "pool/food/px2292901.webp",
@@ -31233,11 +29773,6 @@
 "ic": "Photo: JESHOOTS-com on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Cologne|Weinstube Bacchus": {
-"src": "venue",
-"img": "cologne/weinstube-bacchus-1afc5b.webp",
-"ic": "Photo: hotel-zum-schwan.com"
 },
 "Comporta|Adega da Herdade da Comporta": {
 "src": "pool",
@@ -31325,16 +29860,6 @@
 "ic": "Photo: bottlein on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Tokyo|7-Eleven Tokyo": {
-"src": "venue",
-"img": "tokyo/7-eleven-tokyo-5b4251.webp",
-"ic": "Photo: hellocycling.jp"
-},
-"Tokyo|Age.3 Ginza": {
-"src": "venue",
-"img": "tokyo/age-3-ginza-b67d32.webp",
-"ic": "Photo: hellocycling.jp"
 },
 "Tokyo|Akihabara Electric Town": {
 "src": "wikimedia",
@@ -31438,16 +29963,6 @@
 "img": "tokyo/grand-slam-d70806.webp",
 "ic": "Photo: 福原邦展, CC BY 3.0, via Wikimedia Commons"
 },
-"Tokyo|Grandfather's": {
-"src": "venue",
-"img": "tokyo/grandfather-s-654823.webp",
-"ic": "Photo: hellocycling.jp"
-},
-"Tokyo|Grandfather's bar": {
-"src": "venue",
-"img": "tokyo/grandfather-s-bar-f428af.webp",
-"ic": "Photo: hellocycling.jp"
-},
 "Tokyo|Gōtoku-ji": {
 "src": "wikimedia",
 "img": "tokyo/gotoku-ji-8cda7b.webp",
@@ -31483,11 +29998,6 @@
 "src": "venue",
 "img": "tokyo/inc-cocktails-1b88a6.webp",
 "ic": "Photo: bar-inc.co.jp"
-},
-"Tokyo|Isetan Shinjuku": {
-"src": "venue",
-"img": "tokyo/isetan-shinjuku-d95530.webp",
-"ic": "Photo: itti-tokyo.jp"
 },
 "Tokyo|JB's TOKYO": {
 "src": "pool",
@@ -31635,11 +30145,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Tokyo|SANDO LAB TOKYO Akihabara": {
-"src": "venue",
-"img": "tokyo/sando-lab-tokyo-akihabara-03c8ea.webp",
-"ic": "Photo: sankeisandwich.co.jp"
-},
 "Tokyo|Seirinkan": {
 "src": "pool",
 "img": "pool/food/px2412779.webp",
@@ -31711,11 +30216,6 @@
 "ic": "Photo: jonathanvalencia5 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Tokyo|The SG Club": {
-"src": "venue",
-"img": "tokyo/the-sg-club-ba63a1.webp",
-"ic": "Photo: kaikatsu.jp"
 },
 "Tokyo|Tokyo National Museum": {
 "src": "wikimedia",
@@ -31799,11 +30299,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Tokyo|X Coffee Ginza": {
-"src": "venue",
-"img": "tokyo/x-coffee-ginza-49c203.webp",
-"ic": "Photo: sg-hldgs.co.jp"
-},
 "Tokyo|YAKITORI Torikizoku": {
 "src": "wikimedia",
 "img": "tokyo/yakitori-torikizoku-54efab.webp",
@@ -31835,11 +30330,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Kyoto|551 HORAI Takashimaya Kyoto": {
-"src": "venue",
-"img": "kyoto/551-horai-takashimaya-kyoto-6503b1.webp",
-"ic": "Photo: kyoto.aeonmall.jp"
-},
 "Kyoto|Amanohashidate Viewland": {
 "src": "pool",
 "img": "pool/places-to-see/px6402074.webp",
@@ -31864,11 +30354,6 @@
 "img": "kyoto/fushimi-inari-taisha-50bb16.webp",
 "ic": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons"
 },
-"Kyoto|Gion Unagi Kawato": {
-"src": "venue",
-"img": "kyoto/gion-unagi-kawato-3cb7e4.webp",
-"ic": "Photo: yondaimekikukawa.com"
-},
 "Kyoto|Ichigaku – Chicken Tonkotsu Ramen": {
 "src": "pool",
 "img": "pool/food/px2210461.webp",
@@ -31883,11 +30368,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Kyoto|Katsukura Tonkatsu Sanjo Maison": {
-"src": "venue",
-"img": "kyoto/katsukura-tonkatsu-sanjo-maison-d213cd.webp",
-"ic": "Photo: hellocycling.jp"
-},
 "Kyoto|Kinkaku-ji": {
 "src": "wikimedia",
 "img": "kyoto/kinkaku-ji-930d4d.webp",
@@ -31899,11 +30379,6 @@
 "ic": "Photo: eak_kkk on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Kyoto|Kyoto Mo:Mo Pasal": {
-"src": "venue",
-"img": "kyoto/kyoto-mo-mo-pasal-551a68.webp",
-"ic": "Photo: kyoto.aeonmall.jp"
 },
 "Kyoto|Masuya": {
 "src": "pool",
@@ -31930,16 +30405,6 @@
 "ic": "Photo: edmondlafoto on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Kyoto|Ramen Mugyu Vol. 2 Karasuma": {
-"src": "venue",
-"img": "kyoto/ramen-mugyu-vol-2-karasuma-fdf28c.webp",
-"ic": "Photo: hello-storage.com"
-},
-"Kyoto|SAMURAI NINJA MUSEUM Kyoto": {
-"src": "venue",
-"img": "kyoto/samurai-ninja-museum-kyoto-e7dd88.webp",
-"ic": "Photo: kyoto.aeonmall.jp"
 },
 "Kyoto|Samurai Restaurant Omakase": {
 "src": "venue",
@@ -31992,11 +30457,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Osaka|EAGLE OSAKA": {
-"src": "venue",
-"img": "osaka/eagle-osaka-d46d98.webp",
-"ic": "Photo: dolce.co.jp"
-},
 "Osaka|GOOD morning RECORD BAR": {
 "src": "pool",
 "img": "pool/nightlife/px3047514.webp",
@@ -32044,22 +30504,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Osaka|Osaka Fukushima Wagyu Onishi": {
-"src": "venue",
-"img": "osaka/osaka-fukushima-wagyu-onishi-b61d1a.webp",
-"ic": "Photo: dolce.co.jp"
-},
 "Osaka|RICOLO": {
 "src": "pool",
 "img": "pool/food/px712665.webp",
 "ic": "Photo: Wow_Pho on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Osaka|Ten'no-den Restaurant": {
-"src": "venue",
-"img": "osaka/ten-no-den-restaurant-87a3ae.webp",
-"ic": "Photo: barnono.jimdofree.com"
 },
 "Osaka|The Bridge Hotel Shinsaibashi": {
 "src": "pool",
@@ -33692,11 +32142,6 @@
 "img": "corfu/domes-miramare-9b0fb3.webp",
 "ic": "Photo: domesresorts.com"
 },
-"Corfu|Glyfada Beach": {
-"src": "venue",
-"img": "corfu/glyfada-beach-b23f7d.webp",
-"ic": "Photo: facebook.com"
-},
 "Corfu|La Cucina": {
 "src": "pool",
 "img": "pool/food/px3545650.webp",
@@ -34489,11 +32934,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Valencia|Plaça de l'Ajuntament": {
-"src": "venue",
-"img": "valencia/placa-de-l-ajuntament-007947.webp",
-"ic": "Photo: refugivalencia.webs.upv.es"
-},
 "Valencia|Plaça Sant Vicent Ferrer": {
 "src": "pool",
 "img": "pool/places-to-see/px7574031.webp",
@@ -34700,11 +33140,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Los Angeles|Fountain Theatre": {
-"src": "venue",
-"img": "los-angeles/fountain-theatre-854e58.webp",
-"ic": "Photo: eccoliving.co"
-},
 "Los Angeles|Gate 8 - Warner Bros. Studio": {
 "src": "wikimedia",
 "img": "los-angeles/gate-8-warner-bros-studio-9b9763.webp",
@@ -34768,20 +33203,10 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Los Angeles|LA Times Building Rooftop": {
-"src": "venue",
-"img": "los-angeles/la-times-building-rooftop-99d0d7.webp",
-"ic": "Photo: standardhotels.com"
-},
 "Los Angeles|Langer's Delicatessen": {
 "src": "wikimedia",
 "img": "los-angeles/langer-s-delicatessen-da3e97.webp",
 "ic": "Photo: Josh Lim (Sky Harbor), CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Los Angeles|Los Angeles Athletic Club": {
-"src": "venue",
-"img": "los-angeles/los-angeles-athletic-club-e91f18.webp",
-"ic": "Photo: laac.com"
 },
 "Los Angeles|Made In LA": {
 "src": "pool",
@@ -34925,11 +33350,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Los Angeles|Rodeo Drive": {
-"src": "venue",
-"img": "los-angeles/rodeo-drive-34ea51.webp",
-"ic": "Photo: luxehotels.com"
-},
 "Los Angeles|Runyon Canyon Park": {
 "src": "wikimedia",
 "img": "los-angeles/runyon-canyon-park-9826b2.webp",
@@ -34955,16 +33375,6 @@
 "img": "los-angeles/silver-lake-dog-park-8fe681.webp",
 "ic": "Photo: Junkyardsparkle, CC0, via Wikimedia Commons",
 "wiki_checked": true
-},
-"Los Angeles|Silver Lake Meadow": {
-"src": "venue",
-"img": "los-angeles/silver-lake-meadow-4f58d7.webp",
-"ic": "Photo: savekhaki.com"
-},
-"Los Angeles|Silver Lake Reservoir": {
-"src": "venue",
-"img": "los-angeles/silver-lake-reservoir-633724.webp",
-"ic": "Photo: savekhaki.com"
 },
 "Los Angeles|Skylight Books": {
 "src": "pool",
@@ -35050,11 +33460,6 @@
 "src": "venue",
 "img": "los-angeles/the-line-hotel-1e0f54.webp",
 "ic": "Photo: thelinehotel.com"
-},
-"Los Angeles|The NoMad Los Angeles": {
-"src": "venue",
-"img": "los-angeles/the-nomad-los-angeles-144e31.webp",
-"ic": "Photo: usps.com"
 },
 "Los Angeles|The Seabird Ocean Resort & Spa": {
 "src": "pool",
@@ -35246,11 +33651,6 @@
 "ic": "Photo: Bru-nO on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Marbella/Málaga|Marbella Club Hotel": {
-"src": "venue",
-"img": "marbella-malaga/marbella-club-hotel-bab307.webp",
-"ic": "Photo: higueronmarbellagolfresort.com"
 },
 "Marbella/Málaga|Marbella Old Town": {
 "src": "wikimedia",
@@ -36439,11 +34839,6 @@
 "img": "chicago/willis-tower-5f22f0.webp",
 "ic": "Photo: w_lemay, CC BY-SA 2.0, via Wikimedia Commons"
 },
-"Vancouver|Afternoon Tea At The Fairmont Hotel": {
-"src": "venue",
-"img": "vancouver/afternoon-tea-at-the-fairmont-hotel-21234d.webp",
-"ic": "Photo: zomi.menu"
-},
 "Vancouver|Ask for Luigi": {
 "src": "pool",
 "img": "pool/food/px4003652.webp",
@@ -36666,11 +35061,6 @@
 "ic": "Photo: AJS1 on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Vancouver|The Pint Public House": {
-"src": "venue",
-"img": "vancouver/the-pint-public-house-e35ca8.webp",
-"ic": "Photo: freehouse.co"
 },
 "Vancouver|UBC Museum of Anthropology": {
 "src": "wikimedia",
@@ -37220,11 +35610,6 @@
 "src": "wikimedia",
 "img": "doha/mandarin-oriental-doha-a052e0.webp",
 "ic": "Photo: Pentagram., Public domain, via Wikimedia Commons"
-},
-"Doha|Museum of Islamic Art": {
-"src": "venue",
-"img": "doha/museum-of-islamic-art-b43b47.webp",
-"ic": "Photo: mathaf.org.qa"
 },
 "Doha|National Museum of Qatar": {
 "src": "pool",
@@ -37834,11 +36219,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Medellin|Jardín Botánico de Medellín": {
-"src": "venue",
-"img": "medellin/jardin-botanico-de-medellin-5f9de1.webp",
-"ic": "Photo: medellin.gov.co"
-},
 "Medellin|Mondongo's": {
 "src": "pool",
 "img": "pool/food/px2823942.webp",
@@ -37924,11 +36304,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Madeira|Cocktail Bar Funchal": {
-"src": "venue",
-"img": "madeira/cocktail-bar-funchal-883d6b.webp",
-"ic": "Photo: portosantoline.pt"
-},
 "Madeira|Dolphin & Whale Watching": {
 "src": "wikimedia",
 "img": "madeira/dolphin-and-whale-watching-b02950.webp",
@@ -37940,11 +36315,6 @@
 "ic": "Photo: cegoh on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Madeira|Espetada & Bolo do Caco Experience": {
-"src": "venue",
-"img": "madeira/espetada-and-bolo-do-caco-experience-c36f9b.webp",
-"ic": "Photo: facebook.com"
 },
 "Madeira|Fanal Forest & Levada do Cedro": {
 "src": "pool",
@@ -37978,11 +36348,6 @@
 "ic": "Photo: Standpoint on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Madeira|Late Night Bar Funchal": {
-"src": "venue",
-"img": "madeira/late-night-bar-funchal-b8d76b.webp",
-"ic": "Photo: portosantoline.pt"
 },
 "Madeira|Late Night Gelato": {
 "src": "pool",
@@ -38099,11 +36464,6 @@
 "ic": "Photo: PublicDomainPictures on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Madeira|The Bakery": {
-"src": "venue",
-"img": "madeira/the-bakery-f45e6c.webp",
-"ic": "Photo: facebook.com"
 },
 "Madeira|Tomb of Emperor Karl I": {
 "src": "pool",
@@ -38862,11 +37222,6 @@
 "img": "budapest/st-stephen-s-basilica-fb4453.webp",
 "ic": "Photo: Marc Ryckaert (MJJR), CC BY 3.0, via Wikimedia Commons"
 },
-"Budapest|Szemlő-hegyi Cave": {
-"src": "venue",
-"img": "budapest/szemlo-hegyi-cave-7ecea6.webp",
-"ic": "Photo: dunaipoly.hu"
-},
 "Budapest|Szimpla Kert": {
 "src": "wikimedia",
 "img": "budapest/szimpla-kert-70757b.webp",
@@ -38908,11 +37263,6 @@
 "img": "budapest/why-not-cafe-and-bar-135bc8.webp",
 "ic": "Photo: whynotcafe.hu"
 },
-"Vienna|25hours Hotel Wien beim MuseumsQuartier": {
-"src": "venue",
-"img": "vienna/25hours-hotel-wien-beim-museumsquartier-40ff22.webp",
-"ic": "Photo: mqw.at"
-},
 "Vienna|8000 Towers Crescent Drive": {
 "src": "pool",
 "img": "pool/places-to-see/px3864462.webp",
@@ -38938,11 +37288,6 @@
 "src": "wikimedia",
 "img": "vienna/albertina-6ab21e.webp",
 "ic": "Photo: C.Stadler/Bwag, CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Vienna|Atmosphere Rooftop Bar": {
-"src": "venue",
-"img": "vienna/atmosphere-rooftop-bar-8fb964.webp",
-"ic": "Photo: ritzcarlton.com"
 },
 "Vienna|Augarten Porcelain Factory": {
 "src": "wikimedia",
@@ -38970,11 +37315,6 @@
 "src": "wikimedia",
 "img": "vienna/chocolate-museum-vienna-91ff38.webp",
 "ic": "Photo: Kasa Fue, CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Vienna|Dig Design Studio": {
-"src": "venue",
-"img": "vienna/dig-design-studio-0accb5.webp",
-"ic": "Photo: nookvienna.com"
 },
 "Vienna|Eden Bar": {
 "src": "wikimedia",
@@ -39033,11 +37373,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Vienna|Karmelitermarkt": {
-"src": "venue",
-"img": "vienna/karmelitermarkt-c829f7.webp",
-"ic": "Photo: wien.gv.at"
-},
 "Vienna|Kizuna Sushi & Ramen": {
 "src": "pool",
 "img": "pool/food/px5568608.webp",
@@ -39065,16 +37400,6 @@
 "ic": "Photo: sasint on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Vienna|Kunsthistorisches Museum": {
-"src": "venue",
-"img": "vienna/kunsthistorisches-museum-deb49d.webp",
-"ic": "Photo: khm.at"
-},
-"Vienna|L'Osteria Wien Bräunerstraße": {
-"src": "venue",
-"img": "vienna/l-osteria-wien-braunerstra-e-bd11e3.webp",
-"ic": "Photo: oebb.at"
 },
 "Vienna|Labstelle": {
 "src": "venue",
@@ -39125,11 +37450,6 @@
 "src": "wikimedia",
 "img": "vienna/naschmarkt-3ebf0d.webp",
 "ic": "Photo: C.Stadler/Bwag, CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Vienna|Peet's Coffee": {
-"src": "venue",
-"img": "vienna/peet-s-coffee-de7e3b.webp",
-"ic": "Photo: thecoffee.jp"
 },
 "Vienna|Pisco LATINBAR": {
 "src": "pool",
@@ -40656,11 +38976,6 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Catania|Piazza del Duomo": {
-"src": "venue",
-"img": "catania/piazza-del-duomo-7a5bd0.webp",
-"ic": "Photo: icscasellapedara.edu.it"
-},
 "Catania|Retronouveau": {
 "src": "pool",
 "img": "pool/nightlife/px4607834.webp",
@@ -41941,11 +40256,6 @@
 "img": "oslo/viking-ship-museum-f5cad3.webp",
 "ic": "Photo: dalbera from Paris, France, CC BY 2.0, via Wikimedia Commons"
 },
-"Oslo|Vippa Street Food": {
-"src": "venue",
-"img": "oslo/vippa-street-food-aab4d8.webp",
-"ic": "Photo: oslo-streetfood.no"
-},
 "Monaco|Café de Paris Monte-Carlo": {
 "src": "wikimedia",
 "img": "monaco/cafe-de-paris-monte-carlo-9fa46e.webp",
@@ -41970,11 +40280,6 @@
 "src": "wikimedia",
 "img": "monaco/hotel-metropole-monte-carlo-bea7fa.webp",
 "ic": "Photo: HOTEL METROPOLE MONTE-CARLO, CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Monaco|Le Bar Américain": {
-"src": "venue",
-"img": "monaco/le-bar-americain-60ba8a.webp",
-"ic": "Photo: montecarlosbm.com"
 },
 "Monaco|Le Louis XV - Alain Ducasse": {
 "src": "wikimedia",
@@ -42090,11 +40395,6 @@
 "img": "nice/le-grimaldi-d7a385.webp",
 "ic": "Photo: Unknown, CC BY-SA 3.0, via Wikimedia Commons"
 },
-"Nice|Le Petit Train Touristique de Nice": {
-"src": "venue",
-"img": "nice/le-petit-train-touristique-de-nice-e63639.webp",
-"ic": "Photo: nice.fr"
-},
 "Nice|Le Safari": {
 "src": "pool",
 "img": "pool/food/px1353598.webp",
@@ -42171,11 +40471,6 @@
 "src": "wikimedia",
 "img": "antibes/hotel-du-cap-eden-roc-7463f5.webp",
 "ic": "Photo: Новиков Евгений Александрович, CC BY-SA 4.0, via Wikimedia Commons"
-},
-"Antibes|L'aubergine": {
-"src": "venue",
-"img": "antibes/l-aubergine-1f00ce.webp",
-"ic": "Photo: al-cafe.eatbu.com"
 },
 "Antibes|La Vieille Ruelle": {
 "src": "pool",
@@ -42295,20 +40590,10 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Cap Ferret|Dune du Pilat": {
-"src": "venue",
-"img": "cap-ferret/dune-du-pilat-fba4fa.webp",
-"ic": "Photo: bateliers-arcachon.com"
-},
 "Cap Ferret|La Frégate": {
 "src": "venue",
 "img": "cap-ferret/la-fregate-b90e92.webp",
 "ic": "Photo: hotel-la-fregate.net"
-},
-"Cap Ferret|La Maison du Bassin": {
-"src": "venue",
-"img": "cap-ferret/la-maison-du-bassin-a73a65.webp",
-"ic": "Photo: lesbouillonnants.com"
 },
 "Cap Ferret|Le Phare du Cap Ferret": {
 "src": "pool",
@@ -42697,11 +40982,6 @@
 "img": "reykjavik/laugavegur-street-886b6b.webp",
 "ic": "Photo: Andreas Tille, CC BY-SA 4.0, via Wikimedia Commons"
 },
-"Reykjavík|Northern Lights": {
-"src": "venue",
-"img": "reykjavik/northern-lights-5d7013.webp",
-"ic": "Photo: aurorareykjavik.is"
-},
 "Reykjavík|Sky Lagoon": {
 "src": "wikimedia",
 "img": "reykjavik/sky-lagoon-5559f3.webp",
@@ -42945,11 +41225,6 @@
 "img": "eindhoven/vane-restaurant-53f31d.webp",
 "ic": "Photo: vane-eindhoven.nl"
 },
-"Eindhoven|Witte Dame": {
-"src": "venue",
-"img": "eindhoven/witte-dame-2e3ab8.webp",
-"ic": "Photo: q-park.nl"
-},
 "Utrecht|Anne&Max": {
 "src": "venue",
 "img": "utrecht/anne-and-max-30a65b.webp",
@@ -43081,11 +41356,6 @@
 "src": "wikimedia",
 "img": "bilbao/casco-viejo-987676.webp",
 "ic": "Photo: dalbera from Paris, France, CC BY 2.0, via Wikimedia Commons"
-},
-"Bilbao|Gran Hotel Domine Bilbao": {
-"src": "venue",
-"img": "bilbao/gran-hotel-domine-bilbao-d407fd.webp",
-"ic": "Photo: spirithoteles.com"
 },
 "Bilbao|Guggenheim Museum Bilbao": {
 "src": "wikimedia",
@@ -43221,22 +41491,12 @@
 "pool_checked": true,
 "wiki_checked": true
 },
-"Oakland|Bay Bridge Toll Plaza": {
-"src": "venue",
-"img": "oakland/bay-bridge-toll-plaza-551935.webp",
-"ic": "Photo: wx.ikitesurf.com"
-},
 "Oakland|cheap rent!": {
 "src": "pool",
 "img": "pool/places-to-see/px3216809.webp",
 "ic": "Photo: ddzphoto on Pixabay",
 "pool_checked": true,
 "wiki_checked": true
-},
-"Oakland|Golden Beach Hotel-Restaurant-Bar": {
-"src": "venue",
-"img": "oakland/golden-beach-hotel-restaurant-bar-e231b3.webp",
-"ic": "Photo: facebook.com"
 },
 "Oakland|Homeroom": {
 "src": "pool",
@@ -43370,11 +41630,6 @@
 "src": "wikimedia",
 "img": "palma/capri-058472.webp",
 "ic": "Photo: Fiore S. Barbato, CC BY-SA 2.0, via Wikimedia Commons"
-},
-"Palma|Castillo Hotel Son Vida": {
-"src": "venue",
-"img": "palma/castillo-hotel-son-vida-cdef07.webp",
-"ic": "Photo: arabellagolfmallorca.com"
 },
 "Palma|Desigual": {
 "src": "wikimedia",
