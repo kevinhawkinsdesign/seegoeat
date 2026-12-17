@@ -7889,10 +7889,9 @@
 "wiki_checked": true
 },
 "Amsterdam|Eetcafé KANIS": {
-"src": "pool",
-"img": "pool/places-to-see/px5843476.webp",
-"ic": "Photo: trilemedia on Pixabay",
-"pool_checked": true,
+"src": "manual",
+"img": "amsterdam/eetcafe-kanis-own-9f337b.webp",
+"ic": "",
 "wiki_checked": true
 },
 "Amsterdam|Eethuis Sinbad": {
@@ -41936,9 +41935,11 @@
 "ic": "Photo: LittleT889, CC BY 4.0, via Wikimedia Commons"
 },
 "Bahamas|Harbour Island": {
-"src": "wikimedia",
-"img": "bahamas/harbour-island-3dd850.webp",
-"ic": "Photo: TUBS, CC BY-SA 3.0, via Wikimedia Commons"
+"src": "pool",
+"img": "pool/places-to-see/px5003132.webp",
+"ic": "Photo: lecreusois on Pixabay",
+"pool_checked": true,
+"wiki_checked": true
 },
 "Bahamas|Kalik Brewery": {
 "src": "wikimedia",
