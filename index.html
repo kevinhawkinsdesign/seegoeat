@@ -414,6 +414,46 @@ footer strong{font-family:'Playfair Display',serif;font-size:15px;font-weight:70
 .sr-city:hover{border-color:var(--orange);}
 .sr-n{color:var(--ink-muted);font-weight:400;text-transform:none;letter-spacing:0;}
 button.ai-result-card{text-align:left;font:inherit;color:inherit;width:100%;}
+
+/* place page */
+#pg-place{padding-bottom:64px;}
+.pp-top{max-width:1180px;margin:0 auto;padding:18px 48px 14px;}
+.pp-back{background:none;border:0;color:var(--ink-light);font:500 14px 'DM Sans',sans-serif;cursor:pointer;padding:6px 0;display:inline-flex;gap:8px;align-items:center;}
+.pp-back:hover{color:var(--orange);}
+.pp-hero{position:relative;max-width:1180px;margin:0 auto;padding:0 48px;}
+.pp-hero .mphoto{width:100%;height:min(56vh,560px);object-fit:cover;border-radius:6px;display:block;}
+.pp-hero .mcredit{padding:6px 2px 0;}
+.pp-wrap{max-width:1180px;margin:0 auto;padding:28px 48px 8px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:start;}
+.pp-name{font-family:'Playfair Display',serif;font-size:clamp(32px,4.4vw,52px);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:6px 0 10px;}
+.pp-main .mcity{display:block;margin-bottom:22px;}
+.pp-main .mstars{font-size:18px;}
+.pp-main .mrev{font-size:18px;line-height:1.7;}
+.pp-main .mdesc{font-size:17px;line-height:1.75;}
+.pp-side{position:sticky;top:76px;}
+.pp-side .minfo{margin-top:0;}
+.pp-map{height:260px;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#1a1815;}
+.pp-map #ppMap{width:100%;height:100%;}
+.pp-pin{width:22px;height:22px;border-radius:50%;background:var(--orange);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.6);}
+.pp-more{max-width:1180px;margin:0 auto;padding:44px 48px 0;}
+.pp-more .crow-t{margin-bottom:18px;}
+.pp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.pp-card{background:none;border:0;padding:0;text-align:left;color:var(--ink);cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;}
+.pp-wrap.solo{grid-template-columns:minmax(0,760px);}
+.pp-card-img{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--warm);margin-bottom:10px;}
+.pp-card-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;}
+.pp-card:hover .pp-card-img img{transform:scale(1.04);}
+.pp-card-n{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;line-height:1.25;}
+.pp-card-m{font-size:12px;color:var(--ink-muted);margin-top:4px;}
+@media(max-width:899px){
+  .pp-top,.pp-hero,.pp-wrap,.pp-more{padding-left:20px;padding-right:20px;}
+  .pp-hero{padding-left:0;padding-right:0;}
+  .pp-hero .mphoto{border-radius:0;height:42vh;}
+  .pp-hero .mcredit{padding:6px 20px 0;}
+  .pp-wrap{grid-template-columns:1fr;gap:28px;}
+  .pp-side{position:static;}
+  .pp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+  .pp-card-n{font-size:16px;}
+}
 </style>
 </head>
 <body>
@@ -572,24 +612,29 @@ button.ai-result-card{text-align:left;font:inherit;color:inherit;width:100%;}
   <footer><strong>SeeGoEat</strong><span>© 2026 Kevin Hawkins · seegoeat.com</span><span><a href="/privacy.html" style="color:var(--ink-muted);text-decoration:none;margin-right:16px">Privacy</a><a href="/terms.html" style="color:var(--ink-muted);text-decoration:none">Terms</a></span></footer>
 </div>
 
-<div class="mover" id="mover" onclick="closeMif(event)">
-  <div class="modal">
-    <img class="mphoto" id="mPhoto" style="display:none" alt=""><div class="mcredit" id="mCredit"></div>
-    <div class="mhd">
-      <div class="mclose" onclick="closeM()">✕</div>
+<div class="pg" id="pg-place">
+  <div class="pp-top"><button type="button" class="pp-back" onclick="placeBack()"><span aria-hidden="true">←</span> <span id="ppBackLabel">Back</span></button></div>
+  <div class="pp-hero"><img class="mphoto" id="mPhoto" style="display:none" alt=""><div class="mcredit" id="mCredit"></div></div>
+  <div class="pp-wrap">
+    <div class="pp-main">
       <span class="mcat" id="mCat"></span>
-      <h3 class="mname" id="mName"></h3>
+      <h1 class="pp-name" id="mName"></h1>
       <span class="mcity" id="mCity"></span>
       <div class="mclosed" id="mClosed" style="display:none">Permanently closed</div>
-    </div>
-    <div class="mbody">
       <div class="mstars" id="mStars"></div>
       <p class="mrev" id="mRev" style="display:none"></p>
       <p class="mdesc" id="mDesc"></p>
-      <div class="minfo" id="mInfo"></div>
       <div class="mactions"><a class="mbtn" id="mBtn" href="#" target="_blank" rel="noopener">↗ Open in Google Maps</a><button type="button" class="mshare" id="mShare" onclick="sharePlace()">Share</button></div>
     </div>
+    <aside class="pp-side">
+      <div class="minfo" id="mInfo"></div>
+      <div class="pp-map" id="ppMapWrap"><div id="ppMap"></div></div>
+    </aside>
   </div>
+  <section class="pp-more" id="ppMoreSec">
+    <h2 class="crow-t" id="ppMoreTitle"></h2>
+    <div class="pp-grid" id="ppMore"></div>
+  </section>
 </div>
 
 <script src="data.js"></script>
@@ -649,6 +694,7 @@ function goHome(noPush){
   document.getElementById('pg-home').classList.add('on');
   document.getElementById('pg-city').classList.remove('on');
   document.getElementById('pg-submit').classList.remove('on');
+  document.getElementById('pg-place').classList.remove('on');
   document.getElementById('mapNavBtn').classList.remove('on');
   document.getElementById('navHomeBtn').classList.add('on');
   buildNav(null);
@@ -657,7 +703,7 @@ function goHome(noPush){
 }
 
 function goCity(c,noPush,startTab){
-  city=c;
+  city=c;renderedCity=c;
   const m=META[c]||{country:c,emoji:'📍',tagline:''},pl=PLACES[c]||[];
   const cats=[...new Set(pl.map(p=>p.c))].sort((a,b)=>a.localeCompare(b));
   cat=startTab||'All';
@@ -672,6 +718,7 @@ function goCity(c,noPush,startTab){
   document.getElementById('pg-home').classList.remove('on');
   document.getElementById('pg-city').classList.add('on');
   document.getElementById('pg-submit').classList.remove('on');
+  document.getElementById('pg-place').classList.remove('on');
   document.getElementById('mapNavBtn').classList.remove('on');
   document.getElementById('navHomeBtn').classList.remove('on');
   buildNav(c);loadCityHero(c,m);
@@ -869,7 +916,7 @@ function renderPlaces(k){
 
 function openM(p,c,noPush){
   mPlace=p;renderPlaceInfo(p);
-  if(!noPush){const h=slug(c)+'/place/'+placeSlug(p);if(decodeURIComponent(location.hash.slice(1))!==h){history.pushState({place:1},'','#'+encodeURIComponent(h));mPushed=true;}}
+  if(!noPush){const h=slug(c)+'/place/'+placeSlug(p);if(decodeURIComponent(location.hash.slice(1))!==h){placeDepth=document.getElementById('pg-place').classList.contains('on')?placeDepth+1:1;history.pushState({place:1,depth:placeDepth},'','#'+encodeURIComponent(h));}}
   document.getElementById('mCat').textContent=p.c;
   document.getElementById('mName').textContent=p.n;
   document.getElementById('mCity').textContent=c+' · '+(META[c]?.country||'')+(p.dl?" · Dua Lipa's Favorite":'');
@@ -894,24 +941,73 @@ function openM(p,c,noPush){
         .then(r=>r.json()).then(d=>{
           const url=d.type!=='disambiguation'&&d.thumbnail?(d.originalimage||d.thumbnail).source||'':'';
           _pImgC[_mk]=url;_savePIC();
-          if(url&&document.getElementById('mover').classList.contains('on')&&document.getElementById('mName').textContent===p.n){photo.src=url;photo.style.display='block';}
+          if(url&&document.getElementById('pg-place').classList.contains('on')&&document.getElementById('mName').textContent===p.n){photo.src=url;photo.style.display='block';}
         }).catch(()=>{_pImgC[_mk]='';_savePIC();});
     }
   } else{photo.src='';photo.style.display='none';}
   const btn=document.getElementById('mBtn');btn.href=p.u||'#';btn.style.display=p.u?'':'none';
-  document.getElementById('mover').classList.add('on');
-  document.body.style.overflow='hidden';
+  showPlacePage(p,c);
 }
-function closeMif(e){if(e.target===document.getElementById('mover'))closeM();}
-let mPushed=false,mPlace=null;
+let mPushed=false,mPlace=null,ppMap=null,cityScroll=0,placeDepth=0,renderedCity=null;
 function placeSlug(p){return slug(p.n)||'place';}
 function openPlaceBySlug(c,s){const p=(PLACES[c]||[]).find(x=>placeSlug(x)===s);if(p)openM(p,c,true);}
-function closeM(fromPop){
-  document.getElementById('mover').classList.remove('on');document.body.style.overflow='';mPlace=null;
-  if(fromPop===true||!/\/place\//.test(decodeURIComponent(location.hash)))return;
-  if(mPushed){mPushed=false;history.back();}
-  else history.replaceState(null,'','#'+encodeURIComponent(_cityTabHash(city,cat)));
+function kmBetween(a,b){const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h));}
+function showPlacePage(p,c){
+  const fromCity=document.getElementById('pg-city').classList.contains('on');
+  if(fromCity)cityScroll=window.scrollY;
+  city=c;
+  ['pg-home','pg-city','pg-submit'].forEach(id=>document.getElementById(id).classList.remove('on'));
+  document.getElementById('pg-place').classList.add('on');
+  document.getElementById('navHomeBtn').classList.remove('on');
+  document.getElementById('ppBackLabel').textContent=c;
+  document.title=p.n+' · '+c+' · SeeGoEat';
+  const md=document.getElementById('metaDesc');if(md)md.content=(p.d||p.n+' in '+c)+' · '+p.c+' in '+c+', '+(META[c]?.country||'')+'.';
+  // more places: nearest first when we know where this one is
+  const others=(PLACES[c]||[]).filter(q=>q!==p&&!q.x);
+  let more,title;
+  if(p.ll){more=others.filter(q=>q.ll).map(q=>({q,d:kmBetween(p.ll,q.ll)})).sort((a,b)=>a.d-b.d).slice(0,6);title=`More nearby <em>in ${c}</em>`;}
+  else{more=others.filter(q=>q.c===p.c).sort((a,b)=>(b.f?1:0)-(a.f?1:0)||(b.r||0)-(a.r||0)).slice(0,6).map(q=>({q}));title=`More ${p.c.toLowerCase()} <em>in ${c}</em>`;}
+  const esc=t=>String(t).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+  const dist=d=>d==null?'':d<1?` · ${Math.round(d*1000/10)*10} m`:` · ${d.toFixed(1)} km`;
+  document.getElementById('ppMoreTitle').innerHTML=title;
+  document.getElementById('ppMore').innerHTML=more.map(({q,d},i)=>`<button type="button" class="pp-card" data-i="${i}">
+    <div class="pp-card-img">${q.img?`<img src="${q.img}" alt="" loading="lazy">`:''}</div>
+    <div class="pp-card-n">${esc(q.n)}${q.f?' <span class="fave-badge-inline">♥</span>':''}</div>
+    <div class="pp-card-m">${esc(q.c)}${q.r?' · '+q.r+'★':''}${dist(d)}</div></button>`).join('');
+  document.getElementById('ppMoreSec').hidden=!more.length;
+  document.querySelectorAll('#ppMore .pp-card').forEach(el=>el.onclick=()=>openM(more[+el.dataset.i].q,c));
+  window.scrollTo({top:0,behavior:'instant'});
+  drawPlaceMap(p,c,more);
+  document.querySelector('.pp-wrap').classList.toggle('solo',document.getElementById('mInfo').hidden&&!p.ll);
 }
+function drawPlaceMap(p,c,more){
+  const wrap=document.getElementById('ppMapWrap');
+  if(ppMap){ppMap.remove();ppMap=null;}
+  wrap.hidden=!p.ll;
+  if(!p.ll)return;
+  if(typeof L==='undefined'){window.addEventListener('load',()=>{if(mPlace===p)drawPlaceMap(p,c,more);},{once:true});return;}
+  ppMap=L.map('ppMap',{zoomControl:true,attributionControl:false,scrollWheelZoom:false}).setView(p.ll,15);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(ppMap);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(ppMap);
+  more.forEach(({q})=>{if(q.ll)L.marker(q.ll,{icon:L.divIcon({className:'',html:'<div class="g-dot"></div>',iconSize:[14,14],iconAnchor:[7,7]}),title:q.n}).bindTooltip(q.n,{direction:'top',offset:[0,-6],className:'g-tip'}).on('click',()=>openM(q,c)).addTo(ppMap);});
+  L.marker(p.ll,{icon:L.divIcon({className:'',html:'<div class="pp-pin"></div>',iconSize:[22,22],iconAnchor:[11,11]}),title:p.n,zIndexOffset:1000}).addTo(ppMap);
+  setTimeout(()=>ppMap&&ppMap.invalidateSize(),150);
+}
+function showCityAgain(){
+  // back to the city page as it was, at the same scroll position
+  document.getElementById('pg-place').classList.remove('on');
+  document.getElementById('pg-city').classList.add('on');
+  document.title=city+' · SeeGoEat';
+  setCityMeta&&META[city]&&setCityMeta(city,META[city],PLACES[city]||[]);
+  window.scrollTo({top:cityScroll,behavior:'instant'});
+}
+function placeBack(){
+  mPlace=null;
+  // return to the city page we came from (skipping any places opened from "More nearby")
+  if(placeDepth>0&&renderedCity===city){const n=placeDepth;placeDepth=0;history.go(-n);return;}
+  placeDepth=0;goCity(city);
+}
+function closeM(fromPop){placeBack();}
 function sharePlace(){
   if(!mPlace)return;const url=location.href,btn=document.getElementById('mShare');
   if(navigator.share){navigator.share({title:mPlace.n+' · SeeGoEat',url}).catch(()=>{});return;}
@@ -944,12 +1040,13 @@ function renderPlaceInfo(p){
   if(p.w){let w=p.w.trim();if(!/^https?:\/\//i.test(w))w='https://'+w.replace(/^[a-z]+:/i,'');row('w','Visit website',w);}
   box.hidden=!box.children.length;
 }
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('pg-place').classList.contains('on'))placeBack();});
 
 function goSubmit(){
   document.getElementById('pg-home').classList.remove('on');
   document.getElementById('pg-city').classList.remove('on');
   document.getElementById('pg-submit').classList.add('on');
+  document.getElementById('pg-place').classList.remove('on');
   document.getElementById('mapNavBtn').classList.remove('on');
   buildNav(null);window.scrollTo(0,0);
 }
@@ -1117,8 +1214,13 @@ window.addEventListener('popstate',function(){
 
   const parts=raw.split('/');
   const c=parts[0]?cityFromSlug(parts[0]):null;
-  if(c&&parts[1]==='place'&&parts[2]){if(c!==city)goCity(c,true,'All');openPlaceBySlug(c,parts[2]);return;}
-  if(document.getElementById('mover').classList.contains('on')){mPushed=false;closeM(true);if(c&&c===city)return;}
+  if(c&&parts[1]==='place'&&parts[2]){placeDepth=(history.state&&history.state.depth)||0;if(c!==city&&c!==renderedCity)goCity(c,true,'All');openPlaceBySlug(c,parts[2]);return;}
+  if(document.getElementById('pg-place').classList.contains('on')){
+    mPushed=false;mPlace=null;
+    const cats=[...new Set((PLACES[c]||[]).map(p=>p.c))].sort((a,b)=>a.localeCompare(b));
+    placeDepth=0;
+    if(c&&c===renderedCity&&(parts[1]?tabFromSlug(parts[1],cats):'All')===cat){city=c;showCityAgain();return;}
+  }
   if(c){
     const pl=PLACES[c]||[],cats=[...new Set(pl.map(p=>p.c))].sort((a,b)=>a.localeCompare(b));
     goCity(c,true,parts[1]?tabFromSlug(parts[1],cats):'All');
