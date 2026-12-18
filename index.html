@@ -789,6 +789,19 @@ function renderPlaceItems(){
 }
 function plJump(l){const el=document.querySelector('#plItems .pli[data-l="'+l+'"]');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
 let guideMap=null,guideObs=null;
+/* Fit a city map to where most places are: points far from the cluster (e.g. a day trip)
+   stay on the map but don't force it to zoom out; points in 'keep' are always in view. */
+function coreBounds(pts,keep){
+  const med=a=>{const b=[...a].sort((x,y)=>x-y);return b[Math.floor(b.length/2)];};
+  const c=[med(pts.map(p=>p[0])),med(pts.map(p=>p[1]))];
+  const km=p=>{const r=Math.PI/180,dl=(p[0]-c[0])*r,dn=(p[1]-c[1])*r,h=Math.sin(dl/2)**2+Math.cos(c[0]*r)*Math.cos(p[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h));};
+  const d=pts.map(km),sorted=[...d].sort((x,y)=>x-y);
+  const p75=sorted[Math.floor(sorted.length*0.75)]||0,limit=Math.max(2,p75*2.5);
+  const inside=pts.filter((p,i)=>d[i]<=limit);
+  const keepSet=new Set(keep.map(String));
+  const shown=inside.concat(keep.filter(k=>!inside.some(p=>String(p)===String(k))));
+  return {bounds:L.latLngBounds(shown.length?shown:pts),outside:pts.filter((p,i)=>d[i]>limit&&!keepSet.has(String(p))).length};
+}
 function renderGuide(){
   const all=(PLACES[city]||[]).filter(p=>!p.x);
   const pool=all.filter(p=>p.f&&p.d).sort((a,b)=>(b.r||0)-(a.r||0)||a.n.localeCompare(b.n)).slice(0,3);
@@ -830,7 +843,10 @@ function renderGuide(){
     const m=L.marker(p.ll,{icon:L.divIcon({className:'',html:`<div class="g-pin">${i+1}</div>`,iconSize:[28,28],iconAnchor:[14,14]}),title:p.n}).addTo(guideMap);
     m.on('click',()=>{items[i].scrollIntoView({behavior:'smooth',block:'center'});setActive(i,false);});
     markers[i]=m;});
-  guideMap.fitBounds(L.latLngBounds([...mapped,...dots].map(p=>p.ll)).pad(0.1),{maxZoom:15});
+  const core=coreBounds([...mapped,...dots].map(p=>p.ll),mapped.map(p=>p.ll));
+  guideMap.fitBounds(core.bounds.pad(0.06),{maxZoom:15});
+  const capEl=body.querySelector('.g-cap');
+  if(core.outside&&capEl)capEl.insertAdjacentHTML('beforeend',` · ${core.outside} further out, zoom out to see ${core.outside>1?'them':'it'}`);
   setTimeout(()=>guideMap&&guideMap.invalidateSize(),200);
   let active=-1;
   function setActive(i,pan){
