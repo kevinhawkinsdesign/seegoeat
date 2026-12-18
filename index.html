@@ -454,6 +454,31 @@ button.ai-result-card{text-align:left;font:inherit;color:inherit;width:100%;}
   .pp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
   .pp-card-n{font-size:16px;}
 }
+
+/* home: choose a city */
+.cc-sec{padding:52px 0 56px;border-bottom:1px solid var(--rule);}
+.cc-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:0 48px;margin-bottom:18px;}
+.cc-pills{display:flex;gap:8px;padding:0 48px 22px;overflow-x:auto;scrollbar-width:none;}
+.cc-pills::-webkit-scrollbar{display:none;}
+.cc-pill{flex:none;background:#1a1815;border:1px solid var(--rule);color:var(--ink-light);border-radius:999px;padding:9px 16px;font:500 13px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap;transition:border-color .15s,background .15s,color .15s;}
+.cc-pill span{color:var(--ink-muted);font-size:11px;margin-left:4px;}
+.cc-pill:hover{border-color:var(--ink-muted);color:var(--ink);}
+.cc-pill.on{background:var(--orange);border-color:var(--orange);color:#0f0e0c;font-weight:700;}
+.cc-pill.on span{color:rgba(15,14,12,.7);}
+.cc-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding:0 48px;}
+.cc-grid .ccard{aspect-ratio:4/5;}
+.cc-grid .ccard-n{font-size:20px;}
+.cc-region{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;padding:30px 48px 14px;}
+.cc-region:first-child{padding-top:4px;}
+.cc-region span{font:400 13px 'DM Sans',sans-serif;color:var(--ink-muted);margin-left:6px;}
+@media(max-width:1100px){.cc-grid{grid-template-columns:repeat(4,minmax(0,1fr));}}
+@media(max-width:899px){
+  .cc-head,.cc-pills{padding-left:24px;padding-right:24px;}
+  .cc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 24px;}
+  .cc-region{padding-left:24px;padding-right:24px;}
+  .cc-grid .ccard-n{font-size:17px;}
+  .cc-head .crow-s{display:none;}
+}
 </style>
 </head>
 <body>
@@ -520,10 +545,13 @@ button.ai-result-card{text-align:left;font:inherit;color:inherit;width:100%;}
   <div id="homeMapWrap" style="height:380px;width:100%;border-bottom:1px solid var(--rule);position:relative;">
     <div id="homeMap" style="width:100%;height:100%"></div>
   </div>
-  <div class="shd"><div class="shr"></div><span class="shl">Choose a city</span><div class="shr"></div></div>
+  <section class="cc-sec" id="chooseCity">
+    <div class="cc-head"><h2 class="crow-t">Choose a <em>city</em></h2><span class="crow-s" id="ccCount"></span></div>
+    <div class="cc-pills" id="ccPills" role="tablist" aria-label="Regions"></div>
+    <div id="ccBody"></div>
+  </section>
 
-  <div class="expand-all-bar"><button class="expand-all-btn" id="expandAllBtn" onclick="expandCollapseAll()">Expand all</button></div>
-  <div class="cgrid" id="cityGrid"></div>
+  <div id="cityGrid" hidden></div>
   <div class="about">
     <div>
       <h3>Why these lists<br><em>actually matter</em></h3>
@@ -1148,65 +1176,27 @@ function expandCollapseAll(){
   arrows.forEach(a=>a.style.transform=anyOpen?'':'rotate(180deg)');
   if(btn) btn.textContent=anyOpen?'Expand all':'Collapse all';
 }
+/* Home: choose a city, as photo cards filtered by region */
+let ccRegion='Top';
+function renderChooser(){
+  const regions=Object.entries(REGIONS).map(([r,cs])=>[r,cs.filter(c=>PLACES[c])]).filter(([,cs])=>cs.length);
+  const all=regions.flatMap(([,cs])=>cs);
+  const countries=new Set(all.map(c=>(META[c]||{}).country).filter(Boolean));
+  document.getElementById('ccCount').textContent=`${all.length} cities in ${countries.size} countries`;
+  try{const r=localStorage.getItem('sge-cc-region');if(r&&(r==='Top'||r==='All'||regions.some(([x])=>x===r)))ccRegion=r;}catch(e){}
+  const pill=(key,label,n)=>`<button type="button" role="tab" class="cc-pill${key===ccRegion?' on':''}" aria-selected="${key===ccRegion}" data-r="${key}">${label}${n!=null?` <span>${n}</span>`:''}</button>`;
+  document.getElementById('ccPills').innerHTML=pill('Top','Most places')+regions.map(([r,cs])=>pill(r,r,cs.length)).join('')+pill('All','All cities',all.length);
+  document.querySelectorAll('#ccPills .cc-pill').forEach(b=>b.onclick=()=>{ccRegion=b.dataset.r;try{localStorage.setItem('sge-cc-region',ccRegion);}catch(e){}renderChooser();});
+  const bySize=cs=>[...cs].sort((a,b)=>PLACES[b].length-PLACES[a].length||a.localeCompare(b));
+  const grid=cs=>`<div class="cc-grid">${cs.map(c=>cityCardHTML(c)).join('')}</div>`;
+  let h;
+  if(ccRegion==='Top')h=grid(bySize(all).slice(0,20));
+  else if(ccRegion==='All')h=regions.map(([r,cs])=>`<h3 class="cc-region">${r} <span>${cs.length}</span></h3>`+grid(bySize(cs))).join('');
+  else h=grid(bySize((regions.find(([r])=>r===ccRegion)||[,[]])[1]));
+  document.getElementById('ccBody').innerHTML=h;
+}
 (function init(){
-  const g=document.getElementById('cityGrid');
-  let gridHTML='';
-  for(const [region,cities] of Object.entries(REGIONS)){
-    const inRegion=cities.filter(c=>PLACES[c]);
-    if(!inRegion.length) continue;
-    const regionTotal=inRegion.reduce((s,c)=>s+(PLACES[c]||[]).length,0);
-    const regionFaves=inRegion.reduce((s,c)=>s+(PLACES[c]||[]).filter(p=>p.f===true).length,0);
-    const rid='region-'+region.replace(/[^a-z0-9]/gi,'-');
-    // Group cities by country, sorted alphabetically
-    const byCountry={};
-    for(const c of inRegion){const ctry=(META[c]||{}).country||'Other';(byCountry[ctry]=byCountry[ctry]||[]).push(c);}
-    const sortedCountries=Object.keys(byCountry).sort();
-    gridHTML+=`<div class="ai-region-header">
-      <h3 class="ai-region-title" onclick="toggleSection('${rid}')">
-        <span>${region}</span>
-        <span class="ai-section-meta">
-          <span>${sortedCountries.length} countr${sortedCountries.length===1?"y":"ies"} · ${regionTotal} places</span>
-          <span class="ai-section-arrow" id="${rid}-arrow">${CHEVRON}</span>
-        </span>
-      </h3>
-    </div>
-    <div class="ai-region-body" id="${rid}">`;
-    for(const country of sortedCountries){
-      const ctyCities=byCountry[country];
-      const ctryTotal=ctyCities.reduce((s,c)=>s+(PLACES[c]||[]).length,0);
-      const ctryFaves=ctyCities.reduce((s,c)=>s+(PLACES[c]||[]).filter(p=>p.f===true).length,0);
-      const flagEmoji=(META[ctyCities[0]]||{}).emoji||'';
-      const cid='country-'+country.replace(/[^a-z0-9]/gi,'-');
-      const _cc=CCODES[country]||'';const _bgStyle=_cc?`background-image:url('https://flagcdn.com/w640/${_cc}.webp')`:'';
-      gridHTML+=`<div class="ai-country-header" onclick="toggleSection('${cid}')" style="${_bgStyle}">
-        <div class="ai-country-hdr-overlay"></div>
-        <div class="ai-country-hdr-content">
-          <span class="ai-country-name"><span>${flagEmoji}</span><span>${country}</span></span>
-          <span class="ai-section-meta">
-            <span>${ctyCities.length} ${ctyCities.length===1?'city':'cities'} · ${ctryTotal} places · ${ctryFaves} faves</span>
-            <span class="ai-section-arrow" id="${cid}-arrow">${CHEVRON}</span>
-          </span>
-        </div>
-      </div>
-      <div class="ai-country-body" id="${cid}">`;
-      gridHTML+=ctyCities.map(c=>{
-        const pl=PLACES[c]||[];
-        const m=META[c]||{country:c,emoji:'📍',tagline:''};
-        const reviewed=pl.filter(p=>p.f===true).length;
-        return `<div class="cc" onclick="goCity('${c.replace(/'/g,"\\'")}')">
-          <span class="ce">${m.emoji}</span>
-          <div class="cn">${c}</div>
-          <span class="co">${m.country}</span>
-          <p class="ct">${m.tagline||''}</p>
-          <span class="cb">${pl.length} place${pl.length!==1?'s':''}${reviewed?' · '+reviewed+' favorites':''}</span>
-          <div class="ccta">Explore</div>
-        </div>`;
-      }).join('');
-      gridHTML+=`</div>`;
-    }
-    gridHTML+=`</div>`;
-  }
-  g.innerHTML=gridHTML;
+  renderChooser();
   const total=Object.values(PLACES).reduce((s,v)=>s+v.length,0);
   const reviewed=Object.values(PLACES).reduce((s,v)=>s+v.filter(p=>p.f===true).length,0);
   const cityCount=Object.keys(PLACES).length;
