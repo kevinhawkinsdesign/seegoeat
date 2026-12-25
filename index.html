@@ -879,7 +879,8 @@ function coreBounds(pts,keep){
 }
 function renderGuide(){
   const all=(PLACES[city]||[]).filter(p=>!p.x);
-  const pool=all.filter(p=>p.f&&p.d).sort((a,b)=>(b.r||0)-(a.r||0)||a.n.localeCompare(b.n)).slice(0,3);
+  // highest rated first; among equal ratings the most recently added wins (a = date added), then A to Z
+  const pool=all.filter(p=>p.f&&p.d).sort((a,b)=>(b.r||0)-(a.r||0)||(b.a||'').localeCompare(a.a||'')||a.n.localeCompare(b.n)).slice(0,3);
   const body=document.getElementById('guideBody');
   if(guideObs){guideObs.disconnect();guideObs=null;}
   if(guideMap){guideMap.remove();guideMap=null;}
